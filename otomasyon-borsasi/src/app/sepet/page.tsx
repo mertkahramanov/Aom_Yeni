@@ -53,7 +53,7 @@ export default async function CartPage({ searchParams }: { searchParams: Promise
           <div className="cart-total">
             <p>Genel toplam (KDV dahil): <b className="price big">{formatPrice(total)}</b></p>
             <p className="muted small">Kargo ücreti ürün fiyatına dahildir; ek ücret alınmaz.</p>
-            <Link href="/odeme" className="button">Siparişi tamamla</Link>
+            <Link href="/odeme" className="button btn-green">Siparişi tamamla</Link>
           </div>
         </>
       )}
