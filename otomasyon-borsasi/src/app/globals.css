@@ -27,9 +27,11 @@ button, .button { background: var(--brand); color: var(--brand-ink); border: 0; 
 button:disabled { opacity: .55; cursor: not-allowed; }
 
 .site-header { background: #fff; border-bottom: 1px solid var(--line); }
-.header-row { display: flex; gap: 16px; align-items: center; height: 64px; }
-.logo { font-size: 1.2rem; color: var(--ink); white-space: nowrap; }
-.logo b { color: var(--brand); }
+.header-row { display: flex; gap: 16px; align-items: center; min-height: 68px; }
+.logo { display: flex; align-items: center; flex-shrink: 0; }
+.logo img { height: 46px; width: auto; display: block; }
+.footer-logo { display: inline-block; margin-bottom: 8px; }
+.footer-logo img { height: 34px; width: auto; display: block; }
 .header-search { flex: 1; display: flex; gap: 6px; }
 .header-search input { flex: 1; }
 .header-nav { display: flex; gap: 14px; white-space: nowrap; }
@@ -59,6 +61,7 @@ button:disabled { opacity: .55; cursor: not-allowed; }
 
 @media (max-width: 720px) {
   .header-row { flex-wrap: wrap; height: auto; padding: 10px 16px; }
+  .logo img { height: 34px; }
   .header-search { order: 3; flex-basis: 100%; }
 }
 
@@ -79,3 +82,42 @@ button:disabled { opacity: .55; cursor: not-allowed; }
 .row-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 40px; }
 .row-actions form.inline { display: flex; gap: 6px; }
 button.danger { background: #b42318; }
+
+.test-banner { background: #f29d12; color: #1b2430; text-align: center; padding: 6px; font-size: .9rem; font-weight: 600; }
+.listing-grid { display: grid; grid-template-columns: minmax(260px, 1fr) 1.2fr; gap: 24px; align-items: start; }
+.listing-photo { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; }
+.listing h1 { margin: 4px 0; }
+.price.big { font-size: 1.6rem; }
+.buy { display: flex; gap: 10px; align-items: end; margin: 16px 0; }
+.buy label { display: flex; flex-direction: column; font-size: .9rem; }
+.buy input { width: 80px; }
+.pre { white-space: pre-wrap; }
+.specs th { width: 35%; color: var(--muted); font-weight: 500; }
+.seller-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin: 24px 0; }
+.seller-card dl { display: grid; grid-template-columns: 140px 1fr; gap: 4px 12px; margin: 8px 0; }
+.seller-card dt { color: var(--muted); }
+.cart-group { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; margin: 16px 0; }
+.cart-group h2 { font-size: 1.05rem; margin: 4px 0 8px; }
+.cart-total { text-align: right; margin: 16px 0 40px; }
+form.inline { display: flex; gap: 6px; align-items: center; }
+form.stack { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+.small-btn { padding: 5px 10px; font-size: .85rem; }
+pre.contract { white-space: pre-wrap; font-family: inherit; font-size: .85rem; background: var(--bg); padding: 10px; border-radius: 6px; max-height: 320px; overflow: auto; }
+details { margin: 8px 0; }
+summary { cursor: pointer; color: var(--brand); }
+@media (max-width: 720px) { .listing-grid { grid-template-columns: 1fr; } }
+
+.listing-photo { position: relative; overflow: hidden; }
+.listing-photo img { width: 100%; height: 100%; object-fit: contain; background: #fff; }
+.stock-label { position: absolute; left: 8px; bottom: 8px; background: rgba(27,36,48,.75); color: #fff; font-size: .75rem; padding: 2px 8px; border-radius: 999px; }
+.thumbs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.thumbs button { padding: 0; background: #fff; border: 2px solid var(--line); border-radius: 6px; width: 64px; height: 64px; overflow: hidden; }
+.thumbs button.active { border-color: var(--brand); }
+.thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.card-photo { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 4/3; background: var(--bg); border-radius: 6px; overflow: hidden; margin-bottom: 6px; }
+.card-photo img { width: 100%; height: 100%; object-fit: contain; background: #fff; }
+.photo-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.photo-grid li { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; }
+.photo-grid img { width: 100%; aspect-ratio: 4/3; object-fit: contain; background: var(--bg); }
+.photo-actions { display: flex; gap: 6px; margin-top: 6px; }
+.uploader { background: #fff; border: 1px dashed var(--brand); border-radius: var(--radius); padding: 16px; margin: 12px 0; }

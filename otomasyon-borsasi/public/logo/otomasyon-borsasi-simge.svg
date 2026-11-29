@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -40 200 200" role="img" aria-label="Otomasyon Borsası simgesi">
+  <g fill="none" stroke-linecap="round">
+    <path d="M100 60 C 80 22, 22 22, 22 60 C 22 98, 80 98, 100 60" stroke="#0B3A6E" stroke-width="22"/>
+    <path d="M100 60 C 120 22, 178 22, 178 60 C 178 98, 120 98, 100 60" stroke="#8CC63F" stroke-width="22"/>
+    <path d="M78 90 C 90 84, 96 72, 100 60 C 104 48, 110 36, 122 30" stroke="#FFFFFF" stroke-width="30"/>
+    <path d="M78 90 C 90 84, 96 72, 100 60 C 104 48, 110 36, 122 30" stroke="#1C7FC4" stroke-width="22"/>
+  </g>
+  <g fill="none" stroke="#0B3A6E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="40,60 50,60 56,52 66,52"/>
+    <polyline points="44,70 58,70 64,64"/>
+    <polyline points="52,44 60,44"/>
+  </g>
+  <g fill="#8CC63F">
+    <circle cx="66" cy="52" r="3"/><circle cx="64" cy="64" r="3"/><circle cx="60" cy="44" r="3"/>
+  </g>
+</svg>
