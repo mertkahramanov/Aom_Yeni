@@ -66,7 +66,7 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
             <form action={addToCart} className="buy">
               <input type="hidden" name="id" value={l.id} />
               <label>Adet <input name="qty" type="number" min={1} max={l.stock_qty} defaultValue={1} /></label>
-              <button type="submit">Sepete ekle</button>
+              <button type="submit" className="btn-green">Sepete ekle</button>
             </form>
           )}
         </div>

@@ -28,7 +28,7 @@ export default function Home() {
       <section className="cta">
         <h2>Elinizde kullanılmayan otomasyon ürünü mü var?</h2>
         <p>İlan vermek ücretsiz; yalnız satış olunca komisyon alınır.</p>
-        <Link href="/satici-ol" className="button">Satıcı başvurusu yap</Link>
+        <Link href="/satici-ol" className="button btn-green">Satıcı başvurusu yap</Link>
       </section>
     </>
   );

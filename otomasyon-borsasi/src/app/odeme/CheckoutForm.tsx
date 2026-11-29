@@ -39,7 +39,7 @@ export default function CheckoutForm({ preinfo, contract, totalText }: { preinfo
       </fieldset>
 
       {state.error && <p className="error">{state.error}</p>}
-      <button type="submit" disabled={pending}>{pending ? "Sipariş oluşturuluyor…" : `Siparişi onayla – ${totalText}`}</button>
+      <button type="submit" className="btn-green" disabled={pending}>{pending ? "Sipariş oluşturuluyor…" : `Siparişi onayla – ${totalText}`}</button>
     </form>
   );
 }

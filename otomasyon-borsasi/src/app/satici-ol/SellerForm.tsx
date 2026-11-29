@@ -43,7 +43,7 @@ export default function SellerForm({ email }: { email: string }) {
         <label className="check"><input type="checkbox" name="terms" required /> Satıcı çerçeve sözleşmesini okudum ve kabul ediyorum.</label>
       </fieldset>
       {state.error && <p className="error">{state.error}</p>}
-      <button type="submit" disabled={pending}>{pending ? "Gönderiliyor…" : "Başvuruyu gönder"}</button>
+      <button type="submit" className="btn-green" disabled={pending}>{pending ? "Gönderiliyor…" : "Başvuruyu gönder"}</button>
     </form>
   );
 }
