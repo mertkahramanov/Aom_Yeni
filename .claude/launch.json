@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "otomasyon-borsasi",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "otomasyon-borsasi", "run", "dev", "--", "--port", "3010"],
+      "port": 3010
+    }
+  ]
+}

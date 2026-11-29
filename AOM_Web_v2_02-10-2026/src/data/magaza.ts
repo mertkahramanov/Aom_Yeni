@@ -348,6 +348,7 @@ export function priceInfo(p: Product) {
   return {
     list: fmt(list, currency),
     net: fmt(net, currency),
+    netValue: net,
     vatLabel: "+ KDV",
     vatNote: `Fiyatlar KDV hariçtir. %${KDV_ORANI} KDV dahil: ${fmt(withVat, currency)}`,
     discount: discountPct ? `%${discountPct} indirim` : null,

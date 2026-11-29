@@ -76,7 +76,7 @@ export default async function LocaleSeriPage({ params }: { params: Promise<{ loc
       mainEntity: {
         "@type": "ItemList",
         numberOfItems: s.items.length,
-        itemListElement: s.items.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/magaza/${p.slug}`, name: fullName(p) })),
+        itemListElement: s.items.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/${loc}/magaza/${p.slug}`, name: fullName(p) })),
       },
     },
     breadcrumbJsonLd([

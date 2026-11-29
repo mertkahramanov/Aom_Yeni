@@ -88,7 +88,7 @@ function jsonLd(p: NonNullable<ReturnType<typeof getProduct>>, loc: Locale, u: M
       price: offerPrice.toFixed(2),
       availability: "https://schema.org/InStock",
       priceValidUntil: priceValidUntil(),
-      itemCondition: "https://schema.org/NewCondition",
+      itemCondition: p.used ? "https://schema.org/UsedCondition" : "https://schema.org/NewCondition",
       priceSpecification: { "@type": "UnitPriceSpecification", price: offerPrice.toFixed(2), priceCurrency: p.price.currency, valueAddedTaxIncluded: false },
       eligibleRegion,
       areaServed: eligibleRegion,

@@ -46,19 +46,6 @@ export function track(eventName: string, params?: Record<string, unknown>) {
   window.gtag("event", eventName, params);
 }
 
-function formContext(pathname: string): { form_name: string; item_name?: string } {
-  if (pathname.startsWith("/magaza/marka/")) {
-    return { form_name: "brand_page_cta", item_name: pathname.split("/")[3] };
-  }
-  if (pathname.startsWith("/magaza/")) {
-    return { form_name: "product_page_cta", item_name: pathname.split("/")[2] };
-  }
-  if (pathname === "/") {
-    return { form_name: "homepage_contact" };
-  }
-  return { form_name: "contact_cta" };
-}
-
 function buttonLocation(el: HTMLElement): string {
   if (el.closest(".wa-button")) return "floating_whatsapp_button";
   if (el.closest(".contact-card")) return "contact_card";

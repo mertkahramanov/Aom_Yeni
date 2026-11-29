@@ -17,7 +17,7 @@ import { BRAND_CONTENT, BRAND_PAGE_UI, TURKEY_WORD, PRICE_WORD } from "@/i18n/pa
 // Kategori linkleri translateCategoryTitle ile çevrilir ve /${loc}/magaza/kategori/... adresine gider.
 
 export function generateStaticParams() {
-  return Object.keys(BRANDS).map((marka) => ({ marka }));
+  return Object.keys(BRAND_CONTENT).map((marka) => ({ marka }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; marka: string }> }): Promise<Metadata> {

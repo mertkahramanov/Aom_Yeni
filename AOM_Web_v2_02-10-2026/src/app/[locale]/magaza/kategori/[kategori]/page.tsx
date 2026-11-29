@@ -111,7 +111,7 @@ export default async function LocaleKategoriPage({ params }: { params: Promise<{
       mainEntity: {
         "@type": "ItemList",
         numberOfItems: items.length,
-        itemListElement: items.slice(0, 100).map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/magaza/${p.slug}`, name: fullName(p) })),
+        itemListElement: items.slice(0, 100).map((p, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/${loc}/magaza/${p.slug}`, name: fullName(p) })),
       },
     },
     breadcrumbJsonLd([
