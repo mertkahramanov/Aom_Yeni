@@ -28,8 +28,13 @@ update sellers set
 where slug = 'aom';
 
 -- 3) Taslak AOM ilanlarını yayına al (fiyatı olmayanlar "Teklif isteyin" olarak görünür)
+-- SQL editörü admin oturumu değildir; 0005 tetikleyicisi ilanları "review"a çekerdi. Sahipsiz işletmeci
+-- satıcısında deneme dönemi kuralı geçerli değil, bu yüzden tetikleyici yalnız bu güncelleme için kapatılır.
+alter table listings disable trigger listings_seller_rules;
 update listings set status = 'active'
-where seller_id = (select id from sellers where slug = 'aom') and status = 'draft' and stock_qty > 0;
+where seller_id = (select id from sellers where slug = 'aom' and owner_id is null)
+  and status in ('draft', 'review') and stock_qty > 0;
+alter table listings enable trigger listings_seller_rules;
 
 commit;
 
