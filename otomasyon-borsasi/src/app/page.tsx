@@ -1,4 +1,5 @@
 import Link from "next/link";
+import HeroSlider from "@/components/HeroSlider";
 
 const STEPS = [
   ["Onaylı satıcı", "Her satıcının vergi ve kimlik bilgileri yayından önce kontrol edilir."],
@@ -9,6 +10,7 @@ const STEPS = [
 export default function Home() {
   return (
     <>
+      <HeroSlider />
       <section className="hero">
         <h1>İkinci el endüstriyel otomasyon ürünleri</h1>
         <p>PLC, servo, inverter, sensör, pnömatik ve yedek parça. Model koduyla arayın, sepete ekleyin, kartla ödeyin.</p>

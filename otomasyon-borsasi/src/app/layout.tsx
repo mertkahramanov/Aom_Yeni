@@ -33,7 +33,7 @@ function Logo({ priority = false }: { priority?: boolean }) {
       src="/logo/otomasyon-borsasi-logo.webp"
       alt="Otomasyon Borsası"
       width={1200}
-      height={318}
+      height={346}
       unoptimized
       priority={priority}
     />
