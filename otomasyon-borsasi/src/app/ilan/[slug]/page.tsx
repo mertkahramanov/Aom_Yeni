@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { CONDITIONS, formatPrice, grossKurus, type Condition } from "@/lib/listing";
 import { addToCart } from "@/app/sepet/actions";
+import type { Photo } from "@/lib/photos";
+import Gallery from "@/components/Gallery";
 
 type Listing = {
   id: string; slug: string; title: string; model: string; condition: Condition; price_kurus: number; vat_rate: number;
@@ -19,8 +21,11 @@ async function load(slug: string) {
   const supabase = await createClient();
   const { data } = await supabase.from("listings_public_v").select("*").eq("slug", slug).maybeSingle();
   if (!data) return null;
-  const { data: seller } = await supabase.from("sellers_public_v").select("*").eq("id", data.seller_id).maybeSingle();
-  return { listing: data as Listing, seller: seller as Seller | null };
+  const [{ data: seller }, { data: photos }] = await Promise.all([
+    supabase.from("sellers_public_v").select("*").eq("id", data.seller_id).maybeSingle(),
+    supabase.from("listing_photos").select("id, storage_path, is_stock_image, sort").eq("listing_id", data.id).order("is_stock_image").order("sort"),
+  ]);
+  return { listing: data as Listing, seller: seller as Seller | null, photos: (photos ?? []) as Photo[] };
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -36,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ListingPage({ params }: { params: Promise<{ slug: string }> }) {
   const r = await load((await params).slug);
   if (!r) notFound();
-  const { listing: l, seller: s } = r;
+  const { listing: l, seller: s, photos } = r;
   const gross = grossKurus(l.price_kurus, l.vat_rate);
   const specs = (l.specs ?? []).filter((x) => x.value);
 
@@ -44,9 +49,7 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
     <article className="listing">
       <p className="muted"><Link href="/ara">İlanlar</Link> › <Link href={`/ara?kategori=${l.category_slug}`}>{l.category}</Link></p>
       <div className="listing-grid">
-        <div className="listing-photo" aria-label="Ürün fotoğrafı">
-          <span className="muted">Fotoğraf henüz eklenmedi</span>
-        </div>
+        <Gallery photos={photos} alt={`${l.brand ?? ""} ${l.model}`.trim()} />
 
         <div>
           <p className="muted">{l.brand ?? "Markasız"}</p>

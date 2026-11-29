@@ -103,3 +103,18 @@ pre.contract { white-space: pre-wrap; font-family: inherit; font-size: .85rem; b
 details { margin: 8px 0; }
 summary { cursor: pointer; color: var(--brand); }
 @media (max-width: 720px) { .listing-grid { grid-template-columns: 1fr; } }
+
+.listing-photo { position: relative; overflow: hidden; }
+.listing-photo img { width: 100%; height: 100%; object-fit: contain; background: #fff; }
+.stock-label { position: absolute; left: 8px; bottom: 8px; background: rgba(27,36,48,.75); color: #fff; font-size: .75rem; padding: 2px 8px; border-radius: 999px; }
+.thumbs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.thumbs button { padding: 0; background: #fff; border: 2px solid var(--line); border-radius: 6px; width: 64px; height: 64px; overflow: hidden; }
+.thumbs button.active { border-color: var(--brand); }
+.thumbs img { width: 100%; height: 100%; object-fit: cover; }
+.card-photo { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 4/3; background: var(--bg); border-radius: 6px; overflow: hidden; margin-bottom: 6px; }
+.card-photo img { width: 100%; height: 100%; object-fit: contain; background: #fff; }
+.photo-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.photo-grid li { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; }
+.photo-grid img { width: 100%; aspect-ratio: 4/3; object-fit: contain; background: var(--bg); }
+.photo-actions { display: flex; gap: 6px; margin-top: 6px; }
+.uploader { background: #fff; border: 1px dashed var(--brand); border-radius: var(--radius); padding: 16px; margin: 12px 0; }

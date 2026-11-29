@@ -9,7 +9,7 @@ const STATUS: Record<string, string> = { draft: "Taslak", review: "İncelemede",
 type Search = { q?: string; durum?: string; satici?: string; fiyat?: string; sayfa?: string; hata?: string; yayinlandi?: string };
 type Row = {
   id: string; slug: string; model: string; title: string; condition: Condition; price_kurus: number | null; stock_qty: number;
-  status: string; test_note: string | null; warranty_days: number; brands: { name: string } | null; categories: { name: string } | null;
+  status: string; test_note: string | null; warranty_days: number; brands: { name: string } | null; categories: { name: string } | null; listing_photos: { is_stock_image: boolean }[];
 };
 
 export default async function AdminListings({ searchParams }: { searchParams: Promise<Search> }) {
@@ -19,7 +19,7 @@ export default async function AdminListings({ searchParams }: { searchParams: Pr
 
   let q = supabase
     .from("listings")
-    .select("id, slug, model, title, condition, price_kurus, stock_qty, status, test_note, warranty_days, brands(name), categories(name)", { count: "exact" });
+    .select("id, slug, model, title, condition, price_kurus, stock_qty, status, test_note, warranty_days, brands(name), categories(name), listing_photos(is_stock_image)", { count: "exact" });
   if (sp.q) {
     const safe = sp.q.replace(/[%,()"\\:*]/g, " ").trim();
     if (safe) q = q.or(`model.ilike."%${safe}%",title.ilike."%${safe}%"`);
@@ -76,7 +76,7 @@ export default async function AdminListings({ searchParams }: { searchParams: Pr
             return (
               <tr key={r.id} id={`i-${r.id}`}>
                 <td>
-                  <b>{r.model}</b>
+                  <b>{r.model}</b> · <Link href={`/admin/ilanlar/${r.id}/fotograflar`} className="small">Fotoğraflar ({r.listing_photos.filter((p) => !p.is_stock_image).length}{r.listing_photos.some((p) => p.is_stock_image) ? " + temsili" : ""})</Link>
                   <div className="muted">{r.brands?.name ?? "Markasız"} · {r.categories?.name}</div>
                   <div className="muted small">{r.title}</div>
                   <form id={fid} action={updateListing}>
