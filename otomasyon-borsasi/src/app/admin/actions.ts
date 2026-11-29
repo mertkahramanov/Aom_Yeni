@@ -72,7 +72,6 @@ export async function updateListing(form: FormData) {
   if (price === "invalid") fail("Fiyat geçersiz.");
   if (!(condition in CONDITIONS)) fail("Durum geçersiz.");
   if (!Number.isInteger(stock) || stock < 0) fail("Stok geçersiz.");
-  if (status === "active" && price === null) fail("Fiyatı olmayan ilan yayına alınamaz.");
 
   const supabase = await createClient();
   const { error } = await supabase.from("listings").update({
