@@ -16,17 +16,27 @@ export function formatPrice(kurus: number | null | undefined): string {
   return (kurus / 100).toLocaleString("tr-TR", { style: "currency", currency: "TRY" });
 }
 
-export type ListingCard = {
-  id: string;
-  slug: string;
-  title: string;
-  model: string;
-  brand: string | null;
-  category: string;
-  condition: Condition;
-  price_kurus: number | null;
-  stock_qty: number;
-  seller: string;
-  city: string | null;
-  photo: string | null;
+/** KDV hariç kuruş → KDV dahil kuruş (veritabanındaki create_order ile aynı yuvarlama). */
+export function grossKurus(netKurus: number, vatRate: number): number {
+  return Math.round((netKurus * (100 + vatRate)) / 100);
+}
+
+export const ORDER_STATUS: Record<string, string> = {
+  awaiting_payment: "Ödeme bekleniyor",
+  paid: "Ödendi",
+  preparing: "Hazırlanıyor",
+  shipped: "Kargoda",
+  delivered: "Teslim edildi",
+  completed: "Tamamlandı",
+  return_requested: "İade talebi",
+  returned: "İade edildi",
+  cancelled: "İptal",
+};
+
+export const RETURN_REASONS: Record<string, string> = {
+  cayma: "Cayma hakkı (fikrimi değiştirdim)",
+  calismiyor: "Ürün çalışmıyor",
+  ilanla_uyusmuyor: "İlandaki bilgiyle uyuşmuyor",
+  hasarli: "Hasarlı geldi",
+  diger: "Diğer",
 };

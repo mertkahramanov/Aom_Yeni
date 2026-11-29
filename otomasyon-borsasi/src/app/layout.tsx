@@ -3,6 +3,8 @@ import Link from "next/link";
 import "./globals.css";
 import { getViewer } from "@/lib/auth";
 import { signOut } from "./giris/actions";
+import { readCart } from "@/lib/cart";
+import { createClient, supabaseConfigured } from "@/lib/supabase/server";
 
 export const metadata: Metadata = {
   title: { default: "Otomasyon Borsası – İkinci el endüstriyel otomasyon ürünleri", template: "%s · Otomasyon Borsası" },
@@ -12,9 +14,16 @@ export const metadata: Metadata = {
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const viewer = await getViewer();
+  const cartCount = (await readCart()).reduce((s, l) => s + l.qty, 0);
+  let testMode = false;
+  if (supabaseConfigured) {
+    const { data } = await (await createClient()).rpc("payment_mode");
+    testMode = data === "test";
+  }
   return (
     <html lang="tr">
       <body>
+        {testMode && <div className="test-banner">Test modu: gerçek ödeme alınmaz, siparişler deneme amaçlıdır.</div>}
         <header className="site-header">
           <div className="wrap header-row">
             <Link href="/" className="logo">
@@ -26,8 +35,9 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
             </form>
             <nav className="header-nav">
               {viewer?.role === "admin" && <Link href="/admin">Admin</Link>}
-              <Link href="/satici-ol">Satıcı ol</Link>
-              <Link href="/sepet">Sepet</Link>
+              {viewer?.role === "seller" ? <Link href="/satici/siparisler">Satıcı paneli</Link> : <Link href="/satici-ol">Satıcı ol</Link>}
+              <Link href="/sepet">Sepet{cartCount > 0 ? ` (${cartCount})` : ""}</Link>
+              {viewer && <Link href="/hesap/siparisler">Siparişlerim</Link>}
               {viewer ? (
                 <form action={signOut}>
                   <button type="submit" className="link-button" title={viewer.email}>Çıkış</button>
