@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     locale: "tr_TR",
     siteName: "Otomasyon Borsası",
     description: DESCRIPTION,
-    images: [{ url: "/logo/otomasyon-borsasi-simge-512.png", width: 512, height: 512, alt: "Otomasyon Borsası" }],
+    images: [{ url: "/logo/otomasyon-borsasi-og.png", width: 1200, height: 630, alt: "Otomasyon Borsası" }],
   },
-  twitter: { card: "summary", images: ["/logo/otomasyon-borsasi-simge-512.png"] },
+  twitter: { card: "summary_large_image", images: ["/logo/otomasyon-borsasi-og.png"] },
 };
 
 /* Logo bir görseldir (vektör değil), zemini çok açık gri: yalnız açık zeminde kullanılmalı. */
@@ -33,7 +33,7 @@ function Logo({ priority = false }: { priority?: boolean }) {
       src="/logo/otomasyon-borsasi-logo.webp"
       alt="Otomasyon Borsası"
       width={1200}
-      height={367}
+      height={318}
       unoptimized
       priority={priority}
     />
