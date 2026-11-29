@@ -169,3 +169,7 @@ summary { cursor: pointer; color: var(--link); }
 .hero-slider .slide-text .button:not(.btn-green):hover { background: #156AA8; }
 .hero-slider .slide-text .button { padding: 11px 22px; font-weight: 600; }
 @media (max-width: 720px) { .hero-slider .slide-credit { top: 6px; bottom: auto; right: 8px; font-size: .65rem; } }
+
+.quote-box { background: #f1f8ec; border: 1px solid #cfe6bf; border-left: 4px solid var(--green); border-radius: var(--radius); padding: 14px 16px; margin: 16px 0; }
+.quote-box p { margin: 0 0 6px; }
+.quote-box .row-actions { margin: 8px 0 0; align-items: center; }

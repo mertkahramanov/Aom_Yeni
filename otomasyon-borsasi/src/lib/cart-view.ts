@@ -22,7 +22,7 @@ export async function loadCart() {
   const items: CartItem[] = [];
   for (const line of lines) {
     const r = byId.get(line.id);
-    if (!r) continue;
+    if (!r || r.price_kurus == null) continue;
     const qty = Math.min(line.qty, r.stock_qty);
     if (qty < 1) continue;
     const unitGross = grossKurus(r.price_kurus, r.vat_rate);

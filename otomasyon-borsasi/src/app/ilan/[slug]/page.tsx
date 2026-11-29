@@ -6,9 +6,10 @@ import { CONDITIONS, formatPrice, grossKurus, type Condition } from "@/lib/listi
 import { addToCart } from "@/app/sepet/actions";
 import type { Photo } from "@/lib/photos";
 import Gallery from "@/components/Gallery";
+import QuoteBox from "@/components/QuoteBox";
 
 type Listing = {
-  id: string; slug: string; title: string; model: string; condition: Condition; price_kurus: number; vat_rate: number;
+  id: string; slug: string; title: string; model: string; condition: Condition; price_kurus: number | null; vat_rate: number;
   stock_qty: number; warranty_days: number; brand: string | null; category: string; category_slug: string;
   seller_id: string; city: string | null; description: string; specs: { label: string; value: string }[]; test_note: string | null;
 };
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const l = r.listing;
   return {
     title: `${l.brand ? l.brand + " " : ""}${l.model} – 2. el`,
-    description: `${l.title}. Durum: ${CONDITIONS[l.condition]}. ${formatPrice(grossKurus(l.price_kurus, l.vat_rate))} (KDV dahil).`,
+    description: `${l.title}. Durum: ${CONDITIONS[l.condition]}. ${l.price_kurus != null ? formatPrice(grossKurus(l.price_kurus, l.vat_rate)) + " (KDV dahil)" : "Fiyat için teklif isteyin"}.`,
   };
 }
 
@@ -42,7 +43,8 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
   const r = await load((await params).slug);
   if (!r) notFound();
   const { listing: l, seller: s, photos } = r;
-  const gross = grossKurus(l.price_kurus, l.vat_rate);
+  const priced = l.price_kurus != null;
+  const gross = priced ? grossKurus(l.price_kurus!, l.vat_rate) : null;
   const specs = (l.specs ?? []).filter((x) => x.value);
 
   return (
@@ -52,17 +54,24 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
         <Gallery photos={photos} alt={`${l.brand ?? ""} ${l.model}`.trim()} />
 
         <div>
-          <p className="muted">{l.brand ?? "Markasız"}</p>
+          <p className="muted">{l.brand ?? "Marka belirtilmemiş"}</p>
           <h1>{l.model}</h1>
           <p>{l.title}</p>
           <p><span className="badge">{CONDITIONS[l.condition]}</span></p>
           {l.test_note && <p className="muted">Test: {l.test_note}</p>}
-          <p className="price big">{formatPrice(gross)} <span className="muted small">KDV dahil</span></p>
-          <p className="muted small">KDV hariç {formatPrice(l.price_kurus)} · KDV %{l.vat_rate}</p>
+          {priced ? (
+            <>
+              <p className="price big">{formatPrice(gross)} <span className="muted small">KDV dahil</span></p>
+              <p className="muted small">KDV hariç {formatPrice(l.price_kurus)} · KDV %{l.vat_rate}</p>
+            </>
+          ) : (
+            <p className="price big">Teklif isteyin</p>
+          )}
           <p>{l.stock_qty > 0 ? `${l.stock_qty} adet stokta` : "Stokta yok"}{l.city ? ` · ${l.city} şehrinden gönderilir` : ""}</p>
           <p>{l.warranty_days > 0 ? `Satıcı garantisi: ${l.warranty_days} gün` : "Satıcı garantisi yok"} · İlandaki durumla uyuşmayan ürün için iade hakkı vardır.</p>
 
-          {l.stock_qty > 0 && (
+          {!priced && s && <QuoteBox model={`${l.brand ?? ""} ${l.model}`.trim()} slug={l.slug} phone={s.phone} email={s.email} />}
+          {priced && l.stock_qty > 0 && (
             <form action={addToCart} className="buy">
               <input type="hidden" name="id" value={l.id} />
               <label>Adet <input name="qty" type="number" min={1} max={l.stock_qty} defaultValue={1} /></label>

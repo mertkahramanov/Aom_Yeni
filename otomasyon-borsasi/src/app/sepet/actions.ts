@@ -5,10 +5,11 @@ import { revalidatePath } from "next/cache";
 import { isUuid, readCart, writeCart } from "@/lib/cart";
 import { createClient } from "@/lib/supabase/server";
 
+/** Sepete eklenebilir stok: fiyatı olmayan ("Teklif isteyin") ilan için 0. */
 async function stockOf(id: string) {
   const supabase = await createClient();
-  const { data } = await supabase.from("listings_public_v").select("stock_qty").eq("id", id).maybeSingle();
-  return data?.stock_qty ?? 0;
+  const { data } = await supabase.from("listings_public_v").select("stock_qty, price_kurus").eq("id", id).maybeSingle();
+  return data && data.price_kurus != null ? data.stock_qty : 0;
 }
 
 export async function addToCart(form: FormData) {
@@ -16,7 +17,7 @@ export async function addToCart(form: FormData) {
   const qty = Math.max(1, Number(form.get("qty")) || 1);
   if (!isUuid(id)) return;
   const stock = await stockOf(id);
-  if (stock < 1) redirect(`/sepet?hata=${encodeURIComponent("Bu ürün artık satışta değil.")}`);
+  if (stock < 1) redirect(`/sepet?hata=${encodeURIComponent("Bu ürün sepete eklenemez: satışta değil ya da fiyatı için teklif isteniyor.")}`);
   const cart = await readCart();
   const line = cart.find((l) => l.id === id);
   if (line) line.qty = Math.min(stock, line.qty + qty);

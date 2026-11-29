@@ -27,7 +27,7 @@ export default async function CartPage({ searchParams }: { searchParams: Promise
                 <tbody>
                   {g.items.map((it) => (
                     <tr key={it.id}>
-                      <td><Link href={`/ilan/${it.slug}`}><b>{it.model}</b></Link><div className="muted small">{it.brand ?? "Markasız"} · {CONDITIONS[it.condition]}</div></td>
+                      <td><Link href={`/ilan/${it.slug}`}><b>{it.model}</b></Link><div className="muted small">{it.brand ?? "Marka belirtilmemiş"} · {CONDITIONS[it.condition]}</div></td>
                       <td>{formatPrice(it.unitGross)}</td>
                       <td>
                         <form action={updateCartLine} className="inline">

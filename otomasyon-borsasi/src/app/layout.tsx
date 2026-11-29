@@ -63,7 +63,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
             </form>
             <nav className="header-nav">
               {viewer?.role === "admin" && <Link href="/admin">Admin</Link>}
-              {viewer?.role === "seller" ? <Link href="/satici/siparisler">Satıcı paneli</Link> : <Link href="/satici-ol">Satıcı ol</Link>}
+              {viewer?.role === "seller" ? <Link href="/satici/ilanlar">Satıcı paneli</Link> : <Link href="/satici-ol">Satıcı ol</Link>}
               <Link href="/sepet">Sepet{cartCount > 0 ? ` (${cartCount})` : ""}</Link>
               {viewer && <Link href="/hesap/siparisler">Siparişlerim</Link>}
               {viewer ? (
