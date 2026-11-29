@@ -11,6 +11,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
         <Link href="/admin">Özet</Link>
         <Link href="/admin/saticilar">Satıcılar</Link>
         <Link href="/admin/ilanlar">İlanlar</Link>
+        <Link href="/admin/siparisler">Siparişler</Link>
       </nav>
       {children}
     </div>

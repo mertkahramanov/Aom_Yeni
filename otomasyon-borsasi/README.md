@@ -20,6 +20,17 @@ yayınlanır. Plan: https://claude.ai/artifact/MY9Tfs7iioSzYkGzQUnSNp
   809 taslak ilan (769'u markalı). Fiyat yok → hiçbiri yayında değil.
 - İlanları yeniden üretmek: `node scripts/aom-ilan-sql.mjs` (tekrar çalıştırmak güvenli, var olan ilanı atlar).
 
+## Faz 2 — sipariş akışı (29-11-2026)
+
+- İlan detay sayfası (`/ilan/[slug]`): durum, teknik özellikler, KDV dahil fiyat, satıcı tanıtıcı bilgileri.
+- Sepet (`/sepet`, çerezde yalnız ilan kimliği + adet) ve ödeme sayfası (`/odeme`): teslimat/fatura, ön bilgilendirme
+  formu ve mesafeli satış sözleşmesi onayı (metinler TASLAK, `src/lib/contracts.ts`).
+- Siparişlerim (`/hesap/siparisler`), satıcı paneli (`/satici/siparisler`), admin siparişleri (`/admin/siparisler`).
+- `supabase/migrations/0003_orders.sql`: create_order, pay_order_test, seller_order_update, buyer_confirm_delivery,
+  buyer_request_return, admin_complete_seller_order. Fiyat/stok/komisyon veritabanında hesaplanır.
+- Ödeme modu `settings.payment_mode`: şu an `test` (gerçek ödeme yok, sitede turuncu uyarı). Canlı satıştan önce
+  iyzico bağlanınca `iyzico` yapılacak; o zamana kadar gerçek satış istenmiyorsa `disabled` yapılmalı.
+
 ## Çalıştırma
 
 ```
