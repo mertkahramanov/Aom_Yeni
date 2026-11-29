@@ -31,6 +31,13 @@ yayınlanır. Plan: https://claude.ai/artifact/MY9Tfs7iioSzYkGzQUnSNp
 - Ödeme modu `settings.payment_mode`: şu an `test` (gerçek ödeme yok, sitede turuncu uyarı). Canlı satıştan önce
   iyzico bağlanınca `iyzico` yapılacak; o zamana kadar gerçek satış istenmiyorsa `disabled` yapılmalı.
 
+## Satıcı paneli (29-11-2026)
+
+- `/satici/ilanlar`: satıcının ilanları; `/satici/ilanlar/yeni` ve `/satici/ilanlar/[id]`: ilan formu + fotoğraflar.
+- `0005_seller_listings.sql`: satıcının ilk 10 ilanı yayına çıkmadan admin onayına (`review`) düşer; satıcı `review`/`sold_out`
+  durumlarını kendisi seçemez. Admin onayı: Admin → İlanlar → durum "Yayında".
+- Fotoğraf işlemleri ortak: `src/lib/photo-actions.ts`, `src/components/PhotoManager.tsx` (yetki RLS ile).
+
 ## Çalıştırma
 
 ```
