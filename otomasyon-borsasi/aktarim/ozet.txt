@@ -1,0 +1,7 @@
+Kaynak: C:\Users\MertKahraman\OneDrive\Masaüstü\Aom\aomtechnology.tr\Aom_Yeni\AOM_Web_v2_02-10-2026\src\data\ikinci-el_07-10-2026.json
+Kayıt: 809
+Toplam stok: 10348 adet
+Kategori: 18, marka: 159
+Markası boş: 53 (öneri üretilen: 13, kalan: 40)
+Üretici görseli olan: 217 (gerçek fotoğraf yok)
+Fiyatı olan: 0 → AOM'un "fiyat_tl_kdv_haric" sütununu doldurması gerekiyor
