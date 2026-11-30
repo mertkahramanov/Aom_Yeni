@@ -189,3 +189,21 @@ summary { cursor: pointer; color: var(--link); }
 .brand-chips a { display: inline-block; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; color: var(--ink); }
 .brand-chips a:hover { border-color: var(--blue); text-decoration: none; }
 @media (max-width: 720px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+
+/* Kategori çubuğu */
+.cat-bar { background: var(--brand); position: relative; z-index: 20; }
+.cat-bar-row { display: flex; align-items: stretch; gap: 8px; }
+.cat-bar summary { list-style: none; cursor: pointer; background: var(--link); color: #fff; font-weight: 600; padding: 12px 18px; white-space: nowrap; }
+.cat-bar summary::-webkit-details-marker { display: none; }
+.cat-links { display: flex; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.cat-links a { color: #fff; padding: 12px 14px; white-space: nowrap; }
+.cat-links a:hover { background: rgba(255,255,255,.12); text-decoration: none; }
+.cat-quote { align-self: center; font-weight: 600; white-space: nowrap; }
+.cat-menu { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); width: min(1148px, calc(100vw - 32px)); max-height: 70vh; overflow-y: auto; background: #fff; border: 1px solid var(--line); box-shadow: 0 12px 30px rgba(11,37,69,.2); padding: 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 20px; }
+.cat-menu > div { display: flex; flex-direction: column; gap: 6px; }
+.cat-menu a { color: var(--ink); }
+.cat-menu b { color: var(--link); }
+.cat-group { margin-bottom: 18px; }
+.cat-group h3 { font-size: 1rem; margin: 0 0 8px; }
+.pager { display: flex; justify-content: center; align-items: center; gap: 16px; margin: 20px 0 40px; }
+@media (max-width: 720px) { .cat-bar-row { flex-wrap: wrap; justify-content: space-between; gap: 0; } .cat-links { order: 3; flex: 0 0 100%; } }
