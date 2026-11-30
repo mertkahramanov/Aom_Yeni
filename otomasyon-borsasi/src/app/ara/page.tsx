@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { createClient, supabaseConfigured } from "@/lib/supabase/server";
 import { CONDITIONS } from "@/lib/listing";
+import { GROUPS } from "@/lib/groups";
 import ListingCard, { CARD_COLUMNS, type CardRow } from "@/components/ListingCard";
 
 export const metadata: Metadata = { title: "Ara" };
 
-type Search = { q?: string; marka?: string; kategori?: string; durum?: string; min?: string; max?: string; sayfa?: string };
+type Search = { q?: string; marka?: string; kategori?: string; grup?: string; durum?: string; min?: string; max?: string; sayfa?: string };
 const PAGE_SIZE = 24;
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<Search> }) {
@@ -36,19 +37,33 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
   }
   if (sp.marka) query = query.eq("brand_slug", sp.marka);
   if (sp.kategori) query = query.eq("category_slug", sp.kategori);
+  const group = GROUPS.find((g) => g.slug === sp.grup);
+  if (group) query = query.in("category_slug", group.categories.map(([slug]) => slug));
   if (sp.durum && sp.durum in CONDITIONS) query = query.eq("condition", sp.durum);
   if (sp.min) query = query.gte("price_kurus", Math.round(Number(sp.min) * 100));
   if (sp.max) query = query.lte("price_kurus", Math.round(Number(sp.max) * 100));
 
   const from = (page - 1) * PAGE_SIZE;
-  const { data, count, error } = await query.order("created_at", { ascending: false }).range(from, from + PAGE_SIZE - 1);
+  const { data, count, error } = await query.order("created_at", { ascending: false }).order("id").range(from, from + PAGE_SIZE - 1);
   const rows = (data ?? []) as unknown as CardRow[];
+
+  const pages = Math.max(1, Math.ceil((count ?? 0) / PAGE_SIZE));
+  const categoryName = GROUPS.flatMap((g) => g.categories).find(([slug]) => slug === sp.kategori)?.[1];
+  const pageHref = (n: number) => {
+    const params = new URLSearchParams();
+    for (const k of ["q", "marka", "kategori", "grup", "durum", "min", "max"] as const) if (sp[k]) params.set(k, sp[k]);
+    params.set("sayfa", String(n));
+    return `/ara?${params}`;
+  };
 
   return (
     <section>
-      <h1>{q ? `“${q}” için sonuçlar` : "Tüm ilanlar"}</h1>
+      <h1>{q ? `“${q}” için sonuçlar` : categoryName ?? group?.name ?? "Tüm ilanlar"}</h1>
       <form className="filters" action="/ara">
         <input type="hidden" name="q" value={q} />
+        {sp.marka && <input type="hidden" name="marka" value={sp.marka} />}
+        {sp.kategori && <input type="hidden" name="kategori" value={sp.kategori} />}
+        {sp.grup && <input type="hidden" name="grup" value={sp.grup} />}
         <select name="durum" defaultValue={sp.durum ?? ""} aria-label="Durum">
           <option value="">Tüm durumlar</option>
           {Object.entries(CONDITIONS).map(([k, v]) => (
@@ -66,6 +81,13 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
       <ul className="grid">
         {rows.map((r) => <ListingCard key={r.id} r={r} />)}
       </ul>
+      {pages > 1 && (
+        <nav className="pager" aria-label="Sayfalar">
+          {page > 1 && <Link href={pageHref(page - 1)}>← Önceki</Link>}
+          <span className="muted">{page} / {pages}</span>
+          {page < pages && <Link href={pageHref(page + 1)}>Sonraki →</Link>}
+        </nav>
+      )}
     </section>
   );
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GROUPS } from "@/lib/groups";
 import HeroSlider from "@/components/HeroSlider";
 import ListingCard, { CARD_COLUMNS, type CardRow } from "@/components/ListingCard";
 import { createClient, supabaseConfigured } from "@/lib/supabase/server";
@@ -85,16 +86,24 @@ export default async function Home() {
               <h2>Kategoriler</h2>
               <Link href="/ara">Tüm ilanlar →</Link>
             </div>
-            <ul className="cat-tiles">
-              {home.categories.slice(0, 12).map((c) => (
-                <li key={c.slug}>
-                  <Link href={`/ara?kategori=${c.slug}`}>
-                    <span>{c.name}</span>
-                    <span className="muted small">{c.n} ilan</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            {GROUPS.map((g) => {
+              const cats = home.categories.filter((c) => g.categories.some(([slug]) => slug === c.slug));
+              return cats.length > 0 && (
+                <div key={g.slug} className="cat-group">
+                  <h3><Link href={`/ara?grup=${g.slug}`}>{g.name}</Link> <span className="muted small">{cats.reduce((n, c) => n + c.n, 0)} ilan</span></h3>
+                  <ul className="cat-tiles">
+                    {cats.map((c) => (
+                      <li key={c.slug}>
+                        <Link href={`/ara?kategori=${c.slug}`}>
+                          <span>{c.name}</span>
+                          <span className="muted small">{c.n} ilan</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
           </section>
 
           {home.featured.length > 0 && (

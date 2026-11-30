@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import "./globals.css";
+import CategoryBar from "@/components/CategoryBar";
 import { getViewer } from "@/lib/auth";
 import { signOut } from "./giris/actions";
 import { readCart } from "@/lib/cart";
@@ -76,6 +77,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
             </nav>
           </div>
         </header>
+        <CategoryBar />
         <main className="wrap">{children}</main>
         <footer className="site-footer">
           <div className="wrap">
