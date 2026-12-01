@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
-import { CONDITIONS, formatPrice, grossKurus, type Condition } from "@/lib/listing";
+import { CONDITIONS, formatMoney, formatPrice, grossKurus, rateText, type Condition, type Currency } from "@/lib/listing";
+import { canOrder } from "@/lib/auth";
 import { addToCart } from "@/app/sepet/actions";
 import type { Photo } from "@/lib/photos";
 import Gallery from "@/components/Gallery";
@@ -12,6 +13,7 @@ type Listing = {
   id: string; slug: string; title: string; model: string; condition: Condition; price_kurus: number | null; vat_rate: number;
   stock_qty: number; warranty_days: number; brand: string | null; category: string; category_slug: string;
   seller_id: string; city: string | null; description: string; specs: { label: string; value: string }[]; test_note: string | null;
+  price_currency: Currency; price_fx_cents: number | null; fx_rate: number | null; fx_date: string | null;
 };
 type Seller = {
   display_name: string; legal_name: string; kind: string; mersis_no: string | null; kep_address: string | null;
@@ -35,7 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const l = r.listing;
   return {
     title: `${l.brand ? l.brand + " " : ""}${l.model} – 2. el`,
-    description: `${l.title}. Durum: ${CONDITIONS[l.condition]}. ${l.price_kurus != null ? formatPrice(grossKurus(l.price_kurus, l.vat_rate)) + " (KDV dahil)" : "Fiyat için teklif isteyin"}.`,
+    description: `${l.title}. Durum: ${CONDITIONS[l.condition]}. ${l.price_kurus != null ? formatPrice(grossKurus(l.price_kurus, l.vat_rate)) + " (KDV dahil)" : l.price_fx_cents != null ? formatMoney(l.price_fx_cents, l.price_currency) + " + KDV" : "Fiyat için teklif isteyin"}.`,
   };
 }
 
@@ -45,6 +47,7 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
   const { listing: l, seller: s, photos } = r;
   const priced = l.price_kurus != null;
   const gross = priced ? grossKurus(l.price_kurus!, l.vat_rate) : null;
+  const orderable = priced && (await canOrder());
   const specs = (l.specs ?? []).filter((x) => x.value);
 
   return (
@@ -63,6 +66,14 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
             <>
               <p className="price big">{formatPrice(gross)} <span className="muted small">KDV dahil</span></p>
               <p className="muted small">KDV hariç {formatPrice(l.price_kurus)} · KDV %{l.vat_rate}</p>
+              {l.price_fx_cents != null && l.fx_rate != null && l.fx_date && (
+                <p className="muted small">İlan fiyatı <b>{formatMoney(l.price_fx_cents, l.price_currency)} + KDV</b> · {rateText(l.fx_rate, l.fx_date)}. TL tutarı kurla değişir, sipariş anında sabitlenir.</p>
+              )}
+            </>
+          ) : l.price_fx_cents != null ? (
+            <>
+              <p className="price big">{formatMoney(l.price_fx_cents, l.price_currency)} <span className="muted small">+ KDV</span></p>
+              <p className="muted small">Güncel kur alınamadığı için TL karşılığı şu an gösterilemiyor.</p>
             </>
           ) : (
             <p className="price big">Teklif isteyin</p>
@@ -70,8 +81,8 @@ export default async function ListingPage({ params }: { params: Promise<{ slug: 
           <p>{l.stock_qty > 0 ? `${l.stock_qty} adet stokta` : "Stokta yok"}{l.city ? ` · ${l.city} şehrinden gönderilir` : ""}</p>
           <p>{l.warranty_days > 0 ? `Satıcı garantisi: ${l.warranty_days} gün` : "Satıcı garantisi yok"} · İlandaki durumla uyuşmayan ürün için iade hakkı vardır.</p>
 
-          {!priced && s && <QuoteBox model={`${l.brand ?? ""} ${l.model}`.trim()} slug={l.slug} phone={s.phone} email={s.email} />}
-          {priced && l.stock_qty > 0 && (
+          {!orderable && s && <QuoteBox priced={priced || l.price_fx_cents != null} model={`${l.brand ?? ""} ${l.model}`.trim()} slug={l.slug} phone={s.phone} email={s.email} />}
+          {orderable && l.stock_qty > 0 && (
             <form action={addToCart} className="buy">
               <input type="hidden" name="id" value={l.id} />
               <label>Adet <input name="qty" type="number" min={1} max={l.stock_qty} defaultValue={1} /></label>

@@ -3,12 +3,13 @@
 import { useActionState, useState } from "react";
 import { placeOrder, type CheckoutState } from "./actions";
 
-export default function CheckoutForm({ preinfo, contract, totalText }: { preinfo: string; contract: string; totalText: string }) {
+export default function CheckoutForm({ preinfo, contract, totalText, total }: { total: number; preinfo: string; contract: string; totalText: string }) {
   const [state, action, pending] = useActionState<CheckoutState, FormData>(placeOrder, {});
   const [kurumsal, setKurumsal] = useState(false);
 
   return (
     <form action={action} className="form">
+      <input type="hidden" name="expected_total" value={total} />
       <fieldset>
         <legend>Teslimat</legend>
         <label>Ad soyad<input name="ship_name" autoComplete="name" required /></label>

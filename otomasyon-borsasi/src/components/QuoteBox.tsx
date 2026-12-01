@@ -1,5 +1,5 @@
-/** Fiyatı girilmemiş ilanlar için teklif kutusu: WhatsApp, telefon, e-posta (satıcının ilan sayfasında yayınlanan bilgileri). */
-export default function QuoteBox({ model, slug, phone, email }: { model: string; slug: string; phone: string; email: string }) {
+/** Online sipariş verilemeyen ilanlar (fiyatsız ya da ödeme henüz açık değil) için teklif kutusu: WhatsApp, telefon, e-posta (satıcının ilan sayfasında yayınlanan bilgileri). */
+export default function QuoteBox({ model, slug, phone, email, priced = false }: { priced?: boolean; model: string; slug: string; phone: string; email: string }) {
   const url = `https://otomasyonborsasi.com/ilan/${slug}`;
   const msg = `Merhaba, Otomasyon Borsası'ndaki ${model} ilanı için fiyat teklifi rica ediyorum. ${url}`;
   const digits = phone.replace(/\D/g, "");
@@ -8,7 +8,7 @@ export default function QuoteBox({ model, slug, phone, email }: { model: string;
 
   return (
     <div className="quote-box">
-      <p><b>Bu ürünün fiyatı için satıcıdan teklif isteyin.</b> Fiyat ve durum bilgisi genelde aynı gün iletilir.</p>
+      <p><b>{priced ? "Online ödeme henüz kapalı; sipariş için satıcıyla görüşün." : "Bu ürünün fiyatı için satıcıdan teklif isteyin."}</b> Fiyat ve durum bilgisi genelde aynı gün iletilir.</p>
       <div className="row-actions">
         {wa && <a className="button btn-green" href={wa} target="_blank" rel="noopener noreferrer">WhatsApp ile teklif iste</a>}
         <a className="button" href={mail}>E-posta ile teklif iste</a>

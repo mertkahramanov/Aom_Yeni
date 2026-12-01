@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { getMySeller, LISTING_STATUS } from "@/lib/seller";
+import { priceInput } from "@/lib/listing";
 import ListingForm from "../ListingForm";
 import PhotoManager from "@/components/PhotoManager";
 
@@ -39,7 +40,7 @@ export default async function EditListing({ params, searchParams }: { params: Pr
           id: l.id, model: l.model, title: l.title, category_id: l.category_id, brand_id: l.brand_id, condition: l.condition,
           description: l.description, test_note: l.test_note, warranty_days: l.warranty_days, stock_qty: l.stock_qty,
           ships_from_city: l.ships_from_city,
-          price_tl: l.price_kurus != null ? (l.price_kurus / 100).toLocaleString("tr-TR") : "",
+          price: priceInput(l), price_currency: l.price_currency,
         }}
       />
     </section>

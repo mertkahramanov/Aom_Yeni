@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { createClient } from "@/lib/supabase/server";
 import { getMySeller } from "@/lib/seller";
-import { CONDITIONS } from "@/lib/listing";
+import { CONDITIONS, priceFields } from "@/lib/listing";
 
 export type ListingFormState = { error?: string };
 const t = (v: FormDataEntryValue | null) => String(v ?? "").trim();
@@ -13,14 +13,6 @@ function slugify(s: string) {
   return s.toLocaleLowerCase("tr-TR")
     .replace(/ç/g, "c").replace(/ğ/g, "g").replace(/ı/g, "i").replace(/ö/g, "o").replace(/ş/g, "s").replace(/ü/g, "u")
     .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
-}
-
-function parsePriceTL(raw: string): number | null | "invalid" {
-  const s = raw.replace(/\s|TL|₺/gi, "");
-  if (!s) return null;
-  const n = Number(s.includes(",") ? s.replace(/\./g, "").replace(",", ".") : s);
-  if (!Number.isFinite(n) || n <= 0) return "invalid";
-  return Math.round(n * 100);
 }
 
 /**
@@ -39,7 +31,7 @@ export async function saveListing(_: ListingFormState, form: FormData): Promise<
   const categoryId = Number(t(form.get("category_id")));
   const brandId = Number(t(form.get("brand_id"))) || null;
   const condition = t(form.get("condition"));
-  const price = parsePriceTL(t(form.get("price")));
+  const price = priceFields(t(form.get("price")), t(form.get("currency")) || "TRY");
   const stock = Number(t(form.get("stock")));
   const publish = t(form.get("intent")) === "publish";
 
@@ -48,7 +40,7 @@ export async function saveListing(_: ListingFormState, form: FormData): Promise<
   if (!(condition in CONDITIONS)) return { error: "Durum sınıfı seçin." };
   if (price === "invalid") return { error: "Fiyat geçersiz." };
   if (!Number.isInteger(stock) || stock < 1) return { error: "Stok en az 1 olmalı." };
-  if (publish && price === null) return { error: "Yayına göndermek için fiyat girin." };
+  if (publish && price.price_kurus === null && price.price_fx_cents === null) return { error: "Yayına göndermek için fiyat girin." };
 
   const row = {
     seller_id: seller.id,
@@ -56,7 +48,7 @@ export async function saveListing(_: ListingFormState, form: FormData): Promise<
     description: t(form.get("description")),
     test_note: t(form.get("test_note")) || null,
     warranty_days: Math.max(0, Number(t(form.get("warranty_days"))) || 0),
-    price_kurus: price,
+    ...price,
     stock_qty: stock,
     ships_from_city: t(form.get("city")) || seller.city,
     status: publish ? "active" : "draft", // veritabanı kuralı gerekirse "review"e çevirir
