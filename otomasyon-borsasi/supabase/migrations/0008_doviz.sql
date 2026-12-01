@@ -63,6 +63,8 @@ create or replace function refresh_exchange_rates() returns void
 language plpgsql security definer set search_path = public, extensions as $$
 declare code int; body text;
 begin
+  -- http eklentisinin varsayılan bağlantı süresi 1 sn; TCMB'ye yetmiyor
+  perform extensions.http_set_curlopt('CURLOPT_CONNECTTIMEOUT_MS', '10000');
   perform extensions.http_set_curlopt('CURLOPT_TIMEOUT_MS', '15000');
   select r.status, r.content into code, body from extensions.http_get('https://www.tcmb.gov.tr/kurlar/today.xml') r;
   if code is distinct from 200 then raise exception 'TCMB yanıtı: %', code; end if;
