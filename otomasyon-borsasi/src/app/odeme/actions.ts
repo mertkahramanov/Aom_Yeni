@@ -15,6 +15,10 @@ export async function placeOrder(_: CheckoutState, form: FormData): Promise<Chec
   const cart = await readCart();
   if (cart.length === 0) return { error: "Sepetiniz boş." };
 
+  // Kur/fiyat onaydan sonra değiştiyse veritabanı siparişi reddeder
+  const expected = Number(t(form.get("expected_total")));
+  if (!Number.isInteger(expected) || expected <= 0) return { error: "Sayfayı yenileyip tekrar deneyin." };
+
   const kurumsal = t(form.get("invoice_type")) === "kurumsal";
   const { data, error } = await supabase.rpc("create_order", {
     items: cart.map((l) => ({ listing_id: l.id, qty: l.qty })),
@@ -28,6 +32,7 @@ export async function placeOrder(_: CheckoutState, form: FormData): Promise<Chec
     ship_city: t(form.get("ship_city")),
     preinfo_ok: form.get("preinfo") === "on",
     contract_ok: form.get("contract") === "on",
+    expected_total_kurus: expected,
   });
   if (error) return { error: error.message };
 

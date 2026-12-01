@@ -31,3 +31,10 @@ export async function requireAdmin() {
 export function safeNext(next: unknown, fallback = "/") {
   return typeof next === "string" && next.startsWith("/") && !next.startsWith("//") ? next : fallback;
 }
+
+/** Online sipariş verilebilir mi? Test modunda gerçek stok düştüğü için yalnız admin (veritabanında da kontrol edilir). */
+export async function canOrder(): Promise<boolean> {
+  const { data: mode } = await (await createClient()).rpc("payment_mode");
+  if (!mode || mode === "disabled") return false;
+  return mode !== "test" || (await getViewer())?.role === "admin";
+}

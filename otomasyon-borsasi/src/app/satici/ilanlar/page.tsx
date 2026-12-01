@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 import { getMySeller, LISTING_STATUS } from "@/lib/seller";
-import { formatPrice } from "@/lib/listing";
+import { formatMoney, formatPrice, type PriceFields } from "@/lib/listing";
 import { setListingStatus } from "./actions";
 
 export const metadata: Metadata = { title: "İlanlarım" };
 
-type Row = { id: string; slug: string; model: string; title: string; status: string; price_kurus: number | null; stock_qty: number; listing_photos: { is_stock_image: boolean }[] };
+type Row = PriceFields & { id: string; slug: string; model: string; title: string; status: string; stock_qty: number; listing_photos: { is_stock_image: boolean }[] };
 
 export default async function MyListings() {
   const seller = await getMySeller("/satici/ilanlar");
@@ -16,7 +16,7 @@ export default async function MyListings() {
 
   const supabase = await createClient();
   const { data } = await supabase.from("listings")
-    .select("id, slug, model, title, status, price_kurus, stock_qty, listing_photos(is_stock_image)")
+    .select("id, slug, model, title, status, price_kurus, price_currency, price_fx_cents, stock_qty, listing_photos(is_stock_image)")
     .eq("seller_id", seller.id).order("created_at", { ascending: false });
   const rows = (data ?? []) as Row[];
 
@@ -33,7 +33,7 @@ export default async function MyListings() {
               return (
                 <tr key={r.id}>
                   <td><Link href={`/satici/ilanlar/${r.id}`}><b>{r.model}</b></Link><div className="muted small">{r.title}</div></td>
-                  <td>{formatPrice(r.price_kurus)}</td>
+                  <td>{r.price_fx_cents != null ? formatMoney(r.price_fx_cents, r.price_currency) : formatPrice(r.price_kurus)}</td>
                   <td>{r.stock_qty}</td>
                   <td>{real}{real === 0 && <span className="muted small"> (ekleyin)</span>}</td>
                   <td>{LISTING_STATUS[r.status] ?? r.status}</td>

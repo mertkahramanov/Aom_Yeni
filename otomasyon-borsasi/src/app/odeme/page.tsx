@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { requireViewer } from "@/lib/auth";
+import { canOrder, requireViewer } from "@/lib/auth";
 import { loadCart } from "@/lib/cart-view";
 import { createClient } from "@/lib/supabase/server";
 import { formatPrice } from "@/lib/listing";
@@ -18,7 +18,7 @@ export default async function CheckoutPage() {
   if (groups.length === 0) {
     return <section><h1>Siparişi tamamla</h1><p>Sepetiniz boş. <Link href="/ara">İlanlara göz atın</Link>.</p></section>;
   }
-  if (mode === "disabled") {
+  if (!(await canOrder())) {
     return (
       <section className="narrow">
         <h1>Siparişi tamamla</h1>
@@ -41,7 +41,7 @@ export default async function CheckoutPage() {
         {groups.flatMap((g) => g.items).map((i) => <li key={i.id}>{i.model} × {i.qty} — {formatPrice(i.lineGross)}</li>)}
       </ul>
       <p>Toplam (KDV dahil): <b>{formatPrice(total)}</b></p>
-      <CheckoutForm preinfo={preinfoText(groups, sellers, total)} contract={contractText(groups, sellers, total)} totalText={formatPrice(total)} />
+      <CheckoutForm preinfo={preinfoText(groups, sellers, total)} contract={contractText(groups, sellers, total)} totalText={formatPrice(total)} total={total} />
     </section>
   );
 }

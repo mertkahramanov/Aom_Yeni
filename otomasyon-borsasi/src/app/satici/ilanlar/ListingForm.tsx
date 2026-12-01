@@ -1,12 +1,12 @@
 "use client";
 
 import { useActionState } from "react";
-import { CONDITIONS } from "@/lib/listing";
+import { CONDITIONS, CURRENCIES } from "@/lib/listing";
 import { saveListing, type ListingFormState } from "./actions";
 
 export type ListingValues = {
   id?: string; model?: string; title?: string; category_id?: number; brand_id?: number | null; condition?: string;
-  description?: string; test_note?: string | null; warranty_days?: number; price_tl?: string; stock_qty?: number; ships_from_city?: string | null;
+  description?: string; test_note?: string | null; warranty_days?: number; price?: string; price_currency?: string; stock_qty?: number; ships_from_city?: string | null;
 };
 type Opt = { id: number; name: string };
 
@@ -46,7 +46,13 @@ export default function ListingForm({ values, categories, brands }: { values: Li
       </fieldset>
       <fieldset>
         <legend>Satış</legend>
-        <label>Fiyat (TL, KDV hariç)<input name="price" inputMode="decimal" defaultValue={values.price_tl} placeholder="ör. 12.500" /></label>
+        <label>Fiyat (KDV hariç)<input name="price" inputMode="decimal" defaultValue={values.price} placeholder="ör. 12.500,00" /></label>
+        <label>Para birimi
+          <select name="currency" defaultValue={values.price_currency ?? "TRY"}>
+            {Object.entries(CURRENCIES).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+          </select>
+        </label>
+        <p className="muted small">USD/EUR fiyatlar sitede günlük TCMB döviz satış kuruyla TL olarak gösterilir.</p>
         <label>Stok (adet)<input name="stock" type="number" min={1} required defaultValue={values.stock_qty ?? 1} /></label>
         <label>Gönderim şehri<input name="city" defaultValue={values.ships_from_city ?? ""} placeholder="Boş bırakılırsa satıcı şehri" /></label>
       </fieldset>

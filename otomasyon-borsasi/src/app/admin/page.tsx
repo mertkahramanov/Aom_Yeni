@@ -1,3 +1,4 @@
+import { HAS_PRICE } from "@/lib/listing";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 
@@ -14,7 +15,7 @@ export default async function AdminHome() {
     count("sellers", (q) => q.eq("status", "pending")),
     count("sellers", (q) => q.eq("status", "approved")),
     count("listings", (q) => q.eq("status", "draft")),
-    count("listings", (q) => q.eq("status", "draft").not("price_kurus", "is", null)),
+    count("listings", (q) => q.eq("status", "draft").or(HAS_PRICE)),
     count("listings", (q) => q.eq("status", "active")),
     count("reports", (q) => q.eq("status", "open")),
   ]);

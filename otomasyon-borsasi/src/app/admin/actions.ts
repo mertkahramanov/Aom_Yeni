@@ -4,19 +4,9 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { requireAdmin } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
-import { CONDITIONS } from "@/lib/listing";
+import { CONDITIONS, HAS_PRICE, priceFields } from "@/lib/listing";
 
 const text = (v: FormDataEntryValue | null) => String(v ?? "").trim();
-
-/** "12.345,50" veya "12345.50" → kuruş; boş → null */
-function parsePriceTL(raw: string): number | null | "invalid" {
-  const s = raw.replace(/\s|TL|₺/gi, "");
-  if (!s) return null;
-  const normalized = s.includes(",") ? s.replace(/\./g, "").replace(",", ".") : s;
-  const n = Number(normalized);
-  if (!Number.isFinite(n) || n <= 0) return "invalid";
-  return Math.round(n * 100);
-}
 
 // ---------------------------------------------------------------- satıcılar
 
@@ -63,19 +53,19 @@ export async function updateListing(form: FormData) {
   await requireAdmin();
   const id = text(form.get("id"));
   const back = text(form.get("back")) || "/admin/ilanlar";
-  const price = parsePriceTL(text(form.get("price")));
+  const price = priceFields(text(form.get("price")), text(form.get("currency")) || "TRY");
   const condition = text(form.get("condition"));
   const status = text(form.get("status"));
   const stock = Number(text(form.get("stock")));
 
   const fail = (m: string) => redirect(`${back}${back.includes("?") ? "&" : "?"}hata=${encodeURIComponent(m)}#i-${id}`);
-  if (price === "invalid") fail("Fiyat geçersiz.");
+  if (price === "invalid") return fail("Fiyat geçersiz.");
   if (!(condition in CONDITIONS)) fail("Durum geçersiz.");
   if (!Number.isInteger(stock) || stock < 0) fail("Stok geçersiz.");
 
   const supabase = await createClient();
   const { error } = await supabase.from("listings").update({
-    price_kurus: price,
+    ...price,
     condition,
     stock_qty: stock,
     test_note: text(form.get("test_note")) || null,
@@ -92,7 +82,7 @@ export async function publishPricedDrafts(form: FormData) {
   await requireAdmin();
   const sellerId = text(form.get("seller_id"));
   const supabase = await createClient();
-  let q = supabase.from("listings").update({ status: "active" }).eq("status", "draft").not("price_kurus", "is", null);
+  let q = supabase.from("listings").update({ status: "active" }).eq("status", "draft").or(HAS_PRICE);
   if (sellerId) q = q.eq("seller_id", sellerId);
   const { error } = await q;
   revalidatePath("/ara");

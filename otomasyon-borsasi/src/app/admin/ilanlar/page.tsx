@@ -1,14 +1,14 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
-import { CONDITIONS, type Condition } from "@/lib/listing";
+import { CONDITIONS, CURRENCIES, HAS_PRICE, priceInput, type Condition, type PriceFields } from "@/lib/listing";
 import { publishPricedDrafts, updateListing } from "../actions";
 
 const PAGE = 50;
 const STATUS: Record<string, string> = { draft: "Taslak", review: "İncelemede", active: "Yayında", sold_out: "Tükendi", removed: "Kaldırıldı" };
 
 type Search = { q?: string; durum?: string; satici?: string; fiyat?: string; sayfa?: string; hata?: string; yayinlandi?: string };
-type Row = {
-  id: string; slug: string; model: string; title: string; condition: Condition; price_kurus: number | null; stock_qty: number;
+type Row = PriceFields & {
+  id: string; slug: string; model: string; title: string; condition: Condition; stock_qty: number;
   status: string; test_note: string | null; warranty_days: number; brands: { name: string } | null; categories: { name: string } | null; listing_photos: { is_stock_image: boolean }[];
 };
 
@@ -19,15 +19,15 @@ export default async function AdminListings({ searchParams }: { searchParams: Pr
 
   let q = supabase
     .from("listings")
-    .select("id, slug, model, title, condition, price_kurus, stock_qty, status, test_note, warranty_days, brands(name), categories(name), listing_photos(is_stock_image)", { count: "exact" });
+    .select("id, slug, model, title, condition, price_kurus, price_currency, price_fx_cents, stock_qty, status, test_note, warranty_days, brands(name), categories(name), listing_photos(is_stock_image)", { count: "exact" });
   if (sp.q) {
     const safe = sp.q.replace(/[%,()"\\:*]/g, " ").trim();
     if (safe) q = q.or(`model.ilike."%${safe}%",title.ilike."%${safe}%"`);
   }
   if (sp.durum && sp.durum in STATUS) q = q.eq("status", sp.durum);
   if (sp.satici) q = q.eq("seller_id", sp.satici);
-  if (sp.fiyat === "var") q = q.not("price_kurus", "is", null);
-  if (sp.fiyat === "yok") q = q.is("price_kurus", null);
+  if (sp.fiyat === "var") q = q.or(HAS_PRICE);
+  if (sp.fiyat === "yok") q = q.is("price_kurus", null).is("price_fx_cents", null);
 
   const from = (page - 1) * PAGE;
   const { data, count } = await q.order("model").range(from, from + PAGE - 1);
@@ -68,7 +68,7 @@ export default async function AdminListings({ searchParams }: { searchParams: Pr
 
       <table className="table">
         <thead>
-          <tr><th>Model / ürün</th><th>Fiyat (TL, KDV hariç)</th><th>Durum sınıfı</th><th>Stok</th><th>Test notu</th><th>Garanti (gün)</th><th>Yayın</th><th></th></tr>
+          <tr><th>Model / ürün</th><th>Fiyat (KDV hariç)</th><th>Durum sınıfı</th><th>Stok</th><th>Test notu</th><th>Garanti (gün)</th><th>Yayın</th><th></th></tr>
         </thead>
         <tbody>
           {rows.map((r) => {
@@ -84,7 +84,11 @@ export default async function AdminListings({ searchParams }: { searchParams: Pr
                     <input type="hidden" name="back" value={back} />
                   </form>
                 </td>
-                <td><input form={fid} name="price" inputMode="decimal" size={9} defaultValue={r.price_kurus != null ? (r.price_kurus / 100).toLocaleString("tr-TR") : ""} /></td>
+                <td><input form={fid} name="price" inputMode="decimal" size={9} defaultValue={priceInput(r)} />
+                  <select form={fid} name="currency" defaultValue={r.price_currency} aria-label="Para birimi">
+                    {Object.entries(CURRENCIES).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+                  </select>
+                </td>
                 <td>
                   <select form={fid} name="condition" defaultValue={r.condition}>
                     {Object.entries(CONDITIONS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
