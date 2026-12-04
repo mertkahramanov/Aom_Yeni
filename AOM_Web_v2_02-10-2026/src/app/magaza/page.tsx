@@ -19,6 +19,7 @@ import { STEP_MOTOR_KOD_TOTAL } from "@/data/autonics-step-motor_23-10-2026";
 import { AI_MOTOR_KOD_TOTAL } from "@/data/autonics-kuyruk-ai-motor_23-10-2026";
 import { KABLO_AKSESUAR_KOD_TOTAL } from "@/data/autonics-kablo-aksesuar_23-10-2026";
 import { SINYAL_DONUSTURUCU_KOD_TOTAL } from "@/data/autonics-sinyal-donusturucu_23-10-2026";
+import { AUTONICS_KATALOG_TOTAL } from "@/data/autonics-katalog-2022";
 
 export const metadata: Metadata = {
   title: "Mağaza: Autonics, Gefran – Kontrol, Enkoder, SSR, Tristör | Ankara",
@@ -83,6 +84,8 @@ const MAIN_GROUPS: { id: string; title: string; ids: string[] | null; codes?: Co
       { href: "/magaza/kapali-cevrim-adim-motor-kodlari", title: "Autonics kapalı çevrim adım motoru kodları", total: AI_MOTOR_KOD_TOTAL },
       { href: "/magaza/kablo-aksesuar-kodlari", title: "Autonics bağlantı kablosu ve konnektör kodları", total: KABLO_AKSESUAR_KOD_TOTAL },
       { href: "/magaza/sinyal-donusturucu-kodlari", title: "Autonics sinyal dönüştürücü kodları", total: SINYAL_DONUSTURUCU_KOD_TOTAL },
+      // 04-12-2026: diğer listelerde olmayan Autonics kodları (2022 fiyat listesi, fiyatsız)
+      { href: "/magaza/autonics-kodlari", title: "Diğer Autonics sipariş kodları", total: AUTONICS_KATALOG_TOTAL },
     ],
   },
   { id: "ikinci-el", title: "2. El ürünler", ids: [] }, // kategoriler isUsedCategory ile otomatik eklenir

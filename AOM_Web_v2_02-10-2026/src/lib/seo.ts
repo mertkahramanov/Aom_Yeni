@@ -97,6 +97,8 @@ export const breadcrumbJsonLd = (items: { name: string; path: string }[]) => ({
 // [locale] ağacına yeni bir sayfa eklendiğinde ilgili satır buradan silinmeli.
 const TR_ONLY_PATHS = [
   "/oksijen-jeneratoru",
+  // Autonics tamamlayıcı kod kataloğu (04-12-2026, yalnızca TR)
+  "/magaza/autonics-kodlari",
   "/cerez-politikasi",
   "/kvkk-aydinlatma-metni",
   // Yaskawa sipariş kodu sayfaları (henüz çevrilmedi)

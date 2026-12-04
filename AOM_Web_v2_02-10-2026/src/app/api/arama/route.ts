@@ -27,6 +27,7 @@ import { SV_LINEER_SGX_SERIES } from "@/data/yaskawa-servo-lineer-sigmax-surucu"
 import { SV_S7MOTOR_SERIES } from "@/data/yaskawa-servo-sigma7-motor";
 import { SV_S7SURUCU_SERIES } from "@/data/yaskawa-servo-sigma7-surucu";
 import { SV_SXMOTOR_SERIES } from "@/data/yaskawa-servo-sigmax-motor";
+import { AUTONICS_KATALOG_SERIES, codeAnchor } from "@/data/autonics-katalog-2022";
 
 // Site içi arama (14-10-2026): ürün kodu / model adıyla arama, eşleşen sayfaya (ve kod
 // sayfalarında doğrudan ilgili satıra #kod çapa bağlantısıyla) yönlendirir.
@@ -70,6 +71,8 @@ const CODE_SETS: [string, string, CodeSeries[]][] = [
   ["servo-sigma7-motor-kodlari", "Yaskawa", SV_S7MOTOR_SERIES],
   ["servo-sigma7-surucu-kodlari", "Yaskawa", SV_S7SURUCU_SERIES],
   ["servo-sigmax-motor-kodlari", "Yaskawa", SV_SXMOTOR_SERIES],
+  // 04-12-2026: Autonics tamamlayıcı kod kataloğu (2022 fiyat listesi, fiyatsız)
+  ["autonics-kodlari", "Autonics", AUTONICS_KATALOG_SERIES],
 ];
 
 const up = (s: string) => s.toLocaleUpperCase("tr-TR");
@@ -140,7 +143,7 @@ function buildIndex(): Hit[] {
         idx.push({
           code,
           label: `${brand} ${code} — ${name}`,
-          href: `${pageHref}#${code}`,
+          href: `${pageHref}#${codeAnchor(code)}`,
           group: pageHref,
           groupLabel: `${brand} ${name}`,
         });
