@@ -1,0 +1,1397 @@
+{
+ "2el-mean-well-mdr-40-24": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Mean Well MDR-40-24, DIN raya takılan tek çıkışlı endüstriyel güç kaynağıdır. 85–264 V AC girişten 24 V DC, 1,7 A (40,8 W) verir; tipik verimi %88, DC OK röle çıkışı vardır.",
+  "specs": [
+   [
+    "Giriş gerilimi",
+    "85–264 V AC / 120–370 V DC"
+   ],
+   [
+    "Çıkış gerilimi",
+    "24 V DC (ayar aralığı 24–30 V)"
+   ],
+   [
+    "Çıkış akımı",
+    "1,7 A"
+   ],
+   [
+    "Güç",
+    "40,8 W"
+   ],
+   [
+    "Çıkış sayısı",
+    "1"
+   ],
+   [
+    "Verim",
+    "%88 (tipik)"
+   ],
+   [
+    "Koruma",
+    "Kısa devre, aşırı yük, aşırı gerilim"
+   ],
+   [
+    "DC OK çıkışı",
+    "Röle kontağı, maks. 30 V / 1 A rezistif"
+   ],
+   [
+    "Montaj",
+    "DIN ray (TS-35/7,5 veya 15)"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-20…+70 °C (güç düşürme eğrisine göre)"
+   ],
+   [
+    "Ölçüler",
+    "40 × 90 × 100 mm (G×Y×D)"
+   ],
+   [
+    "Ağırlık",
+    "0,3 kg"
+   ]
+  ],
+  "seoTitle": "Mean Well MDR-40-24 DIN Ray Güç Kaynağı 24 V 40 W",
+  "metaDescription": "Mean Well MDR-40-24 DIN ray güç kaynağı: 85–264 V AC giriş, 24 V DC 1,7 A çıkış, DC OK rölesi, 40 mm genişlik. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Mean Well MDR-40-24, MDR-40 serisinden 40 W sınıfı tek çıkışlı bir DIN ray güç kaynağıdır. Kumanda panolarında PLC, sensör ve röle devrelerini 24 V DC ile beslemek için kullanılır. Tam aralıklı 85–264 V AC (120–370 V DC) girişi, doğal hava ile soğutması ve güç var LED'i bulunur.",
+   "Çıkış 24 V DC'de 1,7 A'dir ve 24–30 V arasında ayarlanabilir. Kısa devre, aşırı yük (sabit akım sınırlama) ve aşırı gerilim korumalıdır; maks. 30 V / 1 A rezistif DC OK röle kontağı vardır. TS-35/7,5 veya 15 DIN raya takılır; ölçüleri 40 × 90 × 100 mm, ağırlığı 0,3 kg'dır. Çalışma sıcaklığı -20…+70 °C'dir, yüksek sıcaklıkta güç düşürme eğrisine uyulmalıdır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "MDR-40-24",
+   "Mean Well MDR-40-24",
+   "MDR-40-24 2. el",
+   "Mean Well DIN ray güç kaynağı",
+   "Mean Well MDR serisi",
+   "24 V 40 W güç kaynağı"
+  ],
+  "image": {
+   "src": "/magaza/mean-well-mdr-40-24_05-12-2026.jpg",
+   "alt": "Mean Well MDR-40-24 DIN ray güç kaynağı"
+  },
+  "source": {
+   "label": "Mean Well MDR-40 serisi datasheet (PDF, 2024-10-30)",
+   "url": "https://www.meanwell.com/Upload/PDF/MDR-40/MDR-40-SPEC.PDF"
+  }
+ },
+ "2el-mean-well-lrs-75-24": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Mean Well LRS-75-24, pano içine monte edilen kasalı tek çıkışlı anahtarlamalı güç kaynağıdır. 85–264 V AC girişten 24 V DC, 3,2 A (76,8 W) verir; tipik verimi %90'dır.",
+  "specs": [
+   [
+    "Giriş gerilimi",
+    "85–264 V AC / 120–373 V DC"
+   ],
+   [
+    "Çıkış gerilimi",
+    "24 V DC (ayar aralığı 21,6–28,8 V)"
+   ],
+   [
+    "Çıkış akımı",
+    "3,2 A"
+   ],
+   [
+    "Güç",
+    "76,8 W"
+   ],
+   [
+    "Çıkış sayısı",
+    "1"
+   ],
+   [
+    "Verim",
+    "%90 (tipik)"
+   ],
+   [
+    "Koruma",
+    "Aşırı yük (hiccup), aşırı gerilim (28,8–33,6 V)"
+   ],
+   [
+    "Montaj",
+    "Pano içi (kasalı)"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-30…+70 °C (güç düşürme eğrisine göre)"
+   ],
+   [
+    "Ölçüler",
+    "99 × 97 × 30 mm (U×G×Y)"
+   ],
+   [
+    "Ağırlık",
+    "0,23 kg"
+   ]
+  ],
+  "seoTitle": "Mean Well LRS-75-24 Güç Kaynağı 24 V 3,2 A 75 W",
+  "metaDescription": "Mean Well LRS-75-24 kasalı güç kaynağı: 85–264 V AC giriş, 24 V DC 3,2 A çıkış, %90 verim, 99 × 97 × 30 mm. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Mean Well LRS-75-24, LRS-75 serisinden 75 W sınıfı tek çıkışlı, kasalı (pano içi) anahtarlamalı güç kaynağıdır. Makine ve otomasyon panolarında 24 V DC yükleri beslemek için kullanılır. 85–264 V AC veya 120–373 V DC girişle çalışır, tipik verimi %90'dır.",
+   "Çıkış 24 V DC'de 3,2 A'dir ve 21,6–28,8 V arasında ayarlanabilir. Aşırı yükte hiccup modunda korunur ve hata kalkınca kendiliğinden toparlanır; 28,8–33,6 V'ta aşırı gerilim koruması çıkışı keser. Ölçüleri 99 × 97 × 30 mm, ağırlığı 0,23 kg'dır; çalışma sıcaklığı -30…+70 °C'dir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "LRS-75-24",
+   "Mean Well LRS-75-24",
+   "LRS-75-24 2. el",
+   "Mean Well kasalı güç kaynağı",
+   "Mean Well LRS serisi",
+   "24 V 75 W güç kaynağı"
+  ],
+  "image": {
+   "src": "/magaza/mean-well-lrs-75-24_05-12-2026.jpg",
+   "alt": "Mean Well LRS-75-24 kasalı güç kaynağı"
+  },
+  "source": {
+   "label": "Mean Well LRS-75 serisi datasheet (PDF, 2025-04-07)",
+   "url": "https://www.meanwell.com/Upload/PDF/LRS-75/LRS-75-SPEC.PDF"
+  }
+ },
+ "2el-omron-my2n-gs-dc24": {
+  "durum": "kismi",
+  "kontrol": "05-12-2026",
+  "not": "Omron'da MY2N-GS DC24 için güncel ürün sayfası yok (Avrupa'da üretimden kalktı); global datasheet (ia.omron.com) 403 verdi. Değerler Omron'un üretimden kaldırma duyurusundaki MY2-GS karakteristik tablosundan; bobin verileri (direnç, akım, çekme gerilimi) alınamadı.",
+  "summary": "Omron MY2N-GS DC24, 24 V DC bobinli, 2 C/O kontaklı, LED ve mekanik göstergeli 8 pinli soketli minyatür güç rölesidir. Kontakları 250 V AC'de 7 A rezistif yükü anahtarlar.",
+  "specs": [
+   [
+    "Kontak",
+    "2 C/O (DPDT)"
+   ],
+   [
+    "Bobin",
+    "24 V DC"
+   ],
+   [
+    "Kontak akımı",
+    "7 A (nominal taşıma akımı)"
+   ],
+   [
+    "Nominal yük (rezistif)",
+    "7 A 250 V AC / 7 A 30 V DC"
+   ],
+   [
+    "Maks. kontak gerilimi",
+    "250 V AC, 220 V DC"
+   ],
+   [
+    "Pin",
+    "8 pin (oktal, soketli)"
+   ],
+   [
+    "Montaj",
+    "Soket üzerine (plug-in)"
+   ],
+   [
+    "Göstergeler",
+    "LED ve mekanik çalışma göstergesi"
+   ],
+   [
+    "Çekme / bırakma süresi",
+    "Maks. 20 ms / maks. 20 ms"
+   ],
+   [
+    "Mekanik ömür",
+    "50.000.000 çevrim"
+   ],
+   [
+    "Ortam sıcaklığı",
+    "-40…+70 °C (LED'li modeller)"
+   ],
+   [
+    "Muadil tip",
+    "MY2N-GS-R DC24 (Omron'un önerdiği yeni model)"
+   ],
+   [
+    "Uyumlu soket",
+    "PYF08A-N, PYFZ-08-E, PYF-08-PU (DIN ray); PY08-02 (PCB)"
+   ],
+   [
+    "Ağırlık",
+    "Yaklaşık 35 g"
+   ]
+  ],
+  "seoTitle": "Omron MY2N-GS DC24 Röle 2 C/O 24 V DC 8 Pin",
+  "metaDescription": "Omron MY2N-GS DC24 minyatür güç rölesi: 24 V DC bobin, 2 C/O kontak, 7 A 250 V AC, LED ve mekanik gösterge, 8 pin. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Omron MY2N-GS DC24, MY-GS serisinden 2 kutuplu (DPDT) minyatür güç rölesidir. Kumanda panolarında sinyal çoğaltma ve küçük yükleri anahtarlamak için soket üzerine takılarak kullanılır. Model kodundaki N harfi LED çalışma göstergesini belirtir; serinin tüm modellerinde mekanik çalışma göstergesi standarttır.",
+   "Omron verilerine göre MY2-GS ailesinde nominal rezistif yük 7 A 250 V AC / 7 A 30 V DC, maksimum kontak gerilimi 250 V AC / 220 V DC, çekme ve bırakma süresi en fazla 20 ms, mekanik ömür 50 milyon çevrimdir. Model Avrupa'da üretimden kaldırılmıştır (son sipariş Temmuz 2023); Omron yerine MY2N-GS-R DC24'ü önerir. Yeni modelin gövde ve montaj ölçüleri aynıdır ancak kontak değerleri farklıdır (10 A).",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "MY2N-GS DC24",
+   "Omron MY2N-GS DC24",
+   "MY2N-GS DC24 2. el",
+   "Omron röle 24 V DC",
+   "Omron MY-GS serisi",
+   "MY2N-GS-R DC24 muadili"
+  ],
+  "image": {
+   "src": "/magaza/omron-my2n-gs-dc24_05-12-2026.jpg",
+   "alt": "Omron MY2N-GS DC24 minyatür güç rölesi"
+  },
+  "source": {
+   "label": "Omron Europe MY-GS serisi üretimden kaldırma duyurusu (PDF, Nisan 2023)",
+   "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/my-gs_series_(europe)_discontinuation_notice_en.pdf?v=1"
+  }
+ },
+ "2el-omron-e3z-d61": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Omron E3Z-D61, dahili amplifikatörlü kompakt cisimden yansımalı fotoelektrik sensördür. 100 mm'ye kadar algılar, NPN çıkışlıdır, 12–24 V ile beslenir ve 1 ms tepki süresine sahiptir.",
+  "specs": [
+   [
+    "Algılama tipi",
+    "Cisimden yansımalı (diffuse) fotoelektrik sensör"
+   ],
+   [
+    "Algılama mesafesi",
+    "0–100 mm"
+   ],
+   [
+    "Çıkış",
+    "NPN"
+   ],
+   [
+    "Çalışma modu",
+    "Light-ON / Dark-ON"
+   ],
+   [
+    "Besleme gerilimi",
+    "12–24 V"
+   ],
+   [
+    "Tepki süresi",
+    "1 ms"
+   ],
+   [
+    "Ayar",
+    "Manuel"
+   ],
+   [
+    "Gövde",
+    "Dikdörtgen, PBT"
+   ],
+   [
+    "Bağlantı",
+    "Kablolu, 2 m"
+   ],
+   [
+    "Özellikler",
+    "Karşılıklı girişim önleme, geniş ışın"
+   ],
+   [
+    "Ölçüler",
+    "10,8 × 31 × 20 mm (G×Y×D)"
+   ]
+  ],
+  "seoTitle": "Omron E3Z-D61 Fotoelektrik Sensör 100 mm NPN",
+  "metaDescription": "Omron E3Z-D61 cisimden yansımalı fotoelektrik sensör: 100 mm algılama, NPN çıkış, 1 ms tepki, 12–24 V, 2 m kablo. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Omron E3Z-D61, E3Z serisinden dahili amplifikatörlü kompakt fotoelektrik sensördür. Cisimden yansımalı (diffuse) çalışır, yani ayrı reflektör veya alıcı gerektirmeden önündeki nesneyi algılar. Konveyör, paketleme ve montaj hatlarında nesne varlığı kontrolünde kullanılır.",
+   "Algılama mesafesi 0–100 mm, çıkışı NPN'dir; Light-ON veya Dark-ON çalışma seçilebilir. Tepki süresi 1 ms, besleme 12–24 V'tur. PBT dikdörtgen gövde 10,8 × 31 × 20 mm ölçülerindedir, 2 m kablolu bağlantılıdır ve karşılıklı girişim önleme özelliği vardır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "E3Z-D61",
+   "Omron E3Z-D61",
+   "E3Z-D61 2. el",
+   "Omron fotoelektrik sensör",
+   "Omron E3Z serisi",
+   "E3Z-D61 2M"
+  ],
+  "image": {
+   "src": "/magaza/omron-e3z-d61_05-12-2026.jpg",
+   "alt": "Omron E3Z-D61 fotoelektrik sensör"
+  },
+  "source": {
+   "label": "Omron Europe ürün sayfası (E3Z-D61 2M)",
+   "url": "https://industrial.omron.eu/en/products/E3Z-D61-2M"
+  }
+ },
+ "2el-panasonic-cx-421": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Panasonic CX-421, CX-400 Ver.2 serisinden cisimden yansımalı kompakt fotoelektrik sensördür. 300 mm algılama mesafesi, NPN açık kollektör çıkışı, 12–24 V DC beslemesi ve IP67 koruması vardır.",
+  "specs": [
+   [
+    "Algılama tipi",
+    "Cisimden yansımalı (diffuse) fotoelektrik sensör"
+   ],
+   [
+    "Algılama mesafesi",
+    "300 mm (200 × 200 mm beyaz mat kâğıt)"
+   ],
+   [
+    "Çıkış",
+    "NPN açık kollektör, maks. 100 mA, maks. 30 V DC"
+   ],
+   [
+    "Çalışma modu",
+    "Light-ON / Dark-ON seçilebilir"
+   ],
+   [
+    "Besleme gerilimi",
+    "12–24 V DC ±%10"
+   ],
+   [
+    "Akım tüketimi",
+    "Maks. 13 mA"
+   ],
+   [
+    "Tepki süresi",
+    "Maks. 1 ms"
+   ],
+   [
+    "Işık kaynağı",
+    "Kızılötesi LED, 860 nm"
+   ],
+   [
+    "Gövde",
+    "PBT, lens akrilik"
+   ],
+   [
+    "Bağlantı",
+    "3 damarlı 0,2 mm² kablo, 2 m"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP67 (IEC)"
+   ],
+   [
+    "Ortam sıcaklığı",
+    "-25…+55 °C"
+   ],
+   [
+    "Ağırlık",
+    "Yaklaşık 50 g (net)"
+   ]
+  ],
+  "seoTitle": "Panasonic CX-421 Fotoelektrik Sensör 300 mm NPN",
+  "metaDescription": "Panasonic CX-421 cisimden yansımalı fotoelektrik sensör: 300 mm algılama, NPN açık kollektör, 12–24 V DC, IP67, 2 m kablo. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Panasonic CX-421, CX-400 Ver.2 serisinden kompakt, cisimden yansımalı (diffuse) fotoelektrik sensördür. Ayrı reflektör veya alıcı gerektirmeden opak, yarı saydam ve saydam nesneleri algılar; konveyör ve makine üzerindeki nesne algılama işlerinde kullanılır. Kızılötesi LED (860 nm) ışık kaynağı vardır.",
+   "Algılama mesafesi 300 mm'dir (200 × 200 mm beyaz mat kâğıtla). Çıkışı maks. 100 mA NPN açık kollektördür ve kısa devre korumalıdır; Light-ON veya Dark-ON seçilebilir. Besleme 12–24 V DC ±%10, akım tüketimi en fazla 13 mA, tepki süresi en fazla 1 ms'dir. Otomatik girişim önleme sayesinde iki sensör yan yana takılabilir. Koruma sınıfı IP67'dir, 2 m kablolu gelir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "CX-421",
+   "Panasonic CX-421",
+   "CX-421 2. el",
+   "Panasonic fotoelektrik sensör",
+   "Panasonic CX-400 serisi",
+   "CX-400 Ver.2"
+  ],
+  "image": {
+   "src": "/magaza/panasonic-cx-421_05-12-2026.jpg",
+   "alt": "Panasonic CX-421 fotoelektrik sensör"
+  },
+  "source": {
+   "label": "Panasonic Industry ürün sayfası (CX-421)",
+   "url": "https://industry.panasonic.com/global/en/products/fasys/sensor/photoelectric/number/cx-421"
+  }
+ },
+ "2el-weidmuller-zdu-2-5": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Weidmüller ZDU 2.5, yaylı (tension clamp) bağlantılı geçişli ray klemensidir. 2,5 mm² kesit, 24 A anma akımı ve 800 V anma gerilimi vardır; 5,1 mm genişliğindedir.",
+  "specs": [
+   [
+    "Anma akımı",
+    "24 A"
+   ],
+   [
+    "Anma gerilimi",
+    "800 V"
+   ],
+   [
+    "Bağlantı tipi",
+    "Yaylı (tension clamp)"
+   ],
+   [
+    "Ölçüler",
+    "5,1 × 59,3 × 38,5 mm (G × Y × D)"
+   ],
+   [
+    "Ağırlık",
+    "6,925 g"
+   ],
+   [
+    "Renk",
+    "Koyu bej"
+   ],
+   [
+    "Ortam sıcaklığı",
+    "-60…85 °C"
+   ],
+   [
+    "Onay",
+    "cURus (E60693), RoHS uyumlu"
+   ],
+   [
+    "Sipariş no",
+    "1608510000"
+   ]
+  ],
+  "seoTitle": "Weidmüller ZDU 2.5 Yaylı Ray Klemensi 2,5 mm²",
+  "metaDescription": "Weidmüller ZDU 2.5 (1608510000) yaylı geçişli ray klemensi: 2,5 mm², 24 A, 800 V, 5,1 mm genişlik, koyu bej. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Weidmüller ZDU 2.5 (sipariş no 1608510000), Z serisinden yaylı (tension clamp) bağlantılı geçişli ray klemensidir. Vida gerektirmeyen yaylı bağlantı sayesinde kablolar hızlı bağlanır ve titreşimde gevşemez; kumanda panolarında DIN ray üzerinde kullanılır.",
+   "Anma kesiti 2,5 mm², anma akımı 24 A, anma gerilimi 800 V'tur. Ölçüleri 5,1 × 59,3 × 38,5 mm (genişlik × yükseklik × derinlik), ağırlığı 6,925 g'dır; rengi koyu bejdir. cURus onaylı (E60693) ve RoHS uyumludur.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "ZDU 2.5",
+   "ZDU 2,5",
+   "Weidmüller ZDU 2.5",
+   "1608510000",
+   "ZDU 2.5 2. el",
+   "Weidmüller yaylı klemens"
+  ],
+  "image": {
+   "src": "/magaza/weidmuller-zdu-2-5_05-12-2026.jpg",
+   "alt": "Weidmüller ZDU 2.5 yaylı geçişli ray klemensi"
+  },
+  "source": {
+   "label": "Weidmüller ürün sayfası (1608510000)",
+   "url": "https://eshop.weidmueller.com/en/zdu-2-5/p/1608510000"
+  }
+ },
+ "2el-phoenix-contact-ut-2-5": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Phoenix Contact UT 2,5, vidalı bağlantılı geçişli ray klemensidir. 2,5 mm² anma kesiti, 24 A anma akımı ve 1000 V anma gerilimi vardır; 0,14–4 mm² iletken bağlanır.",
+  "specs": [
+   [
+    "Anma akımı",
+    "24 A"
+   ],
+   [
+    "Anma gerilimi",
+    "1000 V"
+   ],
+   [
+    "Kutup sayısı",
+    "2 bağlantı noktası"
+   ],
+   [
+    "Bağlantı tipi",
+    "Vidalı"
+   ],
+   [
+    "Bağlanabilir kesit",
+    "0,14–4 mm²"
+   ],
+   [
+    "Montaj",
+    "NS 35/7,5 ve NS 35/15 DIN ray"
+   ],
+   [
+    "Renk",
+    "Gri (RAL 7042)"
+   ],
+   [
+    "Sipariş no",
+    "3044076"
+   ]
+  ],
+  "seoTitle": "Phoenix Contact UT 2,5 Vidalı Ray Klemensi 2,5 mm²",
+  "metaDescription": "Phoenix Contact UT 2,5 (3044076) vidalı geçişli ray klemensi: 2,5 mm², 24 A, 1000 V, 0,14–4 mm² iletken, NS 35 DIN ray. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Phoenix Contact UT 2,5 (sipariş no 3044076), UT serisinden vidalı bağlantılı, iki bağlantı noktalı geçişli ray klemensidir. Kumanda ve dağıtım panolarında kablo bağlantılarını DIN ray üzerinde düzenli şekilde toplamak için kullanılır.",
+   "Anma kesiti 2,5 mm², bağlanabilir iletken kesiti 0,14–4 mm²'dir. Anma akımı 24 A, anma gerilimi 1000 V'tur. NS 35/7,5 ve NS 35/15 DIN raylara takılır, rengi gridir (RAL 7042). Aynı serinin UT 2,5-PE topraklama klemensi ve D-UT 2,5/10 kapak plakası ile birlikte kullanılır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "UT 2,5",
+   "UT 2.5",
+   "Phoenix Contact UT 2,5",
+   "3044076",
+   "UT 2,5 2. el",
+   "Phoenix Contact ray klemensi"
+  ],
+  "image": {
+   "src": "/magaza/phoenix-contact-ut-2-5_05-12-2026.jpg",
+   "alt": "Phoenix Contact UT 2,5 vidalı geçişli ray klemensi"
+  },
+  "source": {
+   "label": "Phoenix Contact ürün sayfası (3044076)",
+   "url": "https://www.phoenixcontact.com/en-pc/products/feed-through-terminal-block-ut-25-3044076"
+  }
+ },
+ "2el-eaton-pl9-c4-2": {
+  "durum": "bulunamadi",
+  "kontrol": "05-12-2026",
+  "not": "Eaton sitesi otomatik okumaya 403 veriyor; Chrome'da arama sayfası da açılmadı. Resmi sayfa bulunamadı."
+ },
+ "2el-schneider-electric-ic65n-c16a": {
+  "durum": "kismi",
+  "kontrol": "05-12-2026",
+  "not": "Girdide kutup sayısı yok. Schneider'de iC65N C16A hem 1P (A9F18116) hem 2P (A9F18216, ayrıca 3P/4P) olarak var; specs'e iki datasheet'te ortak olan değerler yazıldı, kutuba bağlı değerler (gerilim, genişlik, ağırlık) 1P/2P ayrı verildi. Kutup sayısı ürün üzerinden kontrol edilmeli.",
+  "summary": "Schneider Electric iC65N C16A, Acti9 iC65 serisinden C eğrili 16 A minyatür devre kesicidir (otomatik sigorta). IEC 60898-1'e göre 6 kA kesme kapasitesine sahiptir, DIN raya klipsle takılır ve 1–25 mm² rijit iletken kabul eder.",
+  "specs": [
+   [
+    "Anma akımı",
+    "16 A (30 °C'de)"
+   ],
+   [
+    "Karakteristik / sınıf",
+    "C eğrisi"
+   ],
+   [
+    "Kesme kapasitesi",
+    "6 kA (Icn, IEC 60898-1)"
+   ],
+   [
+    "Anma gerilimi",
+    "230 V AC (1P) / 400 V AC (2P), 50/60 Hz"
+   ],
+   [
+    "Manyetik açma sınırı",
+    "5–10 × In"
+   ],
+   [
+    "Darbe dayanım gerilimi (Uimp)",
+    "4 kV"
+   ],
+   [
+    "Yalıtım gerilimi (Ui)",
+    "500 V AC"
+   ],
+   [
+    "Bağlantı",
+    "Tünel tip klemens, 1–25 mm² rijit / 1–16 mm² esnek"
+   ],
+   [
+    "Montaj",
+    "DIN ray (klipsli)"
+   ],
+   [
+    "Ölçüler",
+    "Yükseklik 94 mm, derinlik 78,5 mm; genişlik 1P: 2 × 9 mm modül, 2P: 4 × 9 mm modül"
+   ],
+   [
+    "Ağırlık",
+    "106 g (1P) / 209 g (2P)"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP20"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-35…70 °C"
+   ],
+   [
+    "Ömür",
+    "Mekanik 20.000, elektriksel 10.000 çevrim"
+   ]
+  ],
+  "seoTitle": "Schneider iC65N C16A Otomatik Sigorta C 16 A 6 kA",
+  "metaDescription": "iC65N C16A Schneider Electric Acti9 otomatik sigorta: C eğrisi, 16 A, 6 kA (IEC 60898-1), DIN ray montaj. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Schneider Electric iC65N C16A, Acti9 iC65 ürün ailesine ait termik-manyetik bir minyatür devre kesicidir. C eğrisi ile 16 A anma akımında (30 °C) çalışır; IEC 60898-1'e göre 6 kA kesme kapasitesine sahiptir ve dağıtım panolarında hat koruması için kullanılır. Ayırma (izolasyon) için uygundur, DIN raya klipsle takılır.",
+   "Manyetik açma sınırı 5–10 × In, darbe dayanım gerilimi 4 kV, yalıtım gerilimi 500 V AC'dir. Tünel tip klemenslere 1–25 mm² rijit veya 1–16 mm² esnek iletken bağlanır (sıkma torku 2,5 N·m, soyma boyu 14 mm). 1 kutuplu modeli (A9F18116) 230 V AC, 2 kutuplu modeli (A9F18216) 400 V AC içindir. Schneider her iki referansı da satıştan kaldırmıştır (1P: 29 Mayıs 2024, 2P: 22 Şubat 2025); 2P için üretici yerine geçen bir model belirtmemiştir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "iC65N C16A",
+   "Schneider iC65N C16A",
+   "iC65N C16A 2. el",
+   "Schneider otomatik sigorta",
+   "Acti9 iC65N",
+   "C16 minyatür devre kesici"
+  ],
+  "image": {
+   "src": "/magaza/schneider-electric-ic65n-c16a_05-12-2026.jpg",
+   "alt": "Schneider Electric iC65N C16A otomatik sigorta"
+  },
+  "source": {
+   "label": "Schneider Electric A9F18116 ürün veri sayfası (PDF)",
+   "url": "https://download.se.com/files?p_Doc_Ref=A9F18116_DATASHEET&p_File_Name=A9F18116_DATASHEET_GB_en-GB.pdf&p_enDocType=Product+Data+Sheet"
+  }
+ },
+ "2el-delta-asd-b2-0421-b": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Delta ASD-B2-0421-B, ASDA-B2 serisi 400 W AC servo sürücüdür. Tek faz 200–255 V AC veya üç faz 170–255 V AC ile beslenir, sürekli çıkış akımı 2,6 A rms'dir; konum, hız ve tork kontrol modlarını destekler.",
+  "specs": [
+   [
+    "Güç",
+    "400 W"
+   ],
+   [
+    "Besleme gerilimi",
+    "1 faz 200–255 V AC veya 3 faz 170–255 V AC, 50/60 Hz ±%5"
+   ],
+   [
+    "Giriş akımı",
+    "1,86 A rms (3 faz) / 4,5 A rms (1 faz)"
+   ],
+   [
+    "Nominal akım",
+    "2,6 A rms (sürekli çıkış akımı)"
+   ],
+   [
+    "Enkoder",
+    "17 bit (160.000 darbe/devir)"
+   ],
+   [
+    "Kontrol / haberleşme",
+    "Konum, hız, tork modu; RS-232 / RS-485"
+   ],
+   [
+    "Darbe girişi",
+    "Diferansiyel 500 k / 4 Mpps, açık kollektör 200 kpps"
+   ],
+   [
+    "Analog komut",
+    "0 … ±10 V DC"
+   ],
+   [
+    "Rejeneratif direnç",
+    "Dahili"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP20"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "0–55 °C (45 °C üzerinde zorlamalı soğutma gerekir)"
+   ],
+   [
+    "Ağırlık",
+    "1,07 kg"
+   ]
+  ],
+  "seoTitle": "Delta ASD-B2-0421-B ASDA-B2 Servo Sürücü 400 W",
+  "metaDescription": "ASD-B2-0421-B Delta ASDA-B2 servo sürücü: 400 W, 1/3 faz 220 V AC, 2,6 A rms çıkış, konum/hız/tork modu, RS-485. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Delta ASD-B2-0421-B, ASDA-B2 genel amaçlı AC servo sürücü serisinin 400 W modelidir. Model kodundaki '21' 220 V tek faz / üç faz girişi, 'B' standart tipi gösterir. Dahili konum, hız ve tork kontrol modları vardır; hız ve tork, parametrelerle veya ±10 V analog girişle kontrol edilebilir. Diferansiyel darbe girişi 4 Mpps'e kadar çıkar, RS-232 / RS-485 haberleşmesi bulunur.",
+   "Katalogda 400 W sürücü için sürekli çıkış akımı 2,6 A rms, giriş akımı üç fazda 1,86 A rms, tek fazda 4,5 A rms olarak verilir. 400 W ve üzeri ASDA-B2 sürücülerde rejeneratif direnç dahilidir. Delta'nın bu sürücü için önerdiği motorlar arasında ECMA-C△0604□S (düşük atalet, 400 W), ECMA-C△0604□H (yüksek atalet, 400 W), ECMA-E△1305□S (orta atalet, 500 W) ve ECMA-G△1303□S (yüksek atalet, 300 W) yer alır. Çalışma sıcaklığı 0–55 °C'dir, 45 °C üzerinde zorlamalı soğutma gerekir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "ASD-B2-0421-B",
+   "Delta ASD-B2-0421-B",
+   "ASD-B2-0421-B 2. el",
+   "Delta servo sürücü",
+   "ASDA-B2",
+   "400 W servo sürücü"
+  ],
+  "image": {
+   "src": "/magaza/delta-asd-b2-0421-b_05-12-2026.jpg",
+   "alt": "Delta ASDA-B2 servo sürücü ve servo motor"
+  },
+  "source": {
+   "label": "Delta ASDA-B2 serisi katalog (PDF)",
+   "url": "https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/ASDA-B2/DELTA_IA-ASDA_ASDA-B2_C_EN_20211018_Web.pdf"
+  }
+ },
+ "2el-delta-ecma-c20604rs": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Delta ECMA-C20604RS, ASDA-B2 serisi sürücülerle kullanılan 220 V sınıfı düşük ataletli AC servo motordur. 400 W güç, 1,27 N·m nominal tork, 3000 dev/dk nominal devir ve 17 bit artımlı enkoder sunar.",
+  "specs": [
+   [
+    "Güç",
+    "400 W"
+   ],
+   [
+    "Nominal tork",
+    "1,27 N·m"
+   ],
+   [
+    "Maksimum tork",
+    "3,82 N·m"
+   ],
+   [
+    "Nominal devir",
+    "3000 dev/dk"
+   ],
+   [
+    "Besleme gerilimi",
+    "220 V sınıfı"
+   ],
+   [
+    "Nominal akım",
+    "2,6 A"
+   ],
+   [
+    "Maksimum akım",
+    "7,8 A"
+   ],
+   [
+    "Enkoder",
+    "17 bit artımlı (incremental)"
+   ],
+   [
+    "Fren",
+    "Yok"
+   ],
+   [
+    "Flanş",
+    "60 mm"
+   ],
+   [
+    "Mil",
+    "Kamalı, vida delikli, yağ keçeli"
+   ],
+   [
+    "Rotor ataleti",
+    "0,277 × 10⁻⁴ kg·m²"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP65 (yağ keçeli modelde veya su geçirmez konnektörle)"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "0–40 °C"
+   ],
+   [
+    "Ağırlık",
+    "1,6 kg"
+   ]
+  ],
+  "seoTitle": "Delta ECMA-C20604RS Servo Motor 400 W 60 mm",
+  "metaDescription": "Delta ECMA-C20604RS AC servo motor: 400 W, 1,27 N·m, 3000 dev/dk, 60 mm flanş, 17 bit enkoder, frensiz. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Delta ECMA-C20604RS, Delta'nın ECMA düşük ataletli (C tipi, 220 V / 3000 dev/dk) AC servo motor ailesindendir ve ASDA-B2 servo sürücülerle birlikte kullanılır. Motor 400 W nominal güç, 1,27 N·m nominal tork, 3,82 N·m maksimum tork ve 3000 dev/dk nominal devir değerlerine sahiptir; flanş ölçüsü 60 mm'dir.",
+   "Model kodundaki '2' 17 bit artımlı enkoderi, 'R' ise frensiz, yağ keçeli, kamalı ve vida delikli mil yapısını gösterir. Nominal akım 2,6 A, maksimum akım 7,8 A, rotor ataleti 0,277 × 10⁻⁴ kg·m² ve frensiz ağırlık 1,6 kg'dır. Delta kataloğunda 400 W sınıfı için eşleşen sürücü ASD-B2-0421-B'dir. Yağ keçeli modelde koruma sınıfı IP65'tir; çalışma sıcaklığı 0–40 °C'dir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "ECMA-C20604RS",
+   "Delta ECMA-C20604RS",
+   "ECMA-C20604RS 2. el",
+   "Delta servo motor",
+   "Delta ECMA servo motor",
+   "ASDA-B2 servo motor"
+  ],
+  "image": {
+   "src": "/magaza/delta-ecma-c20604rs_05-12-2026.jpg",
+   "alt": "Delta ECMA-C20604RS AC servo motor (ECMA / ASDA-B2 serisi temsili görsel)"
+  },
+  "source": {
+   "label": "Delta ASDA-B2 servo sürücü ve motor kataloğu (PDF, deltaww.com, 2021)",
+   "url": "https://www.deltaww.com/IA/downloadcenter/catalogue/2.Motion/ASDA-B2/DELTA_IA-ASDA_ASDA-B2_C_EN_20211018_Web.pdf"
+  }
+ },
+ "2el-inovance-sv660n": {
+  "durum": "kismi",
+  "kontrol": "05-12-2026",
+  "not": "Girdideki 'SV660N' tam sipariş kodu değil, seri adı. Güç/akım gibi model değerleri tam koda (ör. SV660NS2R8I) bağlı; yalnızca seri düzeyindeki resmi bilgiler yazıldı.",
+  "summary": "Inovance SV660N, tek eksenli EtherCAT servo sürücü serisidir. 0,1–7,5 kW güç aralığı, 125 µs EtherCAT çevrim süresi, 23 bit mutlak enkoder desteği ve SIL3 STO güvenlik fonksiyonu sunar.",
+  "specs": [
+   [
+    "Güç",
+    "0,1–7,5 kW (seri aralığı)"
+   ],
+   [
+    "Besleme gerilimi",
+    "1 faz 220 V, 3 faz 220 V, 3 faz 380 V (modele göre)"
+   ],
+   [
+    "Kontrol / haberleşme",
+    "EtherCAT (CoE, CiA402), 125 µs çevrim süresi"
+   ],
+   [
+    "İşletim modları",
+    "PP, PV, PT, HM, CSP, CSV, CST"
+   ],
+   [
+    "Senkronizasyon",
+    "EtherCAT dağıtılmış saat, 20 ns senkron jitter"
+   ],
+   [
+    "Enkoder",
+    "23 bit tek/çok turlu mutlak enkoder desteği"
+   ],
+   [
+    "Akım çevrimi",
+    "4,5 kHz bant genişliği"
+   ],
+   [
+    "Hız çevrimi",
+    "3 kHz'e kadar bant genişliği"
+   ],
+   [
+    "Fonksiyonel güvenlik",
+    "STO, SIL3 (EN/IEC 61800-5-2)"
+   ],
+   [
+    "Fren",
+    "Dahili dinamik fren"
+   ],
+   [
+    "Uygunluk",
+    "CE, UL"
+   ]
+  ],
+  "seoTitle": "Inovance SV660N EtherCAT Servo Sürücü",
+  "metaDescription": "Inovance SV660N tek eksenli EtherCAT servo sürücü: 0,1–7,5 kW, 125 µs çevrim, CiA402, 23 bit enkoder, STO SIL3. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Inovance SV660N, endüstriyel otomasyon uygulamaları için tasarlanmış tek eksenli EtherCAT servo sürücü serisidir. Seri, modele göre 1 faz 220 V, 3 faz 220 V veya 3 faz 380 V beslemeyle 0,1–7,5 kW güç aralığını kapsar. 4,5 kHz akım çevrimi ve 3 kHz'e kadar hız çevrimi bant genişliği ile hızlı yanıt verir; Inovance MS1 serisi servo motorlarla eşleştirilir.",
+   "EtherCAT üzerinden 125 µs çevrim süresiyle yedi CiA402 (CoE) işletim modunu (PP, PV, PT, HM, CSP, CSV, CST) destekler ve 20 ns senkron jitter sağlar. 23 bit tek/çok turlu mutlak enkoder desteği, dahili dinamik fren ve SIL3 seviyesinde STO güvenlik fonksiyonu bulunur (STO'suz versiyon da üretilir). Ürünün güç ve akım değerleri tam sipariş kodundaki güç koduna göre değişir; satın almadan önce etiket kodunu kontrol edin.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "SV660N",
+   "Inovance SV660N",
+   "SV660N 2. el",
+   "Inovance servo sürücü",
+   "EtherCAT servo sürücü",
+   "Inovance SV660"
+  ],
+  "image": {
+   "src": "/magaza/inovance-sv660n_05-12-2026.jpg",
+   "alt": "Inovance SV660N EtherCAT servo sürücü serisi"
+  },
+  "source": {
+   "label": "Inovance Europe SV660N ürün sayfası",
+   "url": "https://www.inovance.eu/products/servo-drives-motors/sv660n-servo-drives"
+  }
+ },
+ "2el-mitsubishi-electric-hj-ks43j": {
+  "durum": "bulunamadi",
+  "kontrol": "05-12-2026",
+  "not": "Mitsubishi Electric resmi sitelerinde HJ-KS43J için ürün sayfası, katalog veya datasheet bulunamadı. Tek resmi iz: Mitsubishi kapasite seçim yazılımı kılavuzu (IB-0300073) HJ-KS(J) serisini MELSERVO-JE sürücüleriyle (MR-JE-A/-B/-BF/-AS/-C) uyumlu motor serisi olarak listeliyor; teknik değer yok."
+ },
+ "2el-mitsubishi-electric-mr-je-10b": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Mitsubishi Electric MR-JE-10B, MELSERVO-JE serisinden 100 W nominal çıkışlı, SSCNET III/H arayüzlü tek eksenli dijital AC servo sürücüdür. 1 faz veya 3 faz 230 V AC ile beslenir ve dinamik fren dahilidir.",
+  "specs": [
+   [
+    "Güç",
+    "100 W"
+   ],
+   [
+    "Besleme gerilimi",
+    "1 faz 230 V AC / 3 faz 230 V AC"
+   ],
+   [
+    "Kontrol / haberleşme",
+    "SSCNET III/H"
+   ],
+   [
+    "Eksen sayısı",
+    "1"
+   ],
+   [
+    "Dinamik fren",
+    "Dahili"
+   ],
+   [
+    "Ölçüler",
+    "50 × 168 × 135 mm (G × Y × D)"
+   ],
+   [
+    "Ağırlık",
+    "0,8 kg"
+   ],
+   [
+    "Uygunluk",
+    "CE, UL/cUL, EAC, UKCA, RoHS"
+   ]
+  ],
+  "seoTitle": "Mitsubishi MR-JE-10B Servo Sürücü 100 W SSCNET III/H",
+  "metaDescription": "Mitsubishi Electric MR-JE-10B servo sürücü: 100 W, SSCNET III/H, 1/3 faz 230 V AC, dahili dinamik fren, 0,8 kg. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Mitsubishi Electric MR-JE-10B, MELSERVO-JE ailesinden tek eksenli dijital AC servo sürücüdür. 100 W nominal çıkış gücüne sahiptir ve kontrolörle SSCNET III/H arayüzü üzerinden haberleşir; MELSERVO-JE servo motorlarla birlikte küçük güçlü servo eksenlerinde kullanılır.",
+   "Sürücü 1 faz veya 3 faz 230 V AC ile beslenir, dinamik freni dahilidir. Gövde ölçüleri 50 × 168 × 135 mm, ağırlığı 0,8 kg'dır; CE, UL/cUL, EAC, UKCA ve RoHS uygunluğu vardır. Komut arayüzü SSCNET III/H olduğundan bu arayüzü destekleyen bir Mitsubishi kontrolörle kullanılmalıdır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "MR-JE-10B",
+   "Mitsubishi MR-JE-10B",
+   "MR-JE-10B 2. el",
+   "Mitsubishi servo sürücü",
+   "MELSERVO-JE",
+   "SSCNET III/H servo sürücü"
+  ],
+  "image": {
+   "src": "/magaza/mitsubishi-electric-mr-je-10b_05-12-2026.jpg",
+   "alt": "Mitsubishi Electric MR-JE-10B servo sürücü"
+  },
+  "source": {
+   "label": "Mitsubishi Electric EMEA ürün sayfası (MR-JE-10B)",
+   "url": "https://emea-fa.mitsubishielectric.com/fa/products/drv/servo/mr_je/servo-amplifier/mr-je-10b.html"
+  }
+ },
+ "2el-siemens-6sl3210-5be22-2uv0": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Siemens 6SL3210-5BE22-2UV0, SINAMICS V20 serisinden 3 faz 380–480 V AC beslemeli, 2,2 kW hız kontrol cihazıdır. 5,6 A nominal çıkış akımı, 0–550 Hz çıkış frekansı ve USS/Modbus RTU haberleşmesi sunar; filtresizdir.",
+  "specs": [
+   [
+    "Motor gücü",
+    "2,2 kW"
+   ],
+   [
+    "Besleme gerilimi",
+    "380–480 V AC (−15 % / +10 %)"
+   ],
+   [
+    "Giriş fazı",
+    "3 faz"
+   ],
+   [
+    "Şebeke frekansı",
+    "47–63 Hz"
+   ],
+   [
+    "Nominal çıkış akımı",
+    "5,6 A (400 V) / 4,8 A (480 V)"
+   ],
+   [
+    "Çıkış frekansı",
+    "0–550 Hz"
+   ],
+   [
+    "Aşırı yük kapasitesi",
+    "%150 nominal akım, 60 s (300 s çevrim)"
+   ],
+   [
+    "Dahili fren transistörü",
+    "Yok"
+   ],
+   [
+    "EMC filtresi",
+    "Yok (filtresiz)"
+   ],
+   [
+    "Haberleşme",
+    "USS, Modbus RTU"
+   ],
+   [
+    "Girişler / çıkışlar",
+    "4 dijital giriş, 2 analog giriş, 1 röle çıkışı, 1 transistör çıkışı, 1 analog çıkış"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP20 / UL open type"
+   ],
+   [
+    "Ortam sıcaklığı",
+    "−10…60 °C (40 °C üzerinde değer düşümü)"
+   ],
+   [
+    "Gövde boyutu",
+    "FSA"
+   ],
+   [
+    "Ölçüler",
+    "90 × 166 × 145,5 mm (G × Y × D)"
+   ],
+   [
+    "Ağırlık",
+    "1,0 kg"
+   ]
+  ],
+  "seoTitle": "Siemens 6SL3210-5BE22-2UV0 SINAMICS V20 2,2 kW 400 V",
+  "metaDescription": "Siemens 6SL3210-5BE22-2UV0 SINAMICS V20 sürücü: 2,2 kW, 3 faz 380–480 V, 5,6 A, Modbus RTU, filtresiz, FSA. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Siemens 6SL3210-5BE22-2UV0, SINAMICS V20 ailesinden kompakt bir AC motor hız kontrol cihazıdır (frekans inverteri). 3 faz 380–480 V AC şebekeden beslenir ve 2,2 kW nominal güçtedir (düşük ve yüksek aşırı yük için aynı değer). Nominal çıkış akımı 400 V'ta 5,6 A, çıkış frekansı 0–550 Hz'dir.",
+   "Cihazda dahili EMC filtresi ve dahili fren transistörü yoktur. 4 dijital giriş, 2 analog giriş, 1 röle ve 1 transistör çıkışı ile 1 analog çıkış bulunur; USS ve Modbus RTU üzerinden haberleşir. FSA gövdeli, 90 × 166 × 145,5 mm ölçülerinde ve 1,0 kg ağırlığındadır; koruma sınıfı IP20'dir, 40 °C üzerinde değer düşümü uygulanır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "6SL3210-5BE22-2UV0",
+   "Siemens 6SL3210-5BE22-2UV0",
+   "6SL3210-5BE22-2UV0 2. el",
+   "Siemens hız kontrol cihazı",
+   "SINAMICS V20",
+   "SINAMICS V20 2,2 kW"
+  ],
+  "image": {
+   "src": "/magaza/siemens-6sl3210-5be22-2uv0_05-12-2026.jpg",
+   "alt": "Siemens SINAMICS V20 6SL3210-5BE22-2UV0 hız kontrol cihazı"
+  },
+  "source": {
+   "label": "Siemens SINAMICS V20 datasheet (PDF, Industry Mall)",
+   "url": "https://mall.industry.siemens.com/spice/docuservice/docuservice?configid=14&docu.mlfb=6SL32105BE222UV0&docu.inittype=MLFB&docu.generationtype=VIEW&docu.viewid=PDF&region=US&language=en&docu.language.locale1=en&docu.language.locale2=en"
+  }
+ },
+ "2el-keyence-kv-8000": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Keyence KV-8000, KV-8000 serisi modüler PLC'nin CPU birimidir. 24 V DC beslenir, 64 MB CPU belleği ve yaklaşık 1500 k adım program kapasitesi sunar; genişleme ile en fazla 3072 G/Ç noktasına çıkar.",
+  "specs": [
+   [
+    "Modül tipi",
+    "CPU birimi"
+   ],
+   [
+    "Besleme gerilimi",
+    "24 V DC (yalnız KV-8000/7000 genişleme birimiyle −%15/+%20; KV-5000/3000 genişleme birimiyle ±%10)"
+   ],
+   [
+    "Program kapasitesi",
+    "Yaklaşık 1500 k adım"
+   ],
+   [
+    "CPU bellek kapasitesi",
+    "64 MB"
+   ],
+   [
+    "Programlama dili",
+    "Genişletilmiş ladder, KV Script, mnemonic"
+   ],
+   [
+    "Komut işleme süresi",
+    "Temel komut min. 0,96 ns; uygulama komutu min. 5,75 ns"
+   ],
+   [
+    "Maks. genişleme birimi",
+    "16 adet (yalnız KV-8000/7000 birimleri); KV-EB1 ile 48 adet"
+   ],
+   [
+    "Maks. G/Ç noktası",
+    "3072 nokta (genişleme ile)"
+   ],
+   [
+    "İç akım tüketimi",
+    "400 mA veya daha az"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "0–55 °C (yalnız KV-8000/7000 genişleme birimleriyle); 0–50 °C (KV-5000/3000 birimleriyle)"
+   ],
+   [
+    "Ağırlık",
+    "Yaklaşık 340 g"
+   ]
+  ],
+  "seoTitle": "Keyence KV-8000 PLC CPU Birimi 24 V DC",
+  "metaDescription": "Keyence KV-8000 PLC CPU birimi: 24 V DC besleme, 64 MB bellek, yaklaşık 1500 k adım program, 3072 G/Ç noktasına kadar. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Keyence KV-8000, Keyence'in modüler (blok tipi) KV-8000 serisi PLC sisteminin CPU birimidir. Genişletilmiş ladder, KV Script ve mnemonic ile programlanır; 64 MB CPU belleği ve yaklaşık 1500 k adım program kapasitesi vardır. Temel komut işleme süresi en az 0,96 ns olarak verilir.",
+   "Yalnız KV-8000/7000 serisi genişleme birimleriyle 16 birime kadar, KV-EB1 genişleme birimi kullanıldığında KV-5000/3000 birimleriyle birlikte 48 birime kadar genişler; en fazla 3072 G/Ç noktası desteklenir. Besleme 24 V DC'dir, iç akım tüketimi 400 mA veya daha azdır, ağırlığı yaklaşık 340 g'dır. Takvim saati yedek kondansatörle yaklaşık 15 gün, isteğe bağlı KV-B1 pille yaklaşık 5 yıl korunur (25 °C). Keyence'in güncel listesinde serinin CPU birimi KV-8000A olarak geçmektedir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "KV-8000",
+   "Keyence KV-8000",
+   "KV-8000 2. el",
+   "Keyence PLC CPU birimi",
+   "Keyence KV-8000 serisi"
+  ],
+  "image": {
+   "src": "/magaza/keyence-kv-8000_05-12-2026.jpg",
+   "alt": "Keyence KV-8000 PLC CPU birimi"
+  },
+  "source": {
+   "label": "Keyence (Hindistan) KV-8000 model sayfası",
+   "url": "https://www.keyence.co.in/products/controls/plc-building-block-type/kv-8000/models/kv-8000/"
+  }
+ },
+ "2el-airtac-4v210-08": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "Airtac 4V210-08, 4V200 serisi 5/2 yollu tek bobinli solenoid valftir. 1/4\" giriş/çıkış portu ve 1/8\" egzoz portu vardır; 0,15–0,8 MPa basınçta çalışır, efektif kesiti 17,0 mm² (Cv 1,0), ağırlığı 220 g'dır.",
+  "specs": [
+   [
+    "Tip",
+    "Solenoid valf"
+   ],
+   [
+    "Valf tipi",
+    "5/2 tek bobinli"
+   ],
+   [
+    "Bağlantı (port)",
+    "1/4\" (giriş/çıkış), egzoz 1/8\""
+   ],
+   [
+    "Akışkan",
+    "Hava (40 µm filtreli)"
+   ],
+   [
+    "Pilot tipi",
+    "İç pilot veya dış pilot"
+   ],
+   [
+    "Çalışma basıncı",
+    "0,15–0,8 MPa"
+   ],
+   [
+    "Dayanım basıncı",
+    "1,2 MPa"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "−20…70 °C"
+   ],
+   [
+    "Efektif kesit",
+    "17,0 mm² (Cv 1,0)"
+   ],
+   [
+    "Maks. çalışma frekansı",
+    "5 çevrim/sn"
+   ],
+   [
+    "Gövde malzemesi",
+    "Alüminyum alaşım"
+   ],
+   [
+    "Bobin koruma sınıfı",
+    "IP65 (DIN40050)"
+   ],
+   [
+    "Ağırlık",
+    "220 g"
+   ]
+  ],
+  "seoTitle": "Airtac 4V210-08 Solenoid Valf 5/2 Tek Bobin 1/4\"",
+  "metaDescription": "Airtac 4V210-08 5/2 tek bobinli solenoid valf: 1/4\" port, 0,15–0,8 MPa çalışma basıncı, Cv 1,0, alüminyum gövde. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Airtac 4V210-08, 4V200 serisinden 5 yollu 2 konumlu, tek bobinli bir solenoid valftir. Pnömatik silindirlerin yön kontrolünde kullanılır. Kayar sürgü yapısına sahiptir, iç veya dış pilotla çalışabilir ve yağlama gerektirmez. Gövdesi alüminyum alaşımdır; kontrol için manuel kumanda bulunur.",
+   "Giriş ve çıkış portları 1/4\", egzoz portları 1/8\"'dir. Çalışma basıncı 0,15–0,8 MPa, dayanım basıncı 1,2 MPa, çalışma sıcaklığı −20…70 °C'dir. Efektif kesit 17,0 mm² (Cv 1,0), maksimum çalışma frekansı 5 çevrim/sn'dir. Bobin AC220V, AC110V, AC24V, DC24V ve DC12V seçenekleriyle üretilir, koruma sınıfı IP65'tir. Akışkanın 40 µm filtreden geçirilmesi önerilir. Bobin gerilimini ürün etiketinden kontrol edin.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "4V210-08",
+   "Airtac 4V210-08",
+   "4V210-08 2. el",
+   "Airtac solenoid valf",
+   "Airtac 4V200 serisi",
+   "5/2 solenoid valf"
+  ],
+  "image": {
+   "src": "/magaza/airtac-4v210-08_05-12-2026.jpg",
+   "alt": "Airtac 4V210-08 5/2 tek bobinli solenoid valf"
+  },
+  "source": {
+   "label": "Airtac 4V200 serisi katalog sayfası (PDF)",
+   "url": "https://eu-en.airtac.com/upload/4V200-Series-Solenoid-Valve-(5+2-way,-5+3-way)-202505121038238396.PDF"
+  }
+ },
+ "2el-smc-sy5120-5lzd-c6": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "SMC SY5120-5LZD-C6, SY5000 serisi gövdeden portlu 5/2 tek bobinli solenoid valftir. 24 V DC bobin, L tipi kablolu soket, Ø6 mm hızlı bağlantılı A/B portları vardır; 0,15–0,7 MPa basınçta çalışır.",
+  "specs": [
+   [
+    "Tip",
+    "Solenoid valf (gövdeden portlu, tekli)"
+   ],
+   [
+    "Valf tipi",
+    "5/2 tek bobinli"
+   ],
+   [
+    "Bağlantı (port)",
+    "A/B: Ø6 mm hızlı bağlantı"
+   ],
+   [
+    "Bobin gerilimi",
+    "24 V DC"
+   ],
+   [
+    "Elektrik bağlantısı",
+    "L tipi soket, 300 mm kablolu"
+   ],
+   [
+    "Gösterge / koruma",
+    "LED gösterge ve aşırı gerilim bastırıcı"
+   ],
+   [
+    "Manuel kumanda",
+    "Bas-çevir kilitli, tornavida yuvalı"
+   ],
+   [
+    "Çalışma basıncı",
+    "0,15–0,7 MPa (iç pilot)"
+   ],
+   [
+    "Ortam ve akışkan sıcaklığı",
+    "−10…50 °C (donmasız)"
+   ],
+   [
+    "Güç tüketimi",
+    "0,4 W (gösterge ışıklı)"
+   ],
+   [
+    "Tepki süresi",
+    "26 ms veya daha az (0,5 MPa)"
+   ],
+   [
+    "Maks. çalışma frekansı",
+    "5 Hz"
+   ]
+  ],
+  "seoTitle": "SMC SY5120-5LZD-C6 Solenoid Valf 5/2 24 V DC",
+  "metaDescription": "SMC SY5120-5LZD-C6 5/2 tek bobinli solenoid valf: 24 V DC, Ø6 mm hızlı bağlantı, LED'li L soket, 0,15–0,7 MPa. 2. el, AOM stoğunda.",
+  "seoText": [
+   "SMC SY5120-5LZD-C6, SY5000 serisinden gövdeden portlu (body ported), tek ünite 5 yollu 2 konumlu tek bobinli bir solenoid valftir. Tek başına veya SS5Y5 manifoldlarla kullanılabilir. Bobin 24 V DC'dir; elektrik bağlantısı 300 mm kablolu L tipi soketle yapılır, LED gösterge ve aşırı gerilim bastırıcı bulunur. Manuel kumanda bas-çevir kilitli, tornavida yuvalı tiptir.",
+   "A/B portları Ø6 mm hızlı bağlantılıdır (C6). İç pilotlu tek bobinli modelde çalışma basıncı 0,15–0,7 MPa, ortam ve akışkan sıcaklığı −10…50 °C'dir. Gösterge ışıklı standart bobinde güç tüketimi 0,4 W, 0,5 MPa'da tepki süresi 26 ms veya daha azdır. Yağlama gerektirmez, montaj yönü serbesttir. Tek ünite siparişlerde manifold montaj vidaları ve conta ayrıca sağlanır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "SY5120-5LZD-C6",
+   "SMC SY5120-5LZD-C6",
+   "SY5120-5LZD-C6 2. el",
+   "SMC solenoid valf",
+   "SMC SY5000 serisi",
+   "SY5120"
+  ],
+  "source": {
+   "label": "SMC WEB Catalog parça numarası sayfası + SY serisi katalog (PDF)",
+   "url": "https://www.smcworld.com/webcatalog/s3s/en-jp/detail/?partNumber=SY5120-5LZD-C6"
+  }
+ },
+ "2el-hiwin-hgh35ha": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "HIWIN HGH35HA, HG serisi 35 boyut kare tip, uzun gövdeli lineer kızak arabasıdır (blok). Blok genişliği 70 mm, uzunluğu 138,2 mm; dinamik yük kapasitesi 77 900 N, statik yük kapasitesi 122 770 N'dur.",
+  "specs": [
+   [
+    "Boyut",
+    "35"
+   ],
+   [
+    "Blok tipi",
+    "Kare blok (HGH, uzun gövde HA)"
+   ],
+   [
+    "Ölçüler",
+    "55 × 70 × 138,2 mm (toplam yükseklik × blok genişliği × blok uzunluğu)"
+   ],
+   [
+    "Bağlantı deliği",
+    "M8, aralık 50 × 72 mm"
+   ],
+   [
+    "Dinamik yük kapasitesi",
+    "77 900 N"
+   ],
+   [
+    "Statik yük kapasitesi",
+    "122 770 N"
+   ],
+   [
+    "Statik moment M0X",
+    "1540 Nm"
+   ],
+   [
+    "Statik moment M0Y / M0Z",
+    "2020 Nm"
+   ],
+   [
+    "Ağırlık",
+    "1,92 kg"
+   ]
+  ],
+  "seoTitle": "HIWIN HGH35HA Lineer Kızak Arabası 35 Kare Blok",
+  "metaDescription": "HIWIN HGH35HA lineer kızak arabası: HG serisi, 35 boyut kare blok, 70 × 138,2 mm, dinamik yük 77 900 N, 1,92 kg. 2. el, AOM stoğunda.",
+  "seoText": [
+   "HIWIN HGH35HA, HIWIN HG serisi bilyalı lineer kızaklar için 35 boyut, kare (flanşsız) tip ve uzun gövdeli bir arabadır (blok). HIWIN, HG serisinin radyal, ters radyal ve yanal yönde eşit yük kapasitesine sahip olduğunu ve kendinden hizalama özelliğiyle montaj hatalarını tolere ettiğini belirtir. HIWIN tablosunda HGH35HA süper ağır yük tipi olarak geçer.",
+   "Toplam yükseklik 55 mm, blok genişliği 70 mm, blok uzunluğu 138,2 mm'dir; bağlantı delikleri M8, delik aralığı 50 × 72 mm'dir. Dinamik yük kapasitesi 77 900 N, statik yük kapasitesi 122 770 N, ağırlığı 1,92 kg'dır. Aynı boyuttaki HGR35 rayla kullanılır; ön yük (Z0, ZA, ZB) ve hassasiyet sınıfı tam kodda belirtilir, ürün etiketinden kontrol edin.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "HGH35HA",
+   "HIWIN HGH35HA",
+   "HGH35HA 2. el",
+   "HIWIN lineer kızak arabası",
+   "HIWIN HG serisi",
+   "HGH35"
+  ],
+  "image": {
+   "src": "/magaza/hiwin-hgh35ha_05-12-2026.jpg",
+   "alt": "HIWIN HGH35HA lineer kızak arabası"
+  },
+  "source": {
+   "label": "HIWIN Almanya HGH35HA (HGH35HAZ0H) ürün sayfası",
+   "url": "https://www.hiwin.de/en/Products/Linear-guideways/Blocks/Ball-guides/Series-HG-QH/HGH-QHH/HGH35HAZ0H/p/5-001696"
+  }
+ },
+ "2el-skf-6202-2rsh": {
+  "durum": "tamam",
+  "kontrol": "05-12-2026",
+  "summary": "SKF 6202-2RSH, iki tarafı temaslı keçeli, gresli tek sıra sabit bilyalı rulmandır. 15 mm iç çap, 35 mm dış çap ve 11 mm genişliğe sahiptir; dinamik yük kapasitesi 8,06 kN, limit hızı 13 000 dev/dk'dır.",
+  "specs": [
+   [
+    "Boyut",
+    "6202"
+   ],
+   [
+    "İç çap",
+    "15 mm"
+   ],
+   [
+    "Dış çap",
+    "35 mm"
+   ],
+   [
+    "Genişlik",
+    "11 mm"
+   ],
+   [
+    "Dinamik yük kapasitesi",
+    "8,06 kN"
+   ],
+   [
+    "Statik yük kapasitesi",
+    "3,75 kN"
+   ],
+   [
+    "Limit hız",
+    "13 000 dev/dk"
+   ],
+   [
+    "Sızdırmazlık",
+    "İki tarafta temaslı keçe"
+   ],
+   [
+    "Yağlayıcı",
+    "Gres"
+   ],
+   [
+    "Kafes",
+    "Sac"
+   ],
+   [
+    "Radyal iç boşluk",
+    "CN"
+   ],
+   [
+    "Malzeme",
+    "Rulman çeliği"
+   ],
+   [
+    "Ağırlık",
+    "45,4 g"
+   ]
+  ],
+  "seoTitle": "SKF 6202-2RSH Sabit Bilyalı Rulman 15×35×11 mm",
+  "metaDescription": "SKF 6202-2RSH sabit bilyalı rulman: 15×35×11 mm, iki tarafı temaslı keçeli, gresli, dinamik yük 8,06 kN, 13 000 dev/dk. 2. el, AOM stoğunda.",
+  "seoText": [
+   "SKF 6202-2RSH, iki tarafında temaslı keçe bulunan tek sıra sabit bilyalı rulmandır. Radyal ve her iki yönde eksenel yük taşır; keçeler gresi içeride, kiri dışarıda tutarak bakım ihtiyacını azaltır. SKF bu rulmanı SKF Explorer performans sınıfında listeler.",
+   "Ölçüleri 15 mm iç çap, 35 mm dış çap ve 11 mm genişliktir. Dinamik yük kapasitesi 8,06 kN, statik yük kapasitesi 3,75 kN, limit hızı 13 000 dev/dk'dır. Sac kafeslidir, radyal iç boşluğu CN'dir, malzemesi rulman çeliğidir; ağırlığı 45,4 g'dır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "6202-2RSH",
+   "SKF 6202-2RSH",
+   "6202-2RSH 2. el",
+   "SKF sabit bilyalı rulman",
+   "6202 rulman"
+  ],
+  "image": {
+   "src": "/magaza/skf-6202-2rsh_05-12-2026.jpg",
+   "alt": "SKF 6202-2RSH sabit bilyalı rulman"
+  },
+  "source": {
+   "label": "SKF ürün sayfası",
+   "url": "https://www.skf.com/group/products/rolling-bearings/ball-bearings/deep-groove-ball-bearings/productid-6202-2RSH"
+  }
+ }
+}
