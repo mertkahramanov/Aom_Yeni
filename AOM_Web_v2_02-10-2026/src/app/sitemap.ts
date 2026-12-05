@@ -28,6 +28,8 @@ import { SV_LINEER_SGX_SERIES } from "@/data/yaskawa-servo-lineer-sigmax-surucu"
 import { SV_S7MOTOR_SERIES } from "@/data/yaskawa-servo-sigma7-motor";
 import { SV_S7SURUCU_SERIES } from "@/data/yaskawa-servo-sigma7-surucu";
 import { SV_SXMOTOR_SERIES } from "@/data/yaskawa-servo-sigmax-motor";
+// Autonics tamamlayıcı kod kataloğu (04-12-2026, yalnızca TR)
+import { AUTONICS_KATALOG_SERIES } from "@/data/autonics-katalog-2022";
 
 // Çok dilli sitemap (19-10-2026). Türkçe sayfalar hâlâ kök dizinde (önek yok); /en, /ru, /ar
 // altındaki [locale] ağacı artık otomasyon sayfası, 5 hizmet sayfası ve mağazanın tüm 9 rota
@@ -131,6 +133,8 @@ function pageEntries(): MetadataRoute.Sitemap {
     ...KABLO_AKSESUAR_KOD_SERIES.flatMap((s) => w(`/magaza/kablo-aksesuar-kodlari/${s.slug}`, 0.6)),
     ...w("/magaza/sinyal-donusturucu-kodlari", 0.7),
     ...SINYAL_DONUSTURUCU_KOD_SERIES.flatMap((s) => w(`/magaza/sinyal-donusturucu-kodlari/${s.slug}`, 0.6)),
+    ...w("/magaza/autonics-kodlari", 0.7),
+    ...AUTONICS_KATALOG_SERIES.flatMap((s) => w(`/magaza/autonics-kodlari/${s.slug}`, 0.6)),
     // Yaskawa sipariş kodu sayfaları (yalnızca TR)
     ...([
       ["ac-surucu-genel-kodlari", AC_GENEL_SERIES],
