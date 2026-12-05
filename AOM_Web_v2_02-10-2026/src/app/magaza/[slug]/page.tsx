@@ -7,6 +7,7 @@ import { fullName, getProduct, KDV_ORANI, priceInfo, products, seriesOf, seriesS
 import { BRANDS } from "@/data/markalar";
 import { eligibleRegion, hreflangAlternates, REGION_LINE, sellerRef, SITE } from "@/lib/seo";
 import { formatTryApprox, getEurSellingRate } from "@/lib/tcmb";
+import { productDescription, productTitle } from "@/lib/urunMeta";
 
 const catSlug = (c: string) => slugify(c);
 
@@ -24,12 +25,10 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = getProduct((await params).slug);
   if (!p) return {};
-  const pr = priceInfo(p);
-  const title = p.seoTitle ?? fullName(p);
-  const comm = p.specs.find((s) => s.label.startsWith("Haberleşme"))?.value;
-  const description = `${p.metaDescription ?? `${fullName(p)}: ${p.name}. Faz, çevrim ve ON/OFF kontrol${comm && comm !== "Yok" ? ", RS485 Modbus RTU" : ""}.`}${
-    pr ? ` ${pr.net} + KDV.` : " Fiyat için teklif isteyin."
-  } ${REGION_LINE}`;
+  // 05-12-2026: başlık/açıklama src/lib/urunMeta.ts'te (kod önde, fiyat/stok bilgisi; 2. el ürünlerdeki yanlış
+  // "Faz, çevrim ve ON/OFF kontrol" yedek metni kaldırıldı).
+  const title = productTitle(p);
+  const description = productDescription(p);
   const url = `/magaza/${p.slug}`;
   return {
     title,
