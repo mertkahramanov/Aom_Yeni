@@ -7,6 +7,10 @@
 // Ayrıntı: 12_IKINCI_EL_URUNLER_07-10-2026.md / .csv
 import type { Product } from "./magaza";
 import raw from "./ikinci-el_07-10-2026.json";
+// Üretici kaynaklı içerik katmanı (05-12-2026): slug -> resmi üretici sayfasından alınmış açıklama, teknik değer,
+// SEO alanları ve orijinal üretici görseli. Ham liste (ikinci-el_07-10-2026.json) değişmez; Otomasyon Borsası
+// aktarımı da onu okur. "bulunamadi" kayıtları yalnız takip içindir, sayfaya bir şey eklemez.
+import icerikRaw from "./ikinci-el-icerik_05-12-2026.json";
 
 export type UsedInfo = {
   condition?: string; // ör. "Çalışır durumda", "Yenilenmiş"
@@ -31,6 +35,35 @@ type Raw = {
   source: string;
 };
 
+type Icerik = {
+  durum: "tamam" | "kismi" | "bulunamadi";
+  kontrol: string; // GG-AA-YYYY
+  not?: string;
+  name?: string; // ham listedeki ad üretici bilgisiyle çelişiyorsa düzeltilmiş ad
+  brand?: string; // ham listede marka boş/yanlışsa resmi kaynakla doğrulanmış marka
+  summary?: string;
+  specs?: [string, string][];
+  seoTitle?: string;
+  metaDescription?: string;
+  seoText?: string[];
+  keywords?: string[];
+  image?: { src: string; alt: string };
+  source?: { label: string; url: string };
+};
+const icerik = icerikRaw as unknown as Record<string, Icerik>;
+export const TEMSILI_GORSEL_NOTU = "Temsili görsel; ürünün kendi fotoğrafı değildir.";
+
+// Ham spec listesine üretici değerlerini işler: aynı etiket güncellenir, yeni etiket eklenir, boş satırlar atılır.
+function mergeSpecs(base: [string, string][], extra: [string, string][]): [string, string][] {
+  const out = base.map(([l, v]) => [l, v] as [string, string]);
+  for (const [l, v] of extra) {
+    const i = out.findIndex(([bl]) => bl === l);
+    if (i >= 0) out[i][1] = v;
+    else out.push([l, v]);
+  }
+  return out.filter(([, v]) => v);
+}
+
 const HIDE = ["Marka", "Orijinal kod", "Seri", "Ürün tipi"];
 // İlk kelime kısaltma (AC, PLC, ISO, CC-Link…) değilse ilk harfi küçült
 const lowerFirst = (t: string) => {
@@ -39,7 +72,7 @@ const lowerFirst = (t: string) => {
   return t.charAt(0).toLocaleLowerCase("tr-TR") + t.slice(1);
 };
 
-export const ikinciElProducts: Product[] = (raw as Raw[]).map((r) => {
+const baseProduct = (r: Raw): Product => {
   const facts = r.specs.filter(([l, v]) => v && !HIDE.includes(l)).slice(0, 2);
   const type = r.specs.find(([l]) => l === "Ürün tipi")?.[1] ?? "";
   return {
@@ -57,4 +90,23 @@ export const ikinciElProducts: Product[] = (raw as Raw[]).map((r) => {
     groupTitle: r.group,
     used: { qty: r.qty ?? undefined },
   };
+};
+
+export const ikinciElProducts: Product[] = (raw as Raw[]).map((r) => {
+  const p = baseProduct(r);
+  const c = icerik[r.slug];
+  if (!c || c.durum === "bulunamadi") return p;
+  if (c.specs?.length) p.specs = mergeSpecs(r.specs, c.specs).map(([label, value]) => ({ label, value }));
+  if (c.name) p.name = c.name;
+  if (c.brand) p.brand = c.brand;
+  if (c.summary) p.summary = c.summary;
+  if (c.seoTitle) p.seoTitle = c.seoTitle;
+  if (c.metaDescription) p.metaDescription = c.metaDescription;
+  if (c.seoText?.length) p.seoText = c.seoText;
+  if (c.keywords?.length) p.keywords = c.keywords;
+  if (c.image) p.image = c.image;
+  if (p.image) p.imageNote = TEMSILI_GORSEL_NOTU;
+  if (c.source) p.source = c.source;
+  p.specNote = `2. el üründür. Teknik değerler ${c.source ? "üreticinin resmi sayfasından" : "üretici kod açılımından"} alınmıştır (kontrol: ${c.kontrol}).`;
+  return p;
 });
