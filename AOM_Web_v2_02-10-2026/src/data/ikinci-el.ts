@@ -40,6 +40,7 @@ type Icerik = {
   kontrol: string; // GG-AA-YYYY
   not?: string;
   name?: string; // ham listedeki ad üretici bilgisiyle çelişiyorsa düzeltilmiş ad
+  brand?: string; // ham listede marka boş/yanlışsa resmi kaynakla doğrulanmış marka
   summary?: string;
   specs?: [string, string][];
   seoTitle?: string;
@@ -97,6 +98,7 @@ export const ikinciElProducts: Product[] = (raw as Raw[]).map((r) => {
   if (!c || c.durum === "bulunamadi") return p;
   if (c.specs?.length) p.specs = mergeSpecs(r.specs, c.specs).map(([label, value]) => ({ label, value }));
   if (c.name) p.name = c.name;
+  if (c.brand) p.brand = c.brand;
   if (c.summary) p.summary = c.summary;
   if (c.seoTitle) p.seoTitle = c.seoTitle;
   if (c.metaDescription) p.metaDescription = c.metaDescription;

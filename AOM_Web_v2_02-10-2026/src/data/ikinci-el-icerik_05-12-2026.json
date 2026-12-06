@@ -14653,14 +14653,128 @@
   }
  },
  "2el-bussmann-pv-20a10f": {
-  "durum": "bulunamadi",
+  "durum": "tamam",
   "kontrol": "06-12-2026",
-  "not": "ENGELLI: https://www.eaton.com/us/en-us/skuPage.PV-20A10F.html (eaton.com 403; datasheet https://www.eaton.com/content/dam/eaton/products/electrical-circuit-protection/fuses/data-sheets/bus-ele-ds-10121-pv10m.pdf de 403)"
+  "summary": "Eaton Bussmann PV-20A10F, fotovoltaik sistemler için 10 × 38 mm boyutlu yüksek hızlı silindirik sigortadır. 20 A anma akımı, 1000 V DC anma gerilimi, gPV sınıfı ve 50 kA kesme kapasitesine sahiptir.",
+  "specs": [
+   [
+    "Anma akımı",
+    "20 A"
+   ],
+   [
+    "Anma gerilimi",
+    "1000 V DC"
+   ],
+   [
+    "Sınıf",
+    "gPV (IEC 60269-6 tip A)"
+   ],
+   [
+    "Kesme kapasitesi",
+    "50 kA"
+   ],
+   [
+    "Boyut",
+    "10 × 38 mm"
+   ],
+   [
+    "Güç kaybı",
+    "2,1 W"
+   ],
+   [
+    "Ön ark I²t",
+    "34 A²s"
+   ],
+   [
+    "Ağırlık",
+    "9,7 g"
+   ],
+   [
+    "Uyumlu taşıyıcı",
+    "CHPV modüler sigorta yuvası, HPV-DV hat tipi yuva"
+   ]
+  ],
+  "seoTitle": "Bussmann PV-20A10F PV Sigorta 20 A 1000 V DC 10×38",
+  "metaDescription": "Bussmann PV-20A10F fotovoltaik sigorta: 20 A, 1000 V DC, gPV sınıfı, 50 kA kesme, 10 × 38 mm silindirik gövde. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Eaton Bussmann PV-20A10F, güneş enerjisi (PV) dizilerinin, birleştirici kutuların ve inverterlerin korunması için üretilmiş yüksek hızlı fotovoltaik sigortadır. 10 × 38 mm silindirik gövdelidir; anma akımı 20 A, anma gerilimi 1000 V DC'dir.",
+   "Sigorta IEC 60269-6 tip A, gPV sınıfındadır ve 50 kA kesme kapasitesine sahiptir. Güç kaybı 2,1 W, ağırlığı 9,7 g'dır. Üretici CHPV modüler sigorta yuvası ve HPV-DV hat tipi yuva ile kullanımını belirtir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "PV-20A10F",
+   "Bussmann PV-20A10F",
+   "PV-20A10F 2. el",
+   "fotovoltaik sigorta",
+   "Eaton Bussmann PV sigorta",
+   "10x38 gPV sigorta"
+  ],
+  "source": {
+   "label": "Eaton Bussmann ürün sayfası",
+   "url": "https://www.eaton.com/us/en-us/skuPage.PV-20A10F.html"
+  }
  },
  "2el-bussmann-c10g25": {
-  "durum": "bulunamadi",
+  "durum": "tamam",
   "kontrol": "06-12-2026",
-  "not": "ENGELLI: https://www.eaton.com/gb/en-gb/skuPage.C10G25.html (eaton.com curl ve WebFetch ile 403)"
+  "summary": "Eaton Bussmann C10G25, 10 × 38 mm boyutlu alçak gerilim silindirik (kartuş) sigortadır. 25 A anma akımı, 500 V AC anma gerilimi, gG/gL sınıfı ve 120 kA kesme kapasitesine sahiptir; göstergesizdir.",
+  "specs": [
+   [
+    "Anma akımı",
+    "25 A"
+   ],
+   [
+    "Anma gerilimi",
+    "500 V AC"
+   ],
+   [
+    "Sınıf",
+    "gG/gL"
+   ],
+   [
+    "Kesme kapasitesi",
+    "120 kA"
+   ],
+   [
+    "Boyut",
+    "10 × 38 mm"
+   ],
+   [
+    "Frekans",
+    "45–62 Hz"
+   ],
+   [
+    "Güç kaybı",
+    "2,6 W"
+   ],
+   [
+    "Ağırlık",
+    "8,2 g"
+   ],
+   [
+    "Gösterge",
+    "Yok"
+   ]
+  ],
+  "seoTitle": "Bussmann C10G25 Kartuş Sigorta 25 A 500 V gG 10×38",
+  "metaDescription": "Bussmann C10G25 silindirik kartuş sigorta: 25 A, 500 V AC, gG/gL sınıfı, 120 kA kesme kapasitesi, 10 × 38 mm, göstergesiz. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Eaton Bussmann C10G25, kablo ve ekipman koruması için kullanılan 10 × 38 mm boyutlu alçak gerilim silindirik sigortadır. Anma akımı 25 A, anma gerilimi 500 V AC, sınıfı gG/gL'dir.",
+   "Üretici sayfasına göre kesme kapasitesi 120 kA, çalışma frekansı 45–62 Hz, güç kaybı 2,6 W ve ağırlığı 8,2 g'dır. Sigorta göstergesizdir ve CHM modüler sigorta yuvasıyla uyumludur.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "C10G25",
+   "Bussmann C10G25",
+   "C10G25 2. el",
+   "10x38 kartuş sigorta",
+   "Eaton Bussmann gG sigorta",
+   "25 A silindirik sigorta"
+  ],
+  "source": {
+   "label": "Eaton Bussmann ürün sayfası",
+   "url": "https://www.eaton.com/us/en-us/skuPage.C10G25.html"
+  }
  },
  "2el-wieland-wk2-5-u": {
   "durum": "tamam",
@@ -31057,5 +31171,2290 @@
   "durum": "bulunamadi",
   "kontrol": "06-12-2026",
   "not": "resmi kaynak yok"
+ },
+ "2el-bianfu-bf500au-6540b-v1": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-bianfu-bf5200s": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-bianfu-bfw57l-150-1500": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-dinkle-ec381f": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "name": "Dinkle EC381F-05P PCB klemens fişi, 5 kutup, 3,81 mm hatve",
+  "summary": "Dinkle EC381F, 3,81 mm hatveli, önden M2 vidalı PCB klemens fişidir; bu birim 5 kutupludur. 0,2–1,5 mm² kablo alır, IEC'ye göre 320 V / 14 A, UL'ye göre 300 V / 8 A değerlidir.",
+  "specs": [
+   [
+    "Kutup sayısı",
+    "5"
+   ],
+   [
+    "Hatve",
+    "3,81 mm"
+   ],
+   [
+    "Bağlantı tipi",
+    "Önden vidalı bağlantı, M2 vida"
+   ],
+   [
+    "Kesit",
+    "0,2–1,5 mm² (AWG 30–14)"
+   ],
+   [
+    "Anma akımı",
+    "14 A (IEC), 8 A (UL/cUL)"
+   ],
+   [
+    "Anma gerilimi",
+    "320 V (IEC), 300 V (UL/cUL)"
+   ],
+   [
+    "Montaj",
+    "PCB konnektörü – fiş (takılabilir)"
+   ],
+   [
+    "Ölçüler",
+    "19,84 × 12,3 × 21,7 mm (U × G × Y; uzunluk = 3,81 × (P−1) + 4,6)"
+   ],
+   [
+    "Sıkma torku",
+    "0,2–0,25 N·m"
+   ],
+   [
+    "Kablo soyma uzunluğu",
+    "7–8 mm"
+   ],
+   [
+    "İzolasyon malzemesi",
+    "PA, UL94 V0"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "−40 … +120 °C"
+   ],
+   [
+    "Onaylar",
+    "UL, cUL, VDE"
+   ]
+  ],
+  "seoTitle": "Dinkle EC381F-05P PCB Klemens Fişi 5 Kutup 3,81 mm",
+  "metaDescription": "Dinkle EC381F-05P: 5 kutuplu, 3,81 mm hatveli vidalı PCB klemens fişi, 0,2–1,5 mm², 300 V / 8 A (UL). 2. el, AOM stoğunda.",
+  "seoText": [
+   "Dinkle EC381F serisi, devre kartı üzerindeki 3,81 mm hatveli erkek soketlere takılan, kabloları önden M2 vidayla sıkılan takılabilir PCB klemens fişleridir. Bu birim 5 kutupludur; seri 2 ile 24 kutup arasında üretilir. Kablo kesiti 0,2–1,5 mm² (AWG 30–14) aralığındadır.",
+   "Üretici değerleri: IEC'ye göre 320 V / 14 A, UL/cUL'ye göre 300 V / 8 A. Gövde PA (UL94 V0), kontaklar kalay kaplı bakır alaşımıdır; çalışma sıcaklığı −40 … +120 °C. Önerilen sıkma torku 0,2–0,25 N·m, kablo soyma uzunluğu 7–8 mm'dir. Fişin uzunluğu kutup sayısına göre 3,81 × (P−1) + 4,6 mm formülüyle hesaplanır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "EC381F-05P",
+   "Dinkle EC381F-05P",
+   "EC381F",
+   "EC381F-05P 2. el",
+   "Dinkle PCB klemens fişi",
+   "Dinkle EC serisi"
+  ],
+  "image": {
+   "src": "/magaza/dinkle-ec381f_06-12-2026.jpg",
+   "alt": "Dinkle EC381F-05P PCB klemens fişi"
+  },
+  "source": {
+   "label": "Dinkle ürün sayfası (EC381F-XXP)",
+   "url": "https://www.dinkle.com/en/terminal/EC381F-XXP"
+  }
+ },
+ "2el-dinkle-ec381f-10": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "name": "Dinkle EC381F-10P PCB klemens fişi, 10 kutup, 3,81 mm hatve",
+  "summary": "Dinkle EC381F, 3,81 mm hatveli, önden M2 vidalı PCB klemens fişidir; bu birim 10 kutupludur. 0,2–1,5 mm² kablo alır, IEC'ye göre 320 V / 14 A, UL'ye göre 300 V / 8 A değerlidir.",
+  "specs": [
+   [
+    "Kutup sayısı",
+    "10"
+   ],
+   [
+    "Hatve",
+    "3,81 mm"
+   ],
+   [
+    "Bağlantı tipi",
+    "Önden vidalı bağlantı, M2 vida"
+   ],
+   [
+    "Kesit",
+    "0,2–1,5 mm² (AWG 30–14)"
+   ],
+   [
+    "Anma akımı",
+    "14 A (IEC), 8 A (UL/cUL)"
+   ],
+   [
+    "Anma gerilimi",
+    "320 V (IEC), 300 V (UL/cUL)"
+   ],
+   [
+    "Montaj",
+    "PCB konnektörü – fiş (takılabilir)"
+   ],
+   [
+    "Ölçüler",
+    "38,89 × 12,3 × 21,7 mm (U × G × Y; uzunluk = 3,81 × (P−1) + 4,6)"
+   ],
+   [
+    "Sıkma torku",
+    "0,2–0,25 N·m"
+   ],
+   [
+    "Kablo soyma uzunluğu",
+    "7–8 mm"
+   ],
+   [
+    "İzolasyon malzemesi",
+    "PA, UL94 V0"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "−40 … +120 °C"
+   ],
+   [
+    "Onaylar",
+    "UL, cUL, VDE"
+   ]
+  ],
+  "seoTitle": "Dinkle EC381F-10P PCB Klemens Fişi 10 Kutup 3,81 mm",
+  "metaDescription": "Dinkle EC381F-10P: 10 kutuplu, 3,81 mm hatveli vidalı PCB klemens fişi, 0,2–1,5 mm², 300 V / 8 A (UL). 2. el, AOM stoğunda.",
+  "seoText": [
+   "Dinkle EC381F serisi, devre kartı üzerindeki 3,81 mm hatveli erkek soketlere takılan, kabloları önden M2 vidayla sıkılan takılabilir PCB klemens fişleridir. Bu birim 10 kutupludur; seri 2 ile 24 kutup arasında üretilir. Kablo kesiti 0,2–1,5 mm² (AWG 30–14) aralığındadır.",
+   "Üretici değerleri: IEC'ye göre 320 V / 14 A, UL/cUL'ye göre 300 V / 8 A. Gövde PA (UL94 V0), kontaklar kalay kaplı bakır alaşımıdır; çalışma sıcaklığı −40 … +120 °C. Önerilen sıkma torku 0,2–0,25 N·m, kablo soyma uzunluğu 7–8 mm'dir. Fişin uzunluğu kutup sayısına göre 3,81 × (P−1) + 4,6 mm formülüyle hesaplanır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "EC381F-10P",
+   "Dinkle EC381F-10P",
+   "EC381F",
+   "EC381F-10P 2. el",
+   "Dinkle PCB klemens fişi",
+   "Dinkle EC serisi"
+  ],
+  "image": {
+   "src": "/magaza/dinkle-ec381f-10_06-12-2026.jpg",
+   "alt": "Dinkle EC381F-10P PCB klemens fişi"
+  },
+  "source": {
+   "label": "Dinkle ürün sayfası (EC381F-XXP)",
+   "url": "https://www.dinkle.com/en/terminal/EC381F-XXP"
+  }
+ },
+ "2el-dinkle-fx-40bb": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: FX-40BB dinkle.com'da yok"
+ },
+ "2el-hrb-6003-rz": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-hrb-6205-2rz": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-hrb-6207-2rz": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-ilme-a2b": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: ILME'de A2B bulunamadı (ENGELLI: https://www.ilme.com/en/?s=A2B)"
+ },
+ "2el-ilme-a2m": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: ILME'de A2M bulunamadı (ENGELLI: https://www.ilme.com/en/?s=A2M)"
+ },
+ "2el-ilme-a2p": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: ILME'de A2P bulunamadı (ENGELLI: https://www.ilme.com/en/?s=A2P)"
+ },
+ "2el-tlb-tb301mg005t": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-tlb-tb401mg007t": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-tlb-tb501mg022t": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-wonkedq-jukk-2-5-b": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-wonkedq-jukk5": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-wonkedq-uslkg-2-5n": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-yako-2d45m": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: '2D45M' YAKO resmi ürün listelerinde yok"
+ },
+ "2el-yako-ykd2405m-b13": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: '-B13' son eki YAKO resmi listesinde yok; resmi kod YKD2405M"
+ },
+ "2el-yako-ykd2608mh-b3": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: '-B3' son eki YAKO resmi listesinde yok; resmi kod YKD2608MH"
+ },
+ "2el-yueqing-kk-p25-20": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-yueqing-kk-p30-22": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-yueqing-kk-p30-25": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-zhongb-zb400rk-3-10-a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-zhongb-zb400rk-4-10-a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-zhongb-zb400rk-6-10-a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-apex-dynamics-atb11ofh": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: 'ATB11OFH' Apex katalogunda birebir yok; olası ATB110-FH (çevrim oranı eksik)"
+ },
+ "2el-apex-dynamics-pa115-52": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: 'PA115-52' Apex katalogunda yok"
+ },
+ "2el-bemis-bc1-3505-2011": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "summary": "Bemis BC1-3505-2011, kablo ucuna takılan 32 A, 5 kutuplu (3P+N+E) CEE norm düz fiştir. 380–450 V, 50–60 Hz trifaze sistemler için; IP44 korumalı, Polyamid 6 gövdeli, 6h saat pozisyonlu.",
+  "specs": [
+   [
+    "Tip",
+    "CEE norm düz (seyyar) fiş, IEC 60309"
+   ],
+   [
+    "Anma akımı",
+    "32 A"
+   ],
+   [
+    "Anma gerilimi",
+    "380–450 V"
+   ],
+   [
+    "Kutup / kontak",
+    "5 kutup (3P+N+E)"
+   ],
+   [
+    "Frekans",
+    "50–60 Hz"
+   ],
+   [
+    "Saat pozisyonu",
+    "6h"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP44"
+   ],
+   [
+    "Gövde malzemesi",
+    "Polyamid 6"
+   ],
+   [
+    "İletken malzemesi",
+    "MS 58"
+   ],
+   [
+    "Bağlanabilir kablo kesiti",
+    "2,5–6 mm²"
+   ]
+  ],
+  "seoTitle": "Bemis BC1-3505-2011 CEE Düz Fiş 32 A 5P IP44",
+  "metaDescription": "Bemis BC1-3505-2011 CEE norm düz fiş: 32 A, 3P+N+E, 380–450 V, IP44, Polyamid 6 gövde, 2,5–6 mm² kablo. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Bemis BC1-3505-2011, IEC 60309 tipi CEE norm seyyar (düz) fiştir. Esnek kablonun ucuna bağlanır ve priz ya da uzatma prizine takılır. 32 A anma akımı ve 3 faz + nötr + toprak (5 pinli) kontak düzeniyle 380–450 V, 50–60 Hz trifaze sistemlerde kullanılır.",
+   "IP44 koruma sınıfına sahiptir; gövde Polyamid 6, iletken malzemesi MS 58'dir. Bağlanabilir kablo kesiti 2,5–6 mm²'dir. 6h saat pozisyonu, toprak kontağının kılavuz yuvaya göre konumunu belirtir ve farklı gerilim/frekans sistemlerine ait fiş ve prizlerin birbirine takılmasını önler. Aynı serideki 32 A 5P prizlerle (ör. BC1-3505-2413 makine prizi) eşleşir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "BC1-3505-2011",
+   "Bemis BC1-3505-2011",
+   "BC1-3505-2011 2. el",
+   "Bemis CEE fiş 32A",
+   "32A 5P IP44 düz fiş",
+   "Bemis CEE norm"
+  ],
+  "image": {
+   "src": "/magaza/bemis-bc1-3505-2011_06-12-2026.jpg",
+   "alt": "Bemis BC1-3505-2011 32 A 5 kutuplu CEE düz fiş"
+  },
+  "source": {
+   "label": "Bemis ürün sayfası (BC1-3505-2011)",
+   "url": "https://www.bemis.com.tr/urun/bc1-3505-2011/"
+  }
+ },
+ "2el-bemis-bc1-3505-2413": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "summary": "Bemis BC1-3505-2413, pano veya makine gövdesine sabitlenen 32 A, 5 kutuplu (3P+N+E) CEE norm makine prizidir (75×75). 380–450 V, 50–60 Hz; IP44, Polyamid 6 gövde, 6h saat pozisyonu.",
+  "specs": [
+   [
+    "Tip",
+    "CEE norm makine (pano) prizi, IEC 60309"
+   ],
+   [
+    "Anma akımı",
+    "32 A"
+   ],
+   [
+    "Anma gerilimi",
+    "380–450 V"
+   ],
+   [
+    "Kutup / kontak",
+    "5 kutup (3P+N+E)"
+   ],
+   [
+    "Frekans",
+    "50–60 Hz"
+   ],
+   [
+    "Saat pozisyonu",
+    "6h"
+   ],
+   [
+    "Montaj",
+    "Pano / makine gövdesine"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP44"
+   ],
+   [
+    "Gövde malzemesi",
+    "Polyamid 6"
+   ],
+   [
+    "İletken malzemesi",
+    "MS 58"
+   ],
+   [
+    "Bağlanabilir kablo kesiti",
+    "2,5–10 mm²"
+   ]
+  ],
+  "seoTitle": "Bemis BC1-3505-2413 CEE Makine Prizi 32 A 5P IP44",
+  "metaDescription": "Bemis BC1-3505-2413 CEE makine prizi 75×75: 32 A, 3P+N+E, 380–450 V, IP44, Polyamid 6, 2,5–10 mm² kablo, 6h. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Bemis BC1-3505-2413, IEC 60309 tipi CEE norm makine (pano) prizidir. Pano, makine veya cihaz gövdesine sabitlenerek sabit bir priz noktası sağlar. 32 A anma akımı ve 3 faz + nötr + toprak (5 pinli) kontak düzeniyle 380–450 V, 50–60 Hz trifaze sistemlerde kullanılır.",
+   "75×75 ölçülü makine prizi gövdesi IP44 korumalıdır; gövde Polyamid 6, iletken malzemesi MS 58'dir. Bağlanabilir kablo kesiti 2,5–10 mm²'dir. 6h saat pozisyonu, farklı gerilim/frekans sistemlerine ait fiş ve prizlerin birbirine takılmasını önler. Aynı serideki 32 A 5P fişlerle (ör. BC1-3505-2011 düz fiş) kullanılır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "BC1-3505-2413",
+   "Bemis BC1-3505-2413",
+   "BC1-3505-2413 2. el",
+   "Bemis CEE makine prizi",
+   "32A 5P IP44 makine prizi",
+   "Bemis CEE norm"
+  ],
+  "image": {
+   "src": "/magaza/bemis-bc1-3505-2413_06-12-2026.jpg",
+   "alt": "Bemis BC1-3505-2413 32 A 5 kutuplu CEE makine prizi"
+  },
+  "source": {
+   "label": "Bemis ürün sayfası (BC1-3505-2413)",
+   "url": "https://www.bemis.com.tr/urun/bc1-3505-2413/"
+  }
+ },
+ "2el-chnds-hgh15ca": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-chnds-hgh20ca": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-gold-sam40300d": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "summary": "GOLD SAM40300D, 3–32 V DC ile kontrol edilen, 40–480 V AC yükleri 300 A'e kadar anahtarlayan modül tipi tek faz solid state röledir. Sıfır geçişte iletime girer, 1200 V geçici gerilim dayanımlıdır.",
+  "specs": [
+   [
+    "Faz",
+    "1 faz (modül tipi)"
+   ],
+   [
+    "Kontrol",
+    "3–32 V DC"
+   ],
+   [
+    "Yük gerilimi",
+    "40–480 V AC"
+   ],
+   [
+    "Yük akımı",
+    "300 A"
+   ],
+   [
+    "Anahtarlama",
+    "Sıfır gerilimde iletime geçiş"
+   ],
+   [
+    "Geçici aşırı gerilim",
+    "1200 V (tepe)"
+   ],
+   [
+    "Maks. 1 periyot darbe akımı",
+    "3056 / 3200 A (50 / 60 Hz)"
+   ],
+   [
+    "İletimde gerilim düşümü",
+    "1,30 V"
+   ],
+   [
+    "Yalıtım dayanımı",
+    "4000 V rms"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-40…80 °C"
+   ],
+   [
+    "Taban plakası",
+    "Bakır"
+   ],
+   [
+    "Ağırlık",
+    "232 g"
+   ]
+  ],
+  "seoTitle": "GOLD SAM40300D Solid State Röle 300 A 40–480 V AC",
+  "metaDescription": "GOLD SAM40300D modül tipi SSR: 3–32 V DC kontrol, 40–480 V AC yük, 300 A, sıfır geçişli, 1200 V geçici gerilim. 2. el, AOM stoğunda.",
+  "seoText": [
+   "GOLD SAM40300D, SAM40 serisinden DC kontrollü, AC çıkışlı modül tipi solid state röledir (SSR). 3–32 V DC kontrol sinyaliyle 40–480 V AC, 300 A'e kadar yükleri kontaksız anahtarlar; ısıtıcı, trafo ve motor gibi yüklerin kontrolünde kullanılır. Giriş durumunu kırmızı LED gösterir; IP20 dokunma korumalı çıkarılabilir kapağı vardır.",
+   "Kod açılımı: S = solid state röle, A = AC çıkış, M = modül, 40 = 40–480 V rms, 300 = 300 A, D = 3–32 V DC kontrol; '-R' eki olmadığı için sıfır gerilimde iletime geçer (rezistif yükler). Bir periyot darbe akımı 3056/3200 A (50/60 Hz), iletimde gerilim düşümü 1,30 V'tur. Soğutucu zorunludur; üretici elektrikli ısıtmada 0,3–190 A sürekli akım için bu modeli önerir. Üç fazlı motorlar için üretici her fazda bir adet SAM40300D-R (ani iletim) önerir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "SAM40300D",
+   "GOLD SAM40300D",
+   "SAM40300D 2. el",
+   "GOLD solid state röle 300A",
+   "SAM40 serisi SSR",
+   "300 A SSR"
+  ],
+  "source": {
+   "label": "GOLD (Jiangsu GOLD Electric Control Technology) SAM40 serisi ürün sayfası",
+   "url": "https://www.goldssr.com/products-detail-37583"
+  }
+ },
+ "2el-gold-sdp0840d": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: 'SDP0840D' GOLD resmi sitesinde yok"
+ },
+ "2el-hlpc-mgp-25x50": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-hlpc-mhz2-20-d": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-jiangyin-changjiang-la38-11": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-jiangyin-changjiang-la38-20": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-juche-bk-300": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-juche-sg-10k": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-kzscr-ssr-40da": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-kzscr-tc-8": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-mro-rs32-ngtc1-ar": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-mro-rt16-1-nt1": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-mind-electric-hh54p-l": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-mind-electric-tp514x": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-onka-mrk6": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "summary": "Onka MRK 6, 6 mm² kesitli, vida bağlantılı tek katlı DIN ray klemensidir; 41 A anma akımı, 750 V (TSE) anma gerilimi ve 8,15 mm genişliğe sahip PA6.6 gövdelidir.",
+  "specs": [
+   [
+    "Kesit",
+    "6 mm² (UL: 8 AWG)"
+   ],
+   [
+    "Anma akımı",
+    "41 A"
+   ],
+   [
+    "Anma gerilimi",
+    "750 V (TSE); 300 V (UL); 500 V (ATEX)"
+   ],
+   [
+    "Bağlantı tipi",
+    "Vida bağlantılı"
+   ],
+   [
+    "Montaj",
+    "35 mm DIN ray (35/7,5 ve 35/15)"
+   ],
+   [
+    "Ölçüler",
+    "Genişlik 8,15 mm, uzunluk 40 mm, yükseklik 40 mm (35/7,5 rayda 43,65 mm, 35/15 rayda 51,15 mm)"
+   ],
+   [
+    "Sıkma torku",
+    "0,8 Nm"
+   ],
+   [
+    "Malzeme",
+    "Gövde PA6.6, köprü bakır, vida çelik"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-40…+140 °C"
+   ],
+   [
+    "Kirlilik sınıfı / aşırı gerilim kategorisi",
+    "2 / III"
+   ],
+   [
+    "Standart",
+    "EN 60947-7-1"
+   ]
+  ],
+  "seoTitle": "Onka MRK6 Vidalı Ray Klemensi 6 mm² 41 A 750 V",
+  "metaDescription": "Onka MRK6 vida bağlantılı DIN ray klemensi: 6 mm² kesit, 41 A, 750 V, 8,15 mm genişlik, PA6.6 gövde. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Onka MRK 6, pano içi kablo bağlantıları için kullanılan 6 mm² kesitli, vida bağlantılı tek katlı ray klemensidir. 35 mm DIN raya takılır; anma akımı 41 A, anma gerilimi TSE'ye göre 750 V'tur (UL 300 V, ATEX 500 V). Gövdesi PA6.6, köprüsü bakırdır.",
+   "Klemens genişliği 8,15 mm, uzunluğu 40 mm'dir; 35/7,5 rayda yüksekliği 43,65 mm'dir. Vida sıkma torku 0,8 Nm, çalışma sıcaklığı -40…+140 °C'dir. Ürün EN 60947-7-1 normuna göre belgelidir; MRK ve OPK serisi durdurucu, üst köprü ve dekafiks aksesuarlarıyla kullanılır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "MRK6",
+   "Onka MRK6",
+   "MRK6 2. el",
+   "Onka ray klemensi",
+   "Onka MRK 6mm² vidalı klemens",
+   "MRK serisi"
+  ],
+  "image": {
+   "src": "/magaza/onka-mrk6_06-12-2026.jpg",
+   "alt": "Onka MRK6 vida bağlantılı ray klemensi"
+  },
+  "source": {
+   "label": "Onka ürün sayfası (MRK 6mm² vida bağlantılı ray klemens, 1010032)",
+   "url": "https://onka.com.tr/Products/ProductDetail?slug=mrk-6mm2-vida-baglantili-ray-klemens-gri-1010032"
+  }
+ },
+ "2el-onka-ork4": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: ORK4 Onka'da yok"
+ },
+ "2el-qeepo-qp-e30": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-qeepo-qp-hd": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-sev-nmrv63": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-sev-ys-80m2-4": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-senmun-d1015": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-senmun-r4t-g5nb": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-shihlin-electric-sl3-021-0-4k": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "summary": "Shihlin Electric SL3-021-0.4K, 1 faz 200–240 V AC beslemeli kompakt hız kontrol cihazıdır. 0,4 kW motor için 2,7 A çıkış akımı, 0–599 Hz çıkış frekansı, V/f kontrol ve dahili RFI filtresi sunar.",
+  "specs": [
+   [
+    "Motor gücü",
+    "0,4 kW (0,5 HP)"
+   ],
+   [
+    "Besleme gerilimi",
+    "200–240 V AC, 50/60 Hz"
+   ],
+   [
+    "Giriş fazı",
+    "1 faz"
+   ],
+   [
+    "Nominal çıkış akımı",
+    "2,7 A"
+   ],
+   [
+    "Anma giriş akımı",
+    "6,5 A"
+   ],
+   [
+    "Çıkış gerilimi",
+    "3 faz, 200–240 V"
+   ],
+   [
+    "Çıkış frekansı",
+    "0–599 Hz"
+   ],
+   [
+    "Kontrol yöntemi",
+    "V/f kontrol"
+   ],
+   [
+    "Aşırı yük kapasitesi",
+    "%150 60 s, %200 1 s"
+   ],
+   [
+    "EMC filtresi",
+    "Dahili RFI filtresi"
+   ],
+   [
+    "Haberleşme",
+    "RS-485 (Shihlin / Modbus protokolü)"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP20"
+   ],
+   [
+    "Ortam sıcaklığı",
+    "-10…+40 °C (donmasız)"
+   ],
+   [
+    "Ölçüler",
+    "68 × 132 × 104 mm (G × Y × D), A çerçeve"
+   ],
+   [
+    "Ağırlık",
+    "0,6 kg"
+   ]
+  ],
+  "seoTitle": "Shihlin SL3-021-0.4K Hız Kontrol Cihazı 0,4 kW 1 Faz",
+  "metaDescription": "Shihlin SL3-021-0.4K hız kontrol cihazı: 0,4 kW, 1 faz 200–240 V AC giriş, 2,7 A çıkış, RS-485 Modbus, IP20. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Shihlin Electric SL3-021-0.4K, SL3 serisi basit tip AC sürücüdür ve 0,4 kW (0,5 HP) asenkron motorların hız kontrolünde kullanılır. Tek faz 200–240 V AC, 50/60 Hz ile beslenir; motora 3 faz 200–240 V çıkış verir. Anma çıkış akımı 2,7 A, çıkış frekansı aralığı 0–599 Hz'dir.",
+   "Cihaz V/f kontrol yöntemiyle çalışır; aşırı yük kapasitesi %150'de 60 saniye, %200'de 1 saniyedir. Seride dahili RFI filtresi bulunur. RS-485 üzerinden Shihlin veya Modbus protokolüyle haberleşir; dahili tuş takımı ve potansiyometre ile kullanılabilir. A çerçeve gövde 68 × 132 × 104 mm ölçülerinde ve 0,6 kg ağırlığındadır; koruma sınıfı IP20, ortam sıcaklığı -10…+40 °C'dir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "SL3-021-0.4K",
+   "Shihlin SL3-021-0.4K",
+   "SL3-021-0.4K 2. el",
+   "Shihlin hız kontrol cihazı",
+   "Shihlin SL3 serisi",
+   "0,4 kW inverter 1 faz"
+  ],
+  "image": {
+   "src": "/magaza/shihlin-electric-sl3-021-0-4k_06-12-2026.jpg",
+   "alt": "Shihlin Electric SL3-021-0.4K hız kontrol cihazı"
+  },
+  "source": {
+   "label": "Shihlin Electric SL3 ürün sayfası + SL3 kullanım kılavuzu (PDF)",
+   "url": "https://global.seec.com.tw/en/product/Simple-inverter-SL3.html"
+  }
+ },
+ "2el-shihlin-electric-sl3-043-1-5k": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "summary": "Shihlin Electric SL3-043-1.5K, 3 faz 380–480 V AC beslemeli kompakt hız kontrol cihazıdır. 1,5 kW motor için 4,2 A çıkış akımı, 0–599 Hz çıkış frekansı, V/f kontrol ve dahili RFI filtresi sunar.",
+  "specs": [
+   [
+    "Motor gücü",
+    "1,5 kW (2 HP)"
+   ],
+   [
+    "Besleme gerilimi",
+    "380–480 V AC, 50/60 Hz"
+   ],
+   [
+    "Giriş fazı",
+    "3 faz"
+   ],
+   [
+    "Nominal çıkış akımı",
+    "4,2 A"
+   ],
+   [
+    "Anma giriş akımı",
+    "4,3 A"
+   ],
+   [
+    "Çıkış gerilimi",
+    "3 faz, 380–480 V"
+   ],
+   [
+    "Çıkış frekansı",
+    "0–599 Hz"
+   ],
+   [
+    "Kontrol yöntemi",
+    "V/f kontrol"
+   ],
+   [
+    "Aşırı yük kapasitesi",
+    "%150 60 s, %200 1 s"
+   ],
+   [
+    "EMC filtresi",
+    "Dahili RFI filtresi"
+   ],
+   [
+    "Haberleşme",
+    "RS-485 (Shihlin / Modbus protokolü)"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP20"
+   ],
+   [
+    "Ortam sıcaklığı",
+    "-10…+40 °C (donmasız)"
+   ],
+   [
+    "Ölçüler",
+    "72 × 142 × 110 mm (G × Y × D), B çerçeve"
+   ],
+   [
+    "Ağırlık",
+    "0,85 kg"
+   ]
+  ],
+  "seoTitle": "Shihlin SL3-043-1.5K Hız Kontrol Cihazı 1,5 kW 3 Faz",
+  "metaDescription": "Shihlin SL3-043-1.5K hız kontrol cihazı: 1,5 kW, 3 faz 380–480 V AC giriş, 4,2 A çıkış, RS-485 Modbus, IP20. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Shihlin Electric SL3-043-1.5K, SL3 serisi basit tip AC sürücüdür ve 1,5 kW (2 HP) asenkron motorların hız kontrolünde kullanılır. Üç faz 380–480 V AC, 50/60 Hz ile beslenir; anma çıkış akımı 4,2 A, çıkış frekansı aralığı 0–599 Hz'dir.",
+   "Cihaz V/f kontrol yöntemiyle çalışır; aşırı yük kapasitesi %150'de 60 saniye, %200'de 1 saniyedir. Seride dahili RFI filtresi bulunur. RS-485 üzerinden Shihlin veya Modbus protokolüyle haberleşir. B çerçeve gövde 72 × 142 × 110 mm ölçülerinde ve 0,85 kg ağırlığındadır; koruma sınıfı IP20, ortam sıcaklığı -10…+40 °C'dir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "SL3-043-1.5K",
+   "Shihlin SL3-043-1.5K",
+   "SL3-043-1.5K 2. el",
+   "Shihlin hız kontrol cihazı",
+   "Shihlin SL3 serisi",
+   "1,5 kW inverter 400 V"
+  ],
+  "image": {
+   "src": "/magaza/shihlin-electric-sl3-043-1-5k_06-12-2026.jpg",
+   "alt": "Shihlin Electric SL3-043-1.5K hız kontrol cihazı"
+  },
+  "source": {
+   "label": "Shihlin Electric SL3 ürün sayfası + SL3 kullanım kılavuzu (PDF)",
+   "url": "https://global.seec.com.tw/en/product/Simple-inverter-SL3.html"
+  }
+ },
+ "2el-suzhou-si-aoke-70tdy060d4-2tyj": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-suzhou-si-aoke-90tdy060d4-2tyj": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-upun-uj5-4-2-2": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "summary": "UPUN UJ5-4/2-2, UJ5 serisi iki katlı yaylı DIN ray klemensidir. 4 mm² anma kesiti, 32 A / 500 V anma değerleri, 4 bağlantı noktası ve 6,2 mm genişlikle TH35 raylara takılır.",
+  "specs": [
+   [
+    "Kesit",
+    "4 mm² (anma kesiti)"
+   ],
+   [
+    "Anma akımı",
+    "32 A"
+   ],
+   [
+    "Anma gerilimi",
+    "500 V"
+   ],
+   [
+    "Kutup sayısı",
+    "4 bağlantı noktası, 2 kat (2 potansiyel)"
+   ],
+   [
+    "Bağlantı tipi",
+    "Yaylı (kafes yay) bağlantı"
+   ],
+   [
+    "İletken kesiti",
+    "Tek telli 0,2–6 mm², çok telli 0,2–4 mm², AWG 28–10"
+   ],
+   [
+    "Soyma uzunluğu",
+    "10 mm"
+   ],
+   [
+    "Hatve",
+    "6,2 mm"
+   ],
+   [
+    "Montaj",
+    "TH35-7.5 / TH35-15 DIN ray"
+   ],
+   [
+    "Ölçüler",
+    "83,5 × 6,2 × 45,8 mm (uzunluk × kalınlık × yükseklik)"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-40…+105 °C"
+   ],
+   [
+    "Standart",
+    "IEC 60947-7-1"
+   ],
+   [
+    "Renk",
+    "Gri"
+   ],
+   [
+    "Ağırlık",
+    "17 g"
+   ]
+  ],
+  "seoTitle": "UPUN UJ5-4/2-2 İki Katlı Yaylı Klemens 4 mm² 32 A",
+  "metaDescription": "UPUN UJ5-4/2-2 iki katlı yaylı klemens: 4 mm², 32 A, 500 V, 4 bağlantı, 6,2 mm, TH35 ray montajı, IEC 60947-7-1. 2. el, AOM stoğunda.",
+  "seoText": [
+   "UPUN UJ5-4/2-2, Shanghai UPUN Electric'in UJ5 serisi yaylı (kafes yay) bağlantılı, iki katlı DIN ray klemensidir. Pano içi kablo bağlantılarında kullanılır; her katta 2 olmak üzere toplam 4 bağlantı noktası ve 2 ayrı potansiyel sunar. Anma kesiti 4 mm², anma akımı 32 A, anma gerilimi 500 V'tur.",
+   "Tek telli iletkenlerde 0,2–6 mm², çok telli iletkenlerde 0,2–4 mm² (AWG 28–10) kesit bağlanabilir; soyma uzunluğu 10 mm'dir. Gövde gri PA (UL 94 V0) malzemeden, 6,2 mm kalınlığında ve 45,8 mm yüksekliğindedir; TH35-7.5 ve TH35-15 raylara takılır. Çalışma sıcaklığı -40…+105 °C, uygunluk standardı IEC 60947-7-1'dir. Sipariş numarası 421023.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "UJ5-4/2-2",
+   "UPUN UJ5-4/2-2",
+   "UJ5-4/2-2 2. el",
+   "UPUN klemens",
+   "yaylı iki katlı klemens",
+   "UPUN UJ5 serisi"
+  ],
+  "image": {
+   "src": "/magaza/upun-uj5-4-2-2_06-12-2026.jpg",
+   "alt": "UPUN UJ5-4/2-2 iki katlı yaylı klemens"
+  },
+  "source": {
+   "label": "UPUN (Shanghai UPUN Electric) ürün sayfası, sipariş no 421023",
+   "url": "https://www.upun.com/product/details224_469347.html"
+  }
+ },
+ "2el-upun-uj5-4-2-2g": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "name": "UPUN UJ5-4/2-2G klemens ayırma plakası, gri, 2,2 mm",
+  "summary": "UPUN UJ5-4/2-2G, UPUN klemens aksesuarlarından gri renkli ayırma plakasıdır. 2,2 mm kalınlığında, PA malzemeden V0 alev sınıfında üretilir ve -40…+105 °C çalışma sıcaklığına uygundur.",
+  "specs": [
+   [
+    "Ürün",
+    "Ayırma plakası (klemens aksesuarı)"
+   ],
+   [
+    "Kalınlık",
+    "2,2 mm"
+   ],
+   [
+    "Ölçüler",
+    "83,6 × 2,2 × 29 mm (genişlik × kalınlık × yükseklik, teknik veri tablosu)"
+   ],
+   [
+    "Malzeme",
+    "PA, alev sınıfı V0"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-40…+105 °C"
+   ],
+   [
+    "Yalıtım malzemesi sıcaklığı",
+    "-40…+125 °C"
+   ],
+   [
+    "Renk",
+    "Gri"
+   ],
+   [
+    "Ağırlık",
+    "3,83 g"
+   ]
+  ],
+  "seoTitle": "UPUN UJ5-4/2-2G Klemens Ayırma Plakası 2,2 mm Gri",
+  "metaDescription": "UPUN UJ5-4/2-2G klemens ayırma plakası: 2,2 mm kalınlık, gri PA, V0 alev sınıfı, -40…+105 °C çalışma sıcaklığı. 2. el, AOM stoğunda.",
+  "seoText": [
+   "UPUN UJ5-4/2-2G, Shanghai UPUN Electric'in klemens aksesuarları grubunda yer alan bir ayırma plakasıdır (隔板). Klemens dizilerinde bölme ve yalıtım amacıyla kullanılır; kendisi bir bağlantı klemensi değildir.",
+   "Plaka gri renkli PA malzemeden, V0 alev sınıfında üretilir; kalınlığı 2,2 mm'dir. Çalışma sıcaklığı -40…+105 °C, yalıtım malzemesi sıcaklığı -40…+125 °C'dir. Sipariş numarası 422036, birim ağırlığı 3,83 g'dır.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "UJ5-4/2-2G",
+   "UPUN UJ5-4/2-2G",
+   "UJ5-4/2-2G 2. el",
+   "UPUN ayırma plakası",
+   "klemens ayırma plakası",
+   "UPUN UJ5 aksesuar"
+  ],
+  "source": {
+   "label": "UPUN (Shanghai UPUN Electric) ürün sayfası, sipariş no 422036",
+   "url": "https://www.upun.com/product/details224_123396.html"
+  }
+ },
+ "2el-wansin-wss-200w": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-wansin-wss-400w": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-wi-che-hu-n72-2": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-wi-che-yd18m08cno": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-anzhou-an-10a4bl": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-bmd-k004-p5": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-bismai-ple60-10-s2-p2": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-cat-ct-2475": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka belirsiz: CAT mi CATA (Uğur Aydınlatma) mi, etiketten doğrulanmalı"
+ },
+ "2el-cpg-ch-4": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: resmi kaynak yok"
+ },
+ "2el-commonwealth-fp-108k-s1-b": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-damla-led-da-kbs24-sc": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "ENGELLI: https://www.damla-led.com/"
+ },
+ "2el-deeppower-12n5l-bs-mf": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-degson-9edgk-7-5": {
+  "durum": "kismi",
+  "kontrol": "06-12-2026",
+  "not": "Kodda kutup son eki yok (9EDGK-7.5 seri kodu); 9 kutup girdideki addan alındı, Degson'daki karşılığı 9EDGK-7.5-09P.",
+  "summary": "Degson 9EDGK-7.5 serisi 9 kutuplu, 7,5 mm hatveli, yaylı kafes bağlantılı takılabilir PCB fiş klemensi; IEC'ye göre 20 A / 630 V (III/2), 0,2–2,5 mm² kablo kesiti, kalay kaplı kontak.",
+  "specs": [
+   [
+    "Anma akımı",
+    "20 A (IEC)"
+   ],
+   [
+    "Anma gerilimi",
+    "630 V (III/2, IEC)"
+   ],
+   [
+    "Kutup sayısı",
+    "9"
+   ],
+   [
+    "Bağlantı tipi",
+    "Takılabilir (fişli) klemens, yaylı kafes (spring-cage) bağlantı"
+   ],
+   [
+    "Hatve",
+    "7,5 mm"
+   ],
+   [
+    "Kesit",
+    "0,2–2,5 mm² (tek telli ve çok telli), 28–12 AWG"
+   ],
+   [
+    "Kablo soyma uzunluğu",
+    "8 mm"
+   ],
+   [
+    "UL değerleri",
+    "300 V / 16 A (B, C)"
+   ],
+   [
+    "Kontak yüzeyi",
+    "Kalay kaplı"
+   ],
+   [
+    "Yalıtım malzemesi",
+    "PA66, UL94 V-0"
+   ],
+   [
+    "Renk",
+    "Siyah"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-40 … +105 °C (derating eğrisine bağlı)"
+   ]
+  ],
+  "seoTitle": "Degson 9EDGK-7.5 Takılabilir Klemens 9 Kutup 7,5 mm",
+  "metaDescription": "Degson 9EDGK-7.5 9 kutuplu takılabilir PCB fiş klemensi: 7,5 mm hatve, yaylı kafes bağlantı, 20 A / 630 V, 0,2–2,5 mm². 2. el, AOM stoğunda.",
+  "seoText": [
+   "Degson 9EDGK-7.5, PCB soket klemenslerine takılan, yaylı kafes (cage clamp) bağlantılı fiş tipi bir klemenstir. Bu birim 9 kutupludur; hatve 7,5 mm'dir. Üretici IEC değerlerini 20 A anma akımı ve 630 V (III/2) anma gerilimi olarak verir; 0,2–2,5 mm² (28–12 AWG) kablo bağlanabilir.",
+   "Fiş, sesli geri bildirimli kendinden kilitli yapıdadır. Kontak yüzeyi kalay kaplı, gövde PA66 (UL94 V-0) malzemedir; çalışma sıcaklığı -40 ile +105 °C arasıdır (derating eğrisine bağlı). UL değerleri 300 V / 16 A'dir. Üretici köprü aksesuarı olarak DG018-7.5, işletme aleti olarak DG010 önerir. Seride 2–11 kutuplu seçenekler bulunur; 9 kutuplu sürümün üretici kodu 9EDGK-7.5-09P'dir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "9EDGK-7.5",
+   "Degson 9EDGK-7.5",
+   "9EDGK-7.5 2. el",
+   "Degson takılabilir klemens",
+   "9EDGK-7.5-09P",
+   "Degson PCB fiş klemens"
+  ],
+  "image": {
+   "src": "/magaza/degson-9edgk-7-5_06-12-2026.jpg",
+   "alt": "Degson 9EDGK-7.5 9 kutuplu takılabilir PCB fiş klemensi"
+  },
+  "source": {
+   "label": "Degson ürün sayfası (9EDGK-7.5-09P)",
+   "url": "https://www.degson.com/content/details_552_880982.html"
+  }
+ },
+ "2el-delixi-cjx2sk-0910": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "ENGELLI: https://www.delixi-electric.com/"
+ },
+ "2el-dolair-vcs-120-1-1-4": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-dopac-401-09-01-36534": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-emas-e251518": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-er-na-zr-30": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-espe-esn0840l1nc-10": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-eatec-tthoc": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-expflex-cv-15-rh": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-fsl-wt5-led4": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-goot-608z": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-guidesun-swh-g02-c4-20": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-gwest-la115-a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-huro-rt18-32x": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-hyc-sb205": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-howcore-rxlg-1": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-huaxiang-hx-p25-20": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-huyang-sk6623-230": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-jesa-7208-atn-df": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-jld-scr-a-14025": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-jxpc-mhz2-20": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-jie-le-jxb-rd": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-juijia-n3-3-2cws": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-kaku-ka1238xa2": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "summary": "KAKU KA1238XA2, 120×120×38 mm ölçülerinde 220/240 V AC eksenel fandır. X-Flow (yüksek debi) tipinde olup 50/60 Hz'de 2500/2850 dev/dk ve 105/123 CFM hava debisi sağlar, IP55 serisindedir.",
+  "specs": [
+   [
+    "Ölçü",
+    "120×120×38 mm"
+   ],
+   [
+    "Gerilim",
+    "220/240 V AC"
+   ],
+   [
+    "Frekans",
+    "50/60 Hz"
+   ],
+   [
+    "Akım",
+    "0,15/0,13 A (50/60 Hz)"
+   ],
+   [
+    "Güç",
+    "23/20 W (50/60 Hz)"
+   ],
+   [
+    "Devir",
+    "2500/2850 dev/dk (50/60 Hz)"
+   ],
+   [
+    "Hava debisi",
+    "105/123 CFM (50/60 Hz)"
+   ],
+   [
+    "Statik basınç",
+    "0,26/0,31 inch H₂O (50/60 Hz)"
+   ],
+   [
+    "Gürültü seviyesi",
+    "50/52 dB(A)"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP55"
+   ],
+   [
+    "Ağırlık",
+    "470 g"
+   ]
+  ],
+  "seoTitle": "KAKU KA1238XA2 AC Eksenel Fan 120x120x38 mm 220 V",
+  "metaDescription": "KAKU KA1238XA2 eksenel fan: 120×120×38 mm, 220/240 V AC, 23/20 W, 105/123 CFM, IP55 seri, 2500/2850 dev/dk, 470 g. 2. el, AOM stoğunda.",
+  "seoText": [
+   "KAKU KA1238XA2, Shanghai KAKU firmasının IP55 KA1238 serisinden 120×120×38 mm ölçülerinde AC eksenel fandır. X-Flow (yüksek debi) sürümü olarak 220/240 V AC, 50/60 Hz şebekede çalışır; elektrik panoları ve makine dolaplarının havalandırmasında kullanılır.",
+   "Katalog değerleri 50/60 Hz için sırasıyla: akım 0,15/0,13 A, güç 23/20 W, devir 2500/2850 dev/dk, hava debisi 105/123 CFM, statik basınç 0,26/0,31 inch H₂O ve gürültü 50/52 dB(A). Ağırlığı 470 g'dır. Aynı model katalogda bilyalı (1238XA2BMT) ve kaymalı yataklı (1238XA2SMT) olarak iki seçenekle listelenir; yatak tipi etiketten kontrol edilmelidir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "KA1238XA2",
+   "KAKU KA1238XA2",
+   "KA1238XA2 2. el",
+   "KAKU eksenel fan",
+   "KAKU KA1238 serisi",
+   "120x120x38 fan 220 V"
+  ],
+  "image": {
+   "src": "/magaza/kaku-ka1238xa2_06-12-2026.jpg",
+   "alt": "KAKU KA1238XA2 120×120×38 mm AC eksenel fan"
+  },
+  "source": {
+   "label": "KAKU (Shanghai KAKU Electric Equipment Corp.) IP55 KA1238 serisi ürün sayfası ve ürün kataloğu (PDF)",
+   "url": "http://www.shkaku.com/index.php?id=78"
+  }
+ },
+ "2el-kbl-lm30uu": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-kbs-lm40uu": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-kwc-ah701-6801-zz": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-kaifeng-kf2ekr": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-kangyu-jgx4025": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-kcenn-kt20-8-a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-leetro-mc7744": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi ürün sayfası/teknik veri yok: Leetro (leetro.com, Chengdu Leetro Automation) sitesinde MC7744 yalnız CE sertifikası ve yazılım indirmesi olarak geçiyor"
+ },
+ "2el-lyno-power-lys4866156s": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-mls-wt8w08-6a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-marxlow-92x92x25": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok; kod belirsiz"
+ },
+ "2el-ming-quan-mq9225hsl": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-multitech-tst78": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-mutual-motor-m230rfa2h": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-navi-fx-501-c2": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-ningbo-yl-7134": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok; marka belirsiz"
+ },
+ "2el-obend-sda50x20": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-people-jw2-11h-l": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "summary": "People JW2-11H/L, JW2 serisi korumalı tip, makaralı düz itmeli limit anahtarıdır. 1 NA + 1 NK kontaklıdır; 380 V AC / 220 V DC kontrol devrelerinde 3 A termik akımla çalışır.",
+  "specs": [
+   [
+    "Algılama tipi",
+    "Mekanik limit anahtarı, makaralı düz itmeli (L)"
+   ],
+   [
+    "Gövde",
+    "Korumalı tip (H)"
+   ],
+   [
+    "Çıkış",
+    "1 NA + 1 NK kontak"
+   ],
+   [
+    "Anma çalışma gerilimi",
+    "380 V AC / 220 V DC"
+   ],
+   [
+    "Termik akım (Ith)",
+    "3 A"
+   ],
+   [
+    "Anma kontrol kapasitesi",
+    "100 VA (AC) / 30 W (DC)"
+   ],
+   [
+    "Çalışma frekansı",
+    "40 işlem/dk (AC) / 20 işlem/dk (DC)"
+   ],
+   [
+    "Ortam sıcaklığı",
+    "-5 … +40 °C"
+   ],
+   [
+    "Rakım",
+    "≤ 2000 m"
+   ],
+   [
+    "Standart",
+    "GB/T 14048.5, IEC 60947-5-1"
+   ]
+  ],
+  "seoTitle": "People JW2-11H/L Makaralı Limit Anahtarı 380 V AC 3 A",
+  "metaDescription": "People JW2-11H/L korumalı tip makaralı limit anahtarı: 1 NA + 1 NK, 380 V AC / 220 V DC, Ith 3 A, IEC 60947-5-1. 2. el, AOM stoğunda.",
+  "seoText": [
+   "People JW2-11H/L, People Electric (人民电器集团) JW2 serisi limit anahtarlarındandır. Üretici kataloğuna göre seri, 50 Hz 380 V AC'ye kadar ve 220 V DC altındaki kontrol devrelerinde hareketli mekanizmaların strokunu sınırlamak, yön veya hız değiştirmek için kullanılır. Kod açılımı: 11 = bir NK ve bir NA kontak, H = korumalı tip gövde, L = makaralı düz itmeli tahrik.",
+   "Termik akım 3 A'dir; anma kontrol kapasitesi AC'de 100 VA (40 işlem/dk), DC'de 30 W (20 işlem/dk) olarak verilir. Ürün GB/T 14048.5 ve IEC 60947-5-1 standartlarına uygundur. Kurulum yeri 2000 m'yi aşmamalı, ortam sıcaklığı -5 … +40 °C olmalı; kirlilik derecesi 3, kurulum kategorisi III'tür.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "JW2-11H/L",
+   "People JW2-11H/L",
+   "JW2-11H/L 2. el",
+   "People limit anahtarı",
+   "JW2 serisi limit anahtarı",
+   "makaralı limit anahtarı"
+  ],
+  "image": {
+   "src": "/magaza/people-jw2-11h-l_06-12-2026.jpg",
+   "alt": "People JW2-11H/L makaralı limit anahtarı"
+  },
+  "source": {
+   "label": "People Electric (人民电器集团) JW2 serisi limit anahtarı kataloğu (PDF)",
+   "url": "https://energy.chinapeople.com/chanpin/diya/4/3/JW2/JW2.pdf"
+  }
+ },
+ "2el-pneutech-cxsm16-30d": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-qronz-700u-etl50": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-riko-jnd04-n": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-rongweixin-rv410-30-t": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-s-f-6205z": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-s-y-syt-110": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-suta-rcw107-yej3-0-197-4-w5-180": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-scicala-sc-ne224-bp": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-sensorc-p100-4008": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-sunhenry-sh220-20": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-suninc-zxj1200-04-33-8m-44": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-taed-ttb5-24": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-tend-tpfb5-7": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-tese-dzztbl040mb": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-tp-link-tl-sf1005": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: TL-SF1005 birebir yalnız TP-Link Çin'in endüstriyel DIN ray modeli; listede masaüstü yazıyor (TL-SF1005D / TL-SF1005+ olabilir), etiketten kontrol"
+ },
+ "2el-taiju-sj1725ha2": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-tayee-tyx4s-400-820-4217": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-wuxi-jbk-50va": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-wuxi-zhenjie-mhs9005-380v-5": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-xinde-tn16x30-s": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: TN16X30S kodu AirTAC TN serisi (çift milli kılavuzlu silindir) koduyla aynı; 'Xinde' markasının resmi kaynağı yok"
+ },
+ "2el-yhde-zhv04": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-zmr-zmr-pj-22": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-zhejiang-y2ej-00l2-4-tk": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: 'Y2EJ-00L2-4' gövde kodu eksik görünüyor (muhtemelen Y2EJ-100L2-4); 'Zhejiang' eyalet adı, üretici değil"
+ },
+ "2el-zhendafan-zd1550a2hb": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok"
+ },
+ "2el-hg20": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-hg25": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-eg25": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-eg15": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-k004": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-uc205": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-hgw20cc": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "brand": "HIWIN",
+  "summary": "HIWIN HGW20CC, HG serisi ağır yük tipi bilyalı lineer kızak için 20 boyut flanşlı arabadır. Montaj yüksekliği 30 mm, blok genişliği 63 mm, dinamik yük kapasitesi 27,1 kN, statik 36,68 kN.",
+  "specs": [
+   [
+    "Boyut",
+    "20"
+   ],
+   [
+    "Blok tipi",
+    "Flanşlı blok (W), ağır yük (C), üstten veya alttan bağlantı (C)"
+   ],
+   [
+    "Ray genişliği",
+    "20 mm"
+   ],
+   [
+    "Montaj yüksekliği (H)",
+    "30 mm"
+   ],
+   [
+    "Genişlik",
+    "63 mm (blok, W)"
+   ],
+   [
+    "Uzunluk",
+    "77,5 mm (blok, L)"
+   ],
+   [
+    "Bağlantı delik aralığı (B × C)",
+    "53 × 40 mm"
+   ],
+   [
+    "Bağlantı vidası",
+    "M6"
+   ],
+   [
+    "Dinamik yük kapasitesi (C)",
+    "27,1 kN"
+   ],
+   [
+    "Statik yük kapasitesi (C0)",
+    "36,68 kN"
+   ],
+   [
+    "Ağırlık",
+    "0,40 kg (blok)"
+   ]
+  ],
+  "seoTitle": "HIWIN HGW20CC Lineer Kızak Arabası Flanşlı 20 Boyut",
+  "metaDescription": "HIWIN HGW20CC flanşlı lineer kızak arabası, HG20: H 30 mm, W 63 mm, C 27,1 kN, C0 36,68 kN, M6 bağlantı. 2. el, AOM stoğunda.",
+  "seoText": [
+   "HIWIN HG serisi, dört sıra bilyalı, 45° dairesel yay temaslı ağır yük tipi lineer kılavuzdur; radyal, ters radyal ve yanal yönde eşit yük taşır ve montaj hatalarını kendinden hizalamayla tolere eder. Üretici kataloğu takım tezgâhları, CNC, otomasyon ve taşıma ekipmanları gibi uygulamaları sayar.",
+   "HGW20CC kodunda W flanşlı blok, 20 boyut, ilk C ağır yük tipi, ikinci C üstten veya alttan bağlanabilen gövdedir. Blok 77,5 mm boyunda ve 63 mm genişliğindedir; dört adet M6 vidayla 53 × 40 mm delik düzeninde bağlanır, ağırlığı 0,40 kg'dır. Uyumlu ray HGR20'dir (20 mm genişlik, 17,5 mm yükseklik, 60 mm delik aralığı, 2,21 kg/m).",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "HGW20CC",
+   "HIWIN HGW20CC",
+   "HGW20CC 2. el",
+   "HIWIN lineer kızak arabası",
+   "HIWIN HG serisi",
+   "HGR20 ray"
+  ],
+  "image": {
+   "src": "/magaza/hiwin-hgw20cc_06-12-2026.jpg",
+   "alt": "HIWIN HGW20CC lineer kızak arabası (HG serisi temsili görsel)"
+  },
+  "source": {
+   "label": "HIWIN Linear Guideway kataloğu G99TE24-2410 (PDF), HGW-CC tablosu",
+   "url": "https://hiwin.com/wp-content/uploads/2026/08/HIWIN-Linear-Guideway-Catalog-1.pdf"
+  }
+ },
+ "2el-hgh25ca": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "brand": "HIWIN",
+  "summary": "HIWIN HGH25CA, HG serisi ağır yük tipi bilyalı lineer kızak için 25 boyut kare arabadır. Montaj yüksekliği 40 mm, blok genişliği 48 mm, dinamik yük kapasitesi 34,9 kN, statik 52,82 kN.",
+  "specs": [
+   [
+    "Boyut",
+    "25"
+   ],
+   [
+    "Blok tipi",
+    "Kare blok (HGH), ağır yük (C), üstten montaj (A)"
+   ],
+   [
+    "Ray genişliği",
+    "23 mm"
+   ],
+   [
+    "Montaj yüksekliği (H)",
+    "40 mm"
+   ],
+   [
+    "Genişlik",
+    "48 mm (blok, W)"
+   ],
+   [
+    "Uzunluk",
+    "84 mm (blok, L)"
+   ],
+   [
+    "Bağlantı delik aralığı (B × C)",
+    "35 × 35 mm"
+   ],
+   [
+    "Bağlantı vidası",
+    "M6x8"
+   ],
+   [
+    "Dinamik yük kapasitesi (C)",
+    "34,9 kN"
+   ],
+   [
+    "Statik yük kapasitesi (C0)",
+    "52,82 kN"
+   ],
+   [
+    "Ağırlık",
+    "0,51 kg (blok)"
+   ]
+  ],
+  "seoTitle": "HIWIN HGH25CA Lineer Kızak Arabası 25 Boyut Kare Blok",
+  "metaDescription": "HIWIN HGH25CA kare lineer kızak arabası, HG25: H 40 mm, W 48 mm, C 34,9 kN, C0 52,82 kN, HGR25 ray ile. 2. el, AOM stoğunda.",
+  "seoText": [
+   "HIWIN HG serisi, dört sıra bilyalı, 45° dairesel yay temaslı ağır yük tipi lineer kılavuzdur; radyal, ters radyal ve yanal yönde eşit yük taşır ve montaj hatalarını kendinden hizalamayla tolere eder. Üretici kataloğu takım tezgâhları, CNC, otomasyon ve taşıma ekipmanları gibi uygulamaları sayar.",
+   "HGH25CA kodunda H kare blok, 25 boyut, C ağır yük tipi, A üstten montajdır. Blok 84 mm boyunda ve 48 mm genişliğindedir; dört adet M6 vidayla 35 × 35 mm delik düzeninde bağlanır, ağırlığı 0,51 kg'dır. Uyumlu ray HGR25'tir (23 mm genişlik, 22 mm yükseklik, 60 mm delik aralığı, 3,21 kg/m).",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "HGH25CA",
+   "HIWIN HGH25CA",
+   "HGH25CA 2. el",
+   "HIWIN lineer kızak arabası",
+   "HIWIN HG serisi",
+   "HGR25 ray"
+  ],
+  "image": {
+   "src": "/magaza/hiwin-hgh25ca_06-12-2026.jpg",
+   "alt": "HIWIN HGH25CA lineer kızak arabası (HG serisi temsili görsel)"
+  },
+  "source": {
+   "label": "HIWIN Linear Guideway kataloğu G99TE24-2410 (PDF), HGH-CA tablosu",
+   "url": "https://hiwin.com/wp-content/uploads/2026/08/HIWIN-Linear-Guideway-Catalog-1.pdf"
+  }
+ },
+ "2el-hgh20ca": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "brand": "HIWIN",
+  "summary": "HIWIN HGH20CA, HG serisi ağır yük tipi bilyalı lineer kızak için 20 boyut kare arabadır. Montaj yüksekliği 30 mm, blok genişliği 44 mm, dinamik yük kapasitesi 27,1 kN, statik 36,68 kN.",
+  "specs": [
+   [
+    "Boyut",
+    "20"
+   ],
+   [
+    "Blok tipi",
+    "Kare blok (HGH), ağır yük (C), üstten montaj (A)"
+   ],
+   [
+    "Ray genişliği",
+    "20 mm"
+   ],
+   [
+    "Montaj yüksekliği (H)",
+    "30 mm"
+   ],
+   [
+    "Genişlik",
+    "44 mm (blok, W)"
+   ],
+   [
+    "Uzunluk",
+    "77,5 mm (blok, L)"
+   ],
+   [
+    "Bağlantı delik aralığı (B × C)",
+    "32 × 36 mm"
+   ],
+   [
+    "Bağlantı vidası",
+    "M5x6"
+   ],
+   [
+    "Dinamik yük kapasitesi (C)",
+    "27,1 kN"
+   ],
+   [
+    "Statik yük kapasitesi (C0)",
+    "36,68 kN"
+   ],
+   [
+    "Ağırlık",
+    "0,30 kg (blok)"
+   ]
+  ],
+  "seoTitle": "HIWIN HGH20CA Lineer Kızak Arabası 20 Boyut Kare Blok",
+  "metaDescription": "HIWIN HGH20CA kare lineer kızak arabası, HG20: H 30 mm, W 44 mm, C 27,1 kN, C0 36,68 kN, HGR20 ray ile. 2. el, AOM stoğunda.",
+  "seoText": [
+   "HIWIN HG serisi, dört sıra bilyalı, 45° dairesel yay temaslı ağır yük tipi lineer kılavuzdur; radyal, ters radyal ve yanal yönde eşit yük taşır ve montaj hatalarını kendinden hizalamayla tolere eder. Üretici kataloğu takım tezgâhları, CNC, otomasyon ve taşıma ekipmanları gibi uygulamaları sayar.",
+   "HGH20CA kodunda H kare blok, 20 boyut, C ağır yük tipi, A üstten montajdır. Blok 77,5 mm boyunda ve 44 mm genişliğindedir; dört adet M5 vidayla 32 × 36 mm delik düzeninde bağlanır, ağırlığı 0,30 kg'dır. Uyumlu ray HGR20'dir (20 mm genişlik, 17,5 mm yükseklik, 60 mm delik aralığı, 2,21 kg/m).",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "HGH20CA",
+   "HIWIN HGH20CA",
+   "HGH20CA 2. el",
+   "HIWIN lineer kızak arabası",
+   "HIWIN HG serisi",
+   "HGR20 ray"
+  ],
+  "image": {
+   "src": "/magaza/hiwin-hgh20ca_06-12-2026.jpg",
+   "alt": "HIWIN HGH20CA lineer kızak arabası (HG serisi temsili görsel)"
+  },
+  "source": {
+   "label": "HIWIN Linear Guideway kataloğu G99TE24-2410 (PDF), HGH-CA tablosu",
+   "url": "https://hiwin.com/wp-content/uploads/2026/08/HIWIN-Linear-Guideway-Catalog-1.pdf"
+  }
+ },
+ "2el-hg30": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-hg15": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-lm16uu-0p": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-6901rs": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-6202rs": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-h80": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-h12n1-n": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor"
+ },
+ "2el-oggk-p-fd-r41": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "kod belirsiz: 'OGGK P' öneki doğrulanamadı; FD-R41 Panasonic fiber kablo başlığı olabilir, etiketten kontrol"
+ },
+ "2el-3rg4013-3ag01-pf": {
+  "durum": "kismi",
+  "kontrol": "06-12-2026",
+  "not": "Kodda Pepperl+Fuchs varyant eki (-2AA0 / -2AA1) yok; değerler P+F'nin 3RG4013-3AG01-2AA1-PF veri sayfasından (aynı belgede 2AA0-PF bağlantı şeması da var). Ürün fotoğrafı resmi kaynakta bulunamadı.",
+  "name": "Pepperl+Fuchs 3RG4013-3AG01-PF endüktif sensör, M18, 5 mm, PNP NO",
+  "brand": "Pepperl+Fuchs",
+  "summary": "Pepperl+Fuchs 3RG4013-3AG01-PF, M18 pirinç gövdeli, gömülebilir endüktif yaklaşım sensörüdür. Algılama mesafesi 5 mm, 3 telli PNP NO çıkış (200 mA), 15–34 V DC besleme, M12 konnektör, IP67.",
+  "specs": [
+   [
+    "Algılama tipi",
+    "Endüktif yaklaşım sensörü"
+   ],
+   [
+    "Algılama mesafesi",
+    "5 mm (sn), gömülebilir montaj"
+   ],
+   [
+    "Çıkış",
+    "3 telli DC PNP, NO, 200 mA"
+   ],
+   [
+    "Besleme gerilimi",
+    "15–34 V DC (anma 24 V DC)"
+   ],
+   [
+    "Gövde",
+    "M18 silindirik, pirinç"
+   ],
+   [
+    "Bağlantı",
+    "M12 konnektör"
+   ],
+   [
+    "Koruma sınıfı",
+    "IP67"
+   ],
+   [
+    "Anahtarlama frekansı",
+    "800 Hz"
+   ],
+   [
+    "Çalışma sıcaklığı",
+    "-25…+100 °C"
+   ],
+   [
+    "Ağırlık",
+    "0,05 kg"
+   ]
+  ],
+  "seoTitle": "3RG4013-3AG01 PF Endüktif Sensör M18 5 mm PNP",
+  "metaDescription": "3RG4013-3AG01 PF Pepperl+Fuchs endüktif sensör: M18 gövde, 5 mm gömülebilir, PNP NO, 15–34 V DC, M12 konnektör, IP67. 2. el, AOM stoğunda.",
+  "seoText": [
+   "3RG4013-3AG01-PF, Pepperl+Fuchs tarafından üretilen, Siemens 3RG4 kod yapısını taşıyan M18 silindirik endüktif yaklaşım sensörüdür. Metal hedefleri temassız algılar; 5 mm anma algılama mesafesi vardır ve metal içine gömülerek (bündig) monte edilebilir.",
+   "Üretici veri sayfasına göre çıkış 3 telli DC PNP, normalde açık (NO) ve 200 mA'dir (85 °C'ye kadar 150 mA); kısa devre ve ters polarite koruması dahilidir. Besleme 15–34 V DC, anahtarlama frekansı 800 Hz, koruma sınıfı IP67'dir. Bağlantı M12 konnektörlüdür; anahtarlama durumu LED ile gösterilir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "3RG4013-3AG01",
+   "3RG4013-3AG01 PF",
+   "Pepperl+Fuchs 3RG4013-3AG01",
+   "3RG4013-3AG01 2. el",
+   "Pepperl+Fuchs endüktif sensör",
+   "M18 endüktif sensör"
+  ],
+  "source": {
+   "label": "Pepperl+Fuchs veri sayfası 3RG4013-3AG01-2AA1-PF (PDF)",
+   "url": "https://files.pepperl-fuchs.com/webcat/navi/productInfo/edb/mdoc4051a.pdf"
+  }
+ },
+ "2el-ac30-103": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok: adda CHINT yazıyor ama AC30 / AC30-103 için chint.com / chintglobal.com üzerinde ürün sayfası veya katalog bulunamadı (önceki partide de denendi, sonuc-29 2el-chint-ac30-103-...)."
+ },
+ "2el-ac30": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "resmi kaynak yok: adda CHINT yazıyor ama AC30 / AC30-103 için chint.com / chintglobal.com üzerinde ürün sayfası veya katalog bulunamadı (önceki partide de denendi, sonuc-29 2el-chint-ac30-103-...)."
+ },
+ "2el-kv212-awg28-12": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor"
+ },
+ "2el-kg10": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-kg10-4-a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-kg10-1-a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-kg10-10-a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-f1-6al250v": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-f4al250v": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-f3-15a250v": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-f6al250v": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-f2al250v": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-wpd109-60947-7-1": {
+  "durum": "tamam",
+  "kontrol": "06-12-2026",
+  "name": "Weidmüller WPD 109 güç dağıtım bloğu, 1×185 mm², 1000 V",
+  "brand": "Weidmüller",
+  "summary": "Weidmüller WPD 109, W serisi güç (faz) dağıtım bloğudur. 1 × 185 mm² girişi 2 × 35, 3 × 25 ve 4 × 16 mm² çıkışa dağıtır; 1.000 V AC, 353 A anma akımı, IEC 60947-7-1.",
+  "specs": [
+   [
+    "Kesit",
+    "Giriş 1 × 185 mm²; çıkış 2 × 35 + 3 × 25 + 4 × 16 mm²"
+   ],
+   [
+    "Anma akımı",
+    "353 A (1 × 185 mm² bakır)"
+   ],
+   [
+    "Maks. akım",
+    "490 A (24 × 10 mm yassı bara)"
+   ],
+   [
+    "Anma gerilimi",
+    "1.000 V AC / 1.500 V DC"
+   ],
+   [
+    "Darbe dayanım gerilimi",
+    "8 kV"
+   ],
+   [
+    "Bağlantı tipi",
+    "Vidalı (Allen; giriş M14)"
+   ],
+   [
+    "Montaj",
+    "TS 35 ray / montaj plakası"
+   ],
+   [
+    "Gövde malzemesi",
+    "PA 6 halojensiz, UL 94 V-0"
+   ],
+   [
+    "Standart",
+    "IEC 60947-7-1"
+   ],
+   [
+    "Ölçüler",
+    "51,1 × 95 × 77 mm (G × Y × D)"
+   ],
+   [
+    "Ağırlık",
+    "454 g"
+   ]
+  ],
+  "seoTitle": "Weidmüller WPD 109 Güç Dağıtım Bloğu 185 mm²",
+  "metaDescription": "Weidmüller WPD 109 güç dağıtım bloğu: 1×185 mm² giriş, 9 çıkış (35/25/16 mm²), 1.000 V AC, 353 A, TS 35 ray. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Weidmüller WPD 109, pano içinde ana besleme hattını birden çok çıkışa bölmek için kullanılan W serisi faz dağıtım bloğudur. Giriş 185 mm²'ye kadar iletken veya 24 × 10 mm yassı bara alır; çıkış tarafında 2 × 35, 3 × 25 ve 4 × 16 mm² bağlantı noktası vardır. TS 35 raya veya montaj plakasına takılır.",
+   "Veri sayfasına göre anma gerilimi 1.000 V AC / 1.500 V DC, 1 × 185 mm² bakır iletkenle anma akımı 353 A, yassı barayla en çok 490 A'dir. Gövde halojensiz PA 6 (V-0), iletken gövde pirinçtir; ölçüler 51,1 × 95 × 77 mm, ağırlık 454 g'dır. Aynı tip gri (1562090000) ve mavi (2519490000) renklerde sipariş edilir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "WPD 109",
+   "Weidmüller WPD 109",
+   "WPD 109 2. el",
+   "Weidmüller güç dağıtım bloğu",
+   "Weidmüller W serisi",
+   "1562090000"
+  ],
+  "source": {
+   "label": "Weidmüller WPD 109 veri sayfası (PDF)",
+   "url": "https://assets.dam.weidmueller.com/assets/api/085cd6e4-0790-46cc-b7cc-927d6ead5242/original/DATA_SHEET_WPD-109_EN.pdf"
+  }
+ },
+ "2el-wkn-2-5": {
+  "durum": "kismi",
+  "kontrol": "06-12-2026",
+  "not": "Kodda Wieland varyant eki yok (ör. E/U V0, E/U VB); yalnız varyantlarda ortak olan ad değerleri (2,5 mm², 5 mm, 2 kat, vidalı) yazıldı. Akım/gerilim değerleri varyanta bağlı, yazılmadı.",
+  "name": "Wieland WKN 2,5 iki katlı ray klemensi, 2,5 mm²",
+  "brand": "Wieland",
+  "summary": "Wieland WKN 2,5, vidalı bağlantılı iki katlı (etajlı) ray klemensidir. Anma kesiti 2,5 mm², genişliği 5 mm; TS 35 veya TS 32 raya takılır. Kesin varyant ve elektriksel değerler etikete göre belirlenir.",
+  "specs": [
+   [
+    "Kesit",
+    "2,5 mm² (anma)"
+   ],
+   [
+    "Kat sayısı",
+    "2"
+   ],
+   [
+    "Hatve",
+    "5 mm"
+   ],
+   [
+    "Bağlantı tipi",
+    "Vidalı"
+   ],
+   [
+    "Montaj",
+    "TS 35 / TS 32 ray"
+   ]
+  ],
+  "seoTitle": "Wieland WKN 2,5 İki Katlı Ray Klemensi 2,5 mm²",
+  "metaDescription": "Wieland WKN 2,5 iki katlı vidalı ray klemensi: 2,5 mm² anma kesiti, 5 mm genişlik, TS 35 / TS 32 ray montajı. 2. el, AOM stoğunda.",
+  "seoText": [
+   "Wieland WKN 2,5, pano içi kablolamada iki kat bağlantıyı tek klemens genişliğinde sağlayan vidalı etaj klemensidir. Anma kesiti 2,5 mm², genişliği 5 mm'dir ve TS 35 ya da TS 32 raya takılır.",
+   "WKN 2,5 ailesinde E/U V0 (gri) ve E/U VB (dikey köprülü, siyah) gibi varyantlar bulunur; anma akımı, gerilimi ve köprü yapısı varyanta göre değişir. Üreticinin E/U V0 sayfası bir halef ürüne bağlantı veriyor. Kesin varyant klemens üzerindeki etiketten kontrol edilmelidir.",
+   "Bu ürün AOM stoğundaki 2. el bir birimdir. Fotoğraf üreticinin temsili görselidir; ürünün güncel durumu ve test bilgisi için teklif isteyin."
+  ],
+  "keywords": [
+   "WKN 2,5",
+   "WKN 2.5",
+   "Wieland WKN 2,5",
+   "WKN 2,5 2. el",
+   "Wieland etaj klemens",
+   "Wieland ray klemensi"
+  ],
+  "image": {
+   "src": "/magaza/wieland-wkn-2-5_06-12-2026.jpg",
+   "alt": "Wieland WKN 2,5 iki katlı ray klemensi (seri temsili görsel)"
+  },
+  "source": {
+   "label": "Wieland Electric ürün sayfası WKN 2,5 E/U V0 (57.403.7055.0)",
+   "url": "https://www.wieland-electric.com/en/multi-tier-terminal-wkn2-5e-u-v0/57.403.7055.0/?locale=en"
+  }
+ },
+ "2el-cbb61": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-cbb61-2": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-ac30-2": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-apt24v-4": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor"
+ },
+ "2el-rxlg-800w50rj": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-rxlg-1200w50rj": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-cd60-1200l-j64-hzkfw1767": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor"
+ },
+ "2el-e19-100-06": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-e12-200-05": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-e12-200-06a": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-dzztbl017": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-dzztbl009": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-dzztbl008": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-mh-dzztbl026mo": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-at5-150-18t-19-21": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-e14-200-07": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-rx24-25w": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-rx24-50w": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor (jenerik/çok üreticili kod)"
+ },
+ "2el-xsgk-dc-8n": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor"
+ },
+ "2el-vpt-prs50w-24-4": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor"
+ },
+ "2el-xmtl-xj4": {
+  "durum": "bulunamadi",
+  "kontrol": "06-12-2026",
+  "not": "marka bilinmiyor"
  }
 }
