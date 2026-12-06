@@ -39,6 +39,7 @@ type Icerik = {
   durum: "tamam" | "kismi" | "bulunamadi";
   kontrol: string; // GG-AA-YYYY
   not?: string;
+  name?: string; // ham listedeki ad üretici bilgisiyle çelişiyorsa düzeltilmiş ad
   summary?: string;
   specs?: [string, string][];
   seoTitle?: string;
@@ -95,6 +96,7 @@ export const ikinciElProducts: Product[] = (raw as Raw[]).map((r) => {
   const c = icerik[r.slug];
   if (!c || c.durum === "bulunamadi") return p;
   if (c.specs?.length) p.specs = mergeSpecs(r.specs, c.specs).map(([label, value]) => ({ label, value }));
+  if (c.name) p.name = c.name;
   if (c.summary) p.summary = c.summary;
   if (c.seoTitle) p.seoTitle = c.seoTitle;
   if (c.metaDescription) p.metaDescription = c.metaDescription;
