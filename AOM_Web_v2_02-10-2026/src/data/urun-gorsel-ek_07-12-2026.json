@@ -1,0 +1,80 @@
+{
+ "mitsubishi-electric-q6bat": {
+  "src": "/magaza/mitsubishi-electric-q6bat_07-12-2026.jpg",
+  "alt": "Mitsubishi Electric Q6BAT lityum pil"
+ },
+ "pro-skit-mt-1236": {
+  "src": "/magaza/pro-skit-mt-1236_07-12-2026.jpg",
+  "alt": "Pro'sKit MT-1236 True-RMS dijital multimetre"
+ },
+ "pro-skit-mt-1233d": {
+  "src": "/magaza/pro-skit-mt-1233d_07-12-2026.jpg",
+  "alt": "Pro'sKit MT-1233D dijital multimetre"
+ },
+ "invt-dbu-100h-110-4": {
+  "src": "/magaza/invt-dbu-100h-110-4_07-12-2026.jpg",
+  "alt": "INVT DBU100H-110-4 fren ünitesi",
+  "note": "Fotoğraf üreticinin aynı seriye ait temsili görselidir."
+ },
+ "yaskawa-vipa-antaios": {
+  "src": "/magaza/yaskawa-vipa-antaios_07-12-2026.jpg",
+  "alt": "Yaskawa profichip ANTAIOS gerçek zamanlı Ethernet SoC"
+ },
+ "yaskawa-vipa-mpi12x": {
+  "src": "/magaza/yaskawa-vipa-mpi12x_07-12-2026.jpg",
+  "alt": "Yaskawa profichip MPI12x MPI/PROFIBUS haberleşme çipi"
+ },
+ "yaskawa-vipa-vpc3-c": {
+  "src": "/magaza/yaskawa-vipa-vpc3-c_07-12-2026.jpg",
+  "alt": "Yaskawa profichip VPC3+C PROFIBUS DP slave çipi"
+ },
+ "yaskawa-vipa-vpc3-s": {
+  "src": "/magaza/yaskawa-vipa-vpc3-s_07-12-2026.jpg",
+  "alt": "Yaskawa profichip VPC3+S PROFIBUS DP slave çipi"
+ },
+ "yaskawa-vipa-vpcls2": {
+  "src": "/magaza/yaskawa-vipa-vpcls2_07-12-2026.jpg",
+  "alt": "Yaskawa profichip VPCLS2 PROFIBUS DP lean slave çipi"
+ },
+ "yaskawa-vipa-proficonn": {
+  "src": "/magaza/yaskawa-vipa-proficonn_07-12-2026.jpg",
+  "alt": "Yaskawa profichip proficonn PROFIBUS DP slave modülü"
+ },
+ "yaskawa-vipa-antaios-evaluation-kit": {
+  "src": "/magaza/yaskawa-vipa-antaios-evaluation-kit_07-12-2026.jpg",
+  "alt": "Yaskawa profichip ANTAIOS değerlendirme kiti"
+ },
+ "yaskawa-vipa-easyconn-pb": {
+  "src": "/magaza/yaskawa-vipa-easyconn-pb_07-12-2026.jpg",
+  "alt": "Yaskawa profichip EasyConn PB PROFIBUS bus konnektörü"
+ },
+ "yaskawa-motoman-arcworld-cs": {
+  "src": "/magaza/yaskawa-motoman-arcworld-cs_07-12-2026.jpg",
+  "alt": "Yaskawa MOTOMAN ArcWorld CS ark kaynağı hücresi"
+ },
+ "yaskawa-motoman-arcworld-rs-hs-micro": {
+  "src": "/magaza/yaskawa-motoman-arcworld-rs-hs-micro_07-12-2026.jpg",
+  "alt": "Yaskawa MOTOMAN ArcWorld HS Mini/Micro ark kaynağı hücresi"
+ },
+ "yaskawa-motoman-weld4me": {
+  "src": "/magaza/yaskawa-motoman-weld4me_07-12-2026.jpg",
+  "alt": "Yaskawa MOTOMAN Weld4Me kobot kaynak çözümü"
+ },
+ "yaskawa-motoman-weld4me-ce": {
+  "src": "/magaza/yaskawa-motoman-weld4me-ce_07-12-2026.jpg",
+  "alt": "Yaskawa MOTOMAN Weld4Me CE kobot kaynak hücresi"
+ },
+ "yaskawa-motoman-arcsystem": {
+  "src": "/magaza/yaskawa-motoman-arcsystem_07-12-2026.jpg",
+  "alt": "Yaskawa MOTOMAN ArcSystem ark kaynağı hücresi",
+  "note": "Fotoğraf üreticinin aynı seriye ait temsili görselidir."
+ },
+ "yaskawa-motoman-abkant-mh180": {
+  "src": "/magaza/yaskawa-motoman-abkant-mh180_07-12-2026.jpg",
+  "alt": "Yaskawa MOTOMAN MH180 abkant pres besleme sistemi"
+ },
+ "yaskawa-motoman-abkant-mh50": {
+  "src": "/magaza/yaskawa-motoman-abkant-mh50_07-12-2026.jpg",
+  "alt": "Yaskawa MOTOMAN MH50 abkant pres besleme sistemi"
+ }
+}
