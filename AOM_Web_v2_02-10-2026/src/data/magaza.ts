@@ -65,6 +65,7 @@ import { sxMotorProducts } from "./yaskawa-servo-sigmax-motor";
 import { yaskawaKontrolDigerProducts } from "./yaskawa-kontrol-hmi-diger";
 import { lenzeProducts } from "./lenze-urunler_27-10-2026";
 import { omronServoPlcProducts } from "./omron-servo-plc-urunler_26-11-2026";
+import urunGorselEk from "./urun-gorsel-ek_07-12-2026.json";
 
 // ---- Autonics DPU3 serisi (3 faz, 440 V) ----
 // Kaynak: Autonics ürün sayfası (DPU34D-500A teknik tablosu, Mert 03-10-2026) ve DPU1/DPU3 kataloğu.
@@ -296,6 +297,15 @@ export const OTHER_CATEGORY = "Diğer ürünler";
 // Not: dış sitelerden ikili görsel indirme bu sandbox ortamında engelleniyor (bash/curl ve WebFetch
 // ile ayrı ayrı doğrulandı, "SERVER_ERROR"/403 policy denial) — bu yüzden gerçek ürün fotoğrafları
 // tek tek bulunup indirilemiyor; bulunabilen gerçek görsel URL'leri Mert'e CSV olarak ayrıca verildi.
+// Sonradan bulunan orijinal üretici fotoğrafları (07-12-2026, Mert: kapak görseli olmayan kategoriler için
+// "orijinal ürün fotoğrafı bul"). slug → görsel; yalnız görseli olmayan ürünlere uygulanır, yer tutucudan önce.
+const URUN_GORSEL_EK = urunGorselEk as Record<string, { src: string; alt: string; note?: string }>;
+for (const p of products) {
+  const g = URUN_GORSEL_EK[p.slug];
+  if (!g || p.image) continue;
+  p.image = { src: g.src, alt: g.alt };
+  if (g.note && !p.imageNote) p.imageNote = g.note;
+}
 const PLACEHOLDER_IMAGE_SRC = "/magaza/aom-kure-gorsel-yok_27-10-2026.jpg";
 const PLACEHOLDER_IMAGE_NOTE =
   "Bu üründe henüz orijinal fabrika fotoğrafı yok; gerçek fotoğraf eklenene kadar AOM küre logosu geçici görsel olarak kullanılıyor.";
