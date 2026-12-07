@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import LocaleSearchBox from "@/components/LocaleSearchBox";
 import StoreSlider, { type StoreSlide } from "@/components/StoreSlider";
 import { isUsedCategory, products, storeCategories } from "@/data/magaza";
+import { kapakGorseli } from "@/lib/kapakGorseli";
 import { ENC_TOTAL } from "@/data/enkoder";
 import { KONTROL_KOD_TOTAL } from "@/data/kontrol";
 import { breadcrumbJsonLd, hreflangAlternates, SITE } from "@/lib/seo";
@@ -122,7 +123,7 @@ export default async function LocaleMagazaPage({ params }: { params: Promise<{ l
   const sliderSlides: StoreSlide[] = SLIDER_FEATURE.map((f) => {
     const subs = f.catIds.map((id) => cats.find((c) => c.id === id)).filter((c): c is (typeof cats)[number] => !!c);
     const items = subs.flatMap((c) => c.groups.flatMap((g) => g.items));
-    const image = f.image ?? items.find((p) => p.image)?.image;
+    const image = f.image ?? kapakGorseli(items);
     const t = SLIDER_TEXT[loc][f.id];
     return {
       id: f.id,
@@ -199,7 +200,7 @@ export default async function LocaleMagazaPage({ params }: { params: Promise<{ l
                   <ul className="cat-tiles">
                     {used.map((c) => {
                       const items = c.groups.flatMap((g) => g.items);
-                      const img = items.find((p) => p.image)?.image;
+                      const img = kapakGorseli(items);
                       return (
                         <li key={c.id}>
                           <Link href={`/${loc}/magaza/kategori/${c.id}`} className="cat-tile cat-tile-used">
@@ -240,7 +241,7 @@ export default async function LocaleMagazaPage({ params }: { params: Promise<{ l
               <ul className="cat-tiles">
                 {subs.map((c) => {
                   const items = c.groups.flatMap((g) => g.items);
-                  const img = items.find((p) => p.image)?.image;
+                  const img = kapakGorseli(items);
                   return (
                     <li key={c.id}>
                       <Link href={`/${loc}/magaza/kategori/${c.id}`} className="cat-tile">
