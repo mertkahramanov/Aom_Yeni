@@ -129,6 +129,7 @@ const slides: Slide[] = [
     cta: "CNC tezgâhları inceleyin",
     href: "#cozumler",
     visual: "[GÖRSEL: AOM kompakt CNC 3B render]",
+    simulasyon: "cnc",
     image: {
       src: "/aom-cnc-isleme-merkezi_03-10-2026.jpg",
       alt: "Dikey CNC işleme merkezi: kırmızı çerçeveli kapılar, mengeneli tabla, soğutma nozulları ve döner kollu kontrol paneli",
@@ -166,19 +167,20 @@ const slides: Slide[] = [
     href: "#cozumler",
     visual: "",
     areas: [
-      { icon: "deney", title: "Laboratuvar Cihazları", text: "Başlıca laboratuvar cihazları", image: { src: "/aom-medikal-laboratuvar-cihazlari_03-10-2026.jpg", alt: "Laboratuvar tezgâhında inkübatör ve etüv, santrifüj ve manyetik karıştırıcı", position: "48% 55%" } },
+      { icon: "deney", title: "Laboratuvar Cihazları", text: "Başlıca laboratuvar cihazları", simulasyon: "laboratuvar", image: { src: "/aom-medikal-laboratuvar-cihazlari_03-10-2026.jpg", alt: "Laboratuvar tezgâhında inkübatör ve etüv, santrifüj ve manyetik karıştırıcı", position: "48% 55%" } },
       {
         icon: "gaz",
         title: "Gaz Jeneratörleri",
         text: "Oksijen ve azot jeneratörleri",
+        simulasyon: "gaz",
         // 27-10-2026: Oksijen jeneratörü için ayrı hizmet sayfası açıldı (/oksijen-jeneratoru),
         // bu alan artık oraya bağlanıyor. Diğer 3 alanın (laboratuvar/sterilizasyon/biyogüvenlik)
         // kendi sayfası olmadığından href'leri eklenmedi, slider'ın genel #cozumler CTA'sı geçerli.
         href: "/oksijen-jeneratoru",
         image: { src: "/aom-medikal-gaz-jeneratoru_03-10-2026.jpg", alt: "PSA oksijen ve azot jeneratörü: dokunmatik ekranlı kabin, paslanmaz adsorpsiyon kolonları, tampon tankı ve basınç göstergeli boru hattı", position: "55% 55%" },
       },
-      { icon: "steril", title: "Sterilizasyon Kabinleri", text: "Medikal ve laboratuvar sterilizasyonu", image: { src: "/aom-medikal-sterilizasyon-kabini_03-10-2026.jpg", alt: "Duvara gömme buharlı sterilizatör (otoklav): açık paslanmaz kapak, yükleme rafı ve sepetli yükleme arabası", position: "45% 50%" } },
-      { icon: "kabin", title: "Biyogüvenlik Kabinleri", text: "Çeker ocaklar ve biyogüvenlik kabinleri", image: { src: "/aom-medikal-biyoguvenlik-kabini_03-10-2026.jpg", alt: "Sınıf II biyogüvenlik kabini, arkada egzoz kanallı çeker ocak", position: "58% 50%" } },
+      { icon: "steril", title: "Sterilizasyon Kabinleri", text: "Medikal ve laboratuvar sterilizasyonu", simulasyon: "steril", image: { src: "/aom-medikal-sterilizasyon-kabini_03-10-2026.jpg", alt: "Duvara gömme buharlı sterilizatör (otoklav): açık paslanmaz kapak, yükleme rafı ve sepetli yükleme arabası", position: "45% 50%" } },
+      { icon: "kabin", title: "Biyogüvenlik Kabinleri", text: "Çeker ocaklar ve biyogüvenlik kabinleri", simulasyon: "biyo", image: { src: "/aom-medikal-biyoguvenlik-kabini_03-10-2026.jpg", alt: "Sınıf II biyogüvenlik kabini, arkada egzoz kanallı çeker ocak", position: "58% 50%" } },
     ],
   },
 ];
@@ -400,33 +402,41 @@ export default function HeroSlider() {
             {cur.areas ? (
               <ul className="slider-areas">
                 {cur.areas.map((a) => {
-                  const inner = (
-                    <>
-                      {a.image ? (
-                        <span className="slider-area-image">
-                          {a.simulasyon ? (
-                            <SimulasyonKart ad={a.simulasyon} alt={a.image.alt} baslik={a.title} sizes="300px" duraklat={sim !== null} onAc={() => setSim({ ad: a.simulasyon!, baslik: a.title })} />
-                          ) : (
-                            <Image src={a.image.src} alt={a.image.alt} fill sizes="300px" style={{ objectFit: "cover", objectPosition: a.image.position ?? "50% 50%" }} />
-                          )}
-                        </span>
+                  const gorsel = a.image ? (
+                    <span className="slider-area-image">
+                      {a.simulasyon ? (
+                        <SimulasyonKart ad={a.simulasyon} alt={a.image.alt} baslik={a.title} sizes="300px" duraklat={sim !== null} onAc={() => setSim({ ad: a.simulasyon!, baslik: a.title })} />
                       ) : (
-                        <span className="slider-area-icon">
-                          <AreaIconSvg name={a.icon} />
-                        </span>
+                        <Image src={a.image.src} alt={a.image.alt} fill sizes="300px" style={{ objectFit: "cover", objectPosition: a.image.position ?? "50% 50%" }} />
                       )}
+                    </span>
+                  ) : (
+                    <span className="slider-area-icon">
+                      <AreaIconSvg name={a.icon} />
+                    </span>
+                  );
+                  const metin = (
+                    <>
                       <strong className="slider-area-title">{a.title}</strong>
                       <span className="slider-area-text">{a.text}</span>
                     </>
                   );
                   return (
                     <li key={a.title} className={a.image ? "has-image" : undefined}>
+                      {/* 3D kartta görsel bir düğmedir; bağlantının içine girmesin diye yalnızca metin bağlanır. */}
                       {a.href ? (
-                        <Link href={a.href} style={{ display: "contents" }} aria-label={a.title}>
-                          {inner}
-                        </Link>
+                        <>
+                          {a.simulasyon && gorsel}
+                          <Link href={a.href} style={{ display: "contents" }} aria-label={a.title}>
+                            {!a.simulasyon && gorsel}
+                            {metin}
+                          </Link>
+                        </>
                       ) : (
-                        inner
+                        <>
+                          {gorsel}
+                          {metin}
+                        </>
                       )}
                     </li>
                   );

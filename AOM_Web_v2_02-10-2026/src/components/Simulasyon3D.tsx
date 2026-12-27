@@ -9,7 +9,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/i18n/locales";
 
-export type SimulasyonAdi = "otomasyon" | "kaynak" | "pres" | "yazilim" | "scada" | "tristor";
+export type SimulasyonAdi = "otomasyon" | "kaynak" | "pres" | "yazilim" | "scada" | "tristor" | "cnc" | "laboratuvar" | "gaz" | "steril" | "biyo";
 
 const SIMULASYON: Record<SimulasyonAdi, { klasor: string; konum: string }> = {
   otomasyon: { klasor: "/simulasyon/endustriyel-otomasyon", konum: "50% 50%" },
@@ -18,6 +18,11 @@ const SIMULASYON: Record<SimulasyonAdi, { klasor: string; konum: string }> = {
   yazilim: { klasor: "/simulasyon/yazilim", konum: "50% 50%" },
   scada: { klasor: "/simulasyon/scada", konum: "50% 50%" },
   tristor: { klasor: "/simulasyon/guc-kontrol-panosu", konum: "50% 50%" },
+  cnc: { klasor: "/simulasyon/cnc-isleme-merkezi", konum: "50% 50%" },
+  laboratuvar: { klasor: "/simulasyon/laboratuvar-cihazlari", konum: "50% 50%" },
+  gaz: { klasor: "/simulasyon/gaz-jeneratorleri", konum: "50% 50%" },
+  steril: { klasor: "/simulasyon/sterilizasyon-kabinleri", konum: "50% 50%" },
+  biyo: { klasor: "/simulasyon/biyoguvenlik-kabinleri", konum: "50% 50%" },
 };
 
 const METIN: Record<"tr" | Locale, { ac: string; kapat: string }> = {
