@@ -9,12 +9,13 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/i18n/locales";
 
-export type SimulasyonAdi = "otomasyon" | "kaynak" | "pres";
+export type SimulasyonAdi = "otomasyon" | "kaynak" | "pres" | "yazilim";
 
 const SIMULASYON: Record<SimulasyonAdi, { klasor: string; konum: string }> = {
   otomasyon: { klasor: "/simulasyon/endustriyel-otomasyon", konum: "50% 50%" },
   kaynak: { klasor: "/simulasyon/robotik-kaynak", konum: "50% 50%" },
   pres: { klasor: "/simulasyon/pres-hatti", konum: "50% 50%" },
+  yazilim: { klasor: "/simulasyon/yazilim", konum: "50% 50%" },
 };
 
 const METIN: Record<"tr" | Locale, { ac: string; kapat: string }> = {

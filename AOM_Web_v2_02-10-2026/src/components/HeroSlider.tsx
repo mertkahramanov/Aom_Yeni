@@ -53,6 +53,7 @@ const slides: Slide[] = [
         icon: "kod",
         title: "Yazılım",
         text: "PLC, HMI ve robot programlama",
+        simulasyon: "yazilim",
         image: {
           src: "/aom-yazilim-muhendislik_03-10-2026.jpg",
           alt: "Mühendislik masası: PLC programlama ve HMI tasarım ekranları, dizüstü bilgisayara bağlı PLC ve dokunmatik panel",
