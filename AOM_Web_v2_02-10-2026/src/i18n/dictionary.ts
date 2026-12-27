@@ -20,7 +20,7 @@ import type { Locale } from "./locales";
 
 export type HeroArea = { icon: "fabrika" | "kod" | "disli" | "ekran" | "deney" | "gaz" | "steril" | "kabin"; title: string; text: string; imageAlt: string };
 export type HeroSlide = {
-  key: "otomasyon" | "kaynak" | "pres" | "cnc" | "tristor" | "medikal";
+  key: "otomasyon" | "kaynak" | "pres" | "dolum" | "cnc" | "tristor" | "medikal";
   short: string;
   eyebrow: string;
   title: string;
@@ -507,6 +507,17 @@ function build(locale: Locale): Dictionary {
         caption: "AOM eccentric press with automatic feeding",
       },
       {
+        key: "dolum",
+        short: "Filling and packing",
+        eyebrow: "Filling and packaging automation",
+        title: "From empty bottle to packed case, on one line.",
+        lead: "We bring bottle feeding, filling, capping, labelling and robotic case packing together under one automation system. Bottles with faulty caps are removed before labelling.",
+        spec: "Feeding · Filling · Capping · Labelling · Packing",
+        cta: "Explore automation solutions",
+        imageAlt: "Bottle filling and case packing line: bottle feeding, filling, capping and labelling stations with a case packing robot at the end",
+        caption: "AOM bottle filling and case packing line",
+      },
+      {
         key: "cnc",
         short: "CNC machines",
         eyebrow: "Compact CNC machining centers",
@@ -583,6 +594,17 @@ function build(locale: Locale): Dictionary {
         caption: "Эксцентриковый пресс AOM с автоматической подачей",
       },
       {
+        key: "dolum",
+        short: "Розлив и упаковка",
+        eyebrow: "Автоматизация розлива и упаковки",
+        title: "От пустой бутылки до короба на одной линии.",
+        lead: "Объединяем подачу бутылок, розлив, укупорку, этикетирование и роботизированную укладку в короба в одной системе автоматизации. Бутылки с дефектной крышкой отбраковываются до этикетирования.",
+        spec: "Подача · Розлив · Укупорка · Этикетка · Короб",
+        cta: "Посмотреть решения по автоматизации",
+        imageAlt: "Линия розлива и упаковки: станции подачи бутылок, розлива, укупорки и этикетирования, в конце линии робот-укладчик",
+        caption: "Линия розлива и упаковки AOM",
+      },
+      {
         key: "cnc",
         short: "Станки с ЧПУ",
         eyebrow: "Компактные обрабатывающие центры с ЧПУ",
@@ -657,6 +679,17 @@ function build(locale: Locale): Dictionary {
         cta: "استكشف حلول المكابس",
         imageAlt: "مكبس لامركزي: ستارة ضوئية وحواجز حول منطقة القالب، وحدة تحكم بيدين، تغذية NC بالسيرفو وفاتحة لفة",
         caption: "مكبس لامركزي من AOM بتغذية آلية",
+      },
+      {
+        key: "dolum",
+        short: "التعبئة والتغليف",
+        eyebrow: "أتمتة التعبئة والتغليف",
+        title: "من الزجاجة الفارغة إلى الكرتونة، على خط واحد.",
+        lead: "نجمع تغذية الزجاجات والتعبئة وإحكام الأغطية ووضع الملصقات والتغليف الروبوتي في الكراتين ضمن نظام أتمتة واحد. وتُستبعد الزجاجات ذات الأغطية المعيبة قبل وضع الملصقات.",
+        spec: "تغذية · تعبئة · إغلاق · ملصقات · كراتين",
+        cta: "استكشف حلول الأتمتة",
+        imageAlt: "خط تعبئة الزجاجات وتغليفها: محطات التغذية والتعبئة وإحكام الأغطية والملصقات، وروبوت تغليف في نهاية الخط",
+        caption: "خط تعبئة وتغليف الزجاجات من AOM",
       },
       {
         key: "cnc",

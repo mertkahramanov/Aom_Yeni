@@ -22,7 +22,7 @@ const SIMPLE_IMAGE: Record<"kaynak" | "pres" | "cnc" | "tristor", { src: string;
 };
 
 // 3D simülasyonu olan görseller (27-12-2026); burada adı geçmeyenlerde fotoğraf gösterilir.
-const SIMPLE_SIM: Partial<Record<string, SimulasyonAdi>> = { kaynak: "kaynak", pres: "pres", cnc: "cnc", tristor: "tristor" };
+const SIMPLE_SIM: Partial<Record<string, SimulasyonAdi>> = { kaynak: "kaynak", pres: "pres", dolum: "dolum", cnc: "cnc", tristor: "tristor" };
 const AREA_SIM: Partial<Record<string, (SimulasyonAdi | null)[]>> = {
   otomasyon: ["otomasyon", "yazilim", "makine", "scada"],
   medikal: ["laboratuvar", "gaz", "steril", "biyo"],
@@ -180,7 +180,7 @@ export default function LocaleHeroSlider({ locale, dict }: { locale: Locale; dic
                     #cozumler yerine /otomasyon sayfasına gider (TR HeroSlider.tsx ile aynı
                     düzeltme). Diğer slaytlar (kaynak/pres/cnc/tristor/medikal) kapsam dışı,
                     #cozumler'e gitmeye devam eder. */}
-                <Link href={cur.key === "otomasyon" ? `/${locale}/otomasyon` : `/${locale}#cozumler`} className="btn btn-primary">
+                <Link href={cur.key === "otomasyon" || cur.key === "dolum" ? `/${locale}/otomasyon` : `/${locale}#cozumler`} className="btn btn-primary">
                   {cur.cta}
                 </Link>
                 <Link href={`/${locale}#iletisim`} className="btn btn-outline-light">

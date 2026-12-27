@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { SimulasyonKart, SimulasyonPencere, type SimulasyonAdi } from "@/components/Simulasyon3D";
 
 type Slide = {
-  key: "otomasyon" | "kaynak" | "pres" | "cnc" | "tristor" | "medikal";
+  key: "otomasyon" | "kaynak" | "pres" | "dolum" | "cnc" | "tristor" | "medikal";
   short: string;
   eyebrow: string;
   title: string;
@@ -118,6 +118,25 @@ const slides: Slide[] = [
       alt: "Eksantrik pres: kalıp bölgesinde ışık perdesi ve koruyucular, iki el kumanda ünitesi, servo NC besleme ve rulo açıcı",
       caption: "AOM otomatik beslemeli eksantrik pres",
       position: "40% 50%",
+    },
+  },
+  {
+    // 27-12-2026 (Mert isteği): şişe dolum ve kolileme hattı. Sayfası olmadığından CTA /otomasyon'a gider.
+    // Hız ve kapasite değeri bilerek yazılmadı (simülasyondaki değerler örnek).
+    key: "dolum",
+    short: "Dolum ve kolileme",
+    eyebrow: "Dolum ve paketleme otomasyonu",
+    title: "Boş şişeden koliye, tek hatta.",
+    lead: "Şişe besleme, dolum, kapak sıkma, etiketleme ve robotla kolilemeyi tek otomasyon altında topluyoruz. Kapağı hatalı şişe etiketlemeye gitmeden ayrılır.",
+    spec: "Besleme · Dolum · Kapak · Etiket · Koli",
+    cta: "Otomasyon çözümlerini inceleyin",
+    href: "/otomasyon",
+    visual: "",
+    simulasyon: "dolum",
+    image: {
+      src: "/simulasyon/dolum-kolileme-hatti/kapak_27-12-2026.jpg",
+      alt: "Şişe dolum ve kolileme hattı: şişe besleme, dolum, kapak sıkma ve etiketleme istasyonları, hat sonunda kolileme robotu",
+      caption: "AOM şişe dolum ve kolileme hattı",
     },
   },
   {
