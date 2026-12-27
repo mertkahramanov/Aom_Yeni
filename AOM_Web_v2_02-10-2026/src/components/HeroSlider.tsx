@@ -64,6 +64,7 @@ const slides: Slide[] = [
         icon: "disli",
         title: "Makine Otomasyonu",
         text: "Özel makine ve dönüşüm projeleri",
+        simulasyon: "makine",
         image: {
           src: "/aom-ekstruder-makinesi_03-10-2026.jpg",
           alt: "Ekstrüder makinesi: kırmızı kapaklı ekstrüder, besleme hunisi, kalıp kafası, soğutma havuzu ve kumanda panosu",
