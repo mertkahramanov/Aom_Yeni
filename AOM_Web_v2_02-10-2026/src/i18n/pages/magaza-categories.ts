@@ -65,6 +65,7 @@ export const CATEGORY_TITLES: Record<string, L3> = {
   "Kayıt cihazları": { en: "Recorders", ru: "Регистраторы", ar: "أجهزة التسجيل" },
   "Göstergeler": { en: "Indicators", ru: "Индикаторы", ar: "أجهزة العرض (المؤشرات)" },
   "Dijital ekran birimleri": { en: "Digital display units", ru: "Цифровые дисплейные блоки", ar: "وحدات العرض الرقمية" },
+  "Pirometreler – Temassız Sıcaklık Sensörleri": { en: "Pyrometers – non-contact temperature sensors", ru: "Пирометры – бесконтактные датчики температуры", ar: "البيرومترات – حساسات حرارة بدون تلامس" },
   "Sensör kontrol cihazları": { en: "Sensor controllers", ru: "Контроллеры датчиков", ar: "أجهزة التحكم بالحساسات" },
   "Grafik paneller (HMI)": { en: "Graphic panels (HMI)", ru: "Графические панели (HMI)", ar: "اللوحات الرسومية (HMI)" },
   "Endüstriyel bilgisayarlar": { en: "Industrial computers", ru: "Промышленные компьютеры", ar: "الحواسيب الصناعية" },

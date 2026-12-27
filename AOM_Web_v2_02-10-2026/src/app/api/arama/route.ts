@@ -44,6 +44,7 @@ type Hit = {
   group: string; // aynı sayfaya düşen çok sayıda kodu tek satırda toplamak için anahtar
   groupLabel: string; // toplu satırda gösterilecek grup adı
   codeU: string; // büyük harfe çevrilmiş kod (indekste bir kez hesaplanır)
+  altU?: string[]; // ürünün diğer yazımları / tam sipariş kodları (büyük harf)
   labelU: string; // büyük harfe çevrilmiş etiket
 };
 
@@ -89,6 +90,7 @@ function buildIndex(): Hit[] {
       href: `/magaza/${p.slug}`,
       group: `/magaza/${p.slug}`,
       groupLabel: fullName(p),
+      altU: p.altCodes?.map(up),
     });
   }
 
@@ -183,6 +185,7 @@ export async function GET(req: NextRequest) {
     if (codeU === qU) score = 0; // birebir kod eşleşmesi
     else if (codeU.startsWith(qU)) score = 1;
     else if (codeU.includes(qU)) score = 2;
+    else if (h.altU?.some((a) => a.startsWith(qU))) score = 1;
     else if (h.labelU.includes(qU)) score = 3;
     else continue;
     matches.push({ ...h, score });

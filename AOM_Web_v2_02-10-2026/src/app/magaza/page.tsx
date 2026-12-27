@@ -51,7 +51,7 @@ const MAIN_GROUPS: { id: string; title: string; ids: string[] | null; codes?: Co
   {
     id: "kontrol-cihazlari",
     title: "Kontrol cihazları",
-    ids: ["sicaklik-kontrol-cihazlari", "sayicilar", "zamanlayicilar", "dijital-panel-metreler", "kayit-cihazlari", "gostergeler", "dijital-ekran-birimleri", "sensor-kontrol-cihazlari"],
+    ids: ["sicaklik-kontrol-cihazlari", "sayicilar", "zamanlayicilar", "dijital-panel-metreler", "kayit-cihazlari", "gostergeler", "dijital-ekran-birimleri", "sensor-kontrol-cihazlari", "pirometreler-temassiz-sicaklik-sensorleri"],
     codes: [
       { href: "/magaza/kontrol-kodlari", title: "Autonics kontrol cihazı sipariş kodları", total: KONTROL_KOD_TOTAL },
       // 23-10-2026 eklendi (Mert onayı): buton/anahtar/sinyal lambası ve kule ışığı/döner ikaz aileleri, kontrol cihazlarıyla aynı panoda kullanılan kumanda/sinyal donanımı.
