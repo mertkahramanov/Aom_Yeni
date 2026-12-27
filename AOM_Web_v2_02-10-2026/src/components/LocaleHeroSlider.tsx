@@ -21,6 +21,13 @@ const SIMPLE_IMAGE: Record<"kaynak" | "pres" | "cnc" | "tristor", { src: string;
   tristor: { src: "/aom-tristor-pano_03-10-2026.jpg", position: "45% 50%" },
 };
 
+// 3D simülasyonu olan görseller (27-12-2026); burada adı geçmeyenlerde fotoğraf gösterilir.
+const SIMPLE_SIM: Partial<Record<string, SimulasyonAdi>> = { kaynak: "kaynak", pres: "pres" };
+const AREA_SIM: Partial<Record<string, (SimulasyonAdi | null)[]>> = {
+  otomasyon: ["otomasyon", null, null, null],
+  medikal: [null, null, null, null],
+};
+
 const AREA_IMAGES: Record<"otomasyon" | "medikal", { src: string; position: string }[]> = {
   otomasyon: [
     { src: "/aom-otomasyon-montaj-istasyonu_03-10-2026.jpg", position: "50% 30%" },
@@ -126,7 +133,7 @@ export default function LocaleHeroSlider({ locale, dict }: { locale: Locale; dic
   };
 
   const cur = slides[idx];
-  const simAdi = cur.key === "kaynak" || cur.key === "pres" ? cur.key : null; // 3D simülasyonlu tek görselli slaytlar
+  const simAdi = SIMPLE_SIM[cur.key];
   const counter = `${String(idx + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
 
   return (
@@ -187,11 +194,12 @@ export default function LocaleHeroSlider({ locale, dict }: { locale: Locale; dic
               <ul className="slider-areas">
                 {cur.areas.map((a, i) => {
                   const img = AREA_IMAGES[cur.key as "otomasyon" | "medikal"][i];
+                  const alanSim = AREA_SIM[cur.key]?.[i];
                   return (
                     <li key={a.title} className="has-image">
                       <span className="slider-area-image">
-                        {cur.key === "otomasyon" && i === 0 ? (
-                          <SimulasyonKart ad="otomasyon" alt={a.imageAlt} baslik={a.title} sizes="300px" dil={locale} duraklat={sim !== null} onAc={() => setSim({ ad: "otomasyon", baslik: a.title })} />
+                        {alanSim ? (
+                          <SimulasyonKart ad={alanSim} alt={a.imageAlt} baslik={a.title} sizes="300px" dil={locale} duraklat={sim !== null} onAc={() => setSim({ ad: alanSim, baslik: a.title })} />
                         ) : (
                           <Image src={img.src} alt={a.imageAlt} fill sizes="300px" style={{ objectFit: "cover", objectPosition: img.position }} />
                         )}
