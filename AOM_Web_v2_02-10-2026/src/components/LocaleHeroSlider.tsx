@@ -7,6 +7,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { SimulasyonKart, SimulasyonPencere, type SimulasyonAdi } from "@/components/Simulasyon3D";
 import type { Dictionary } from "@/i18n/dictionary";
 import type { Locale } from "@/i18n/locales";
 
@@ -98,14 +99,15 @@ export default function LocaleHeroSlider({ locale, dict }: { locale: Locale; dic
   const slides = dict.hero.slides;
   const [idx, setIdx] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [sim, setSim] = useState<{ ad: SimulasyonAdi; baslik: string } | null>(null); // açık 3D pencere
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
 
   const restart = useCallback(() => {
     if (timer.current) clearInterval(timer.current);
     const reduce = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (paused || reduce) return;
+    if (paused || sim || reduce) return;
     timer.current = setInterval(() => setIdx((i) => (i + 1) % slides.length), INTERVAL_MS);
-  }, [paused, slides.length]);
+  }, [paused, sim, slides.length]);
 
   useEffect(() => {
     restart();
@@ -124,6 +126,7 @@ export default function LocaleHeroSlider({ locale, dict }: { locale: Locale; dic
   };
 
   const cur = slides[idx];
+  const simAdi = cur.key === "kaynak" || cur.key === "pres" ? cur.key : null; // 3D simülasyonlu tek görselli slaytlar
   const counter = `${String(idx + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
 
   return (
@@ -187,7 +190,11 @@ export default function LocaleHeroSlider({ locale, dict }: { locale: Locale; dic
                   return (
                     <li key={a.title} className="has-image">
                       <span className="slider-area-image">
-                        <Image src={img.src} alt={a.imageAlt} fill sizes="300px" style={{ objectFit: "cover", objectPosition: img.position }} />
+                        {cur.key === "otomasyon" && i === 0 ? (
+                          <SimulasyonKart ad="otomasyon" alt={a.imageAlt} baslik={a.title} sizes="300px" dil={locale} duraklat={sim !== null} onAc={() => setSim({ ad: "otomasyon", baslik: a.title })} />
+                        ) : (
+                          <Image src={img.src} alt={a.imageAlt} fill sizes="300px" style={{ objectFit: "cover", objectPosition: img.position }} />
+                        )}
                       </span>
                       <strong className="slider-area-title">{a.title}</strong>
                       <span className="slider-area-text">{a.text}</span>
@@ -197,13 +204,17 @@ export default function LocaleHeroSlider({ locale, dict }: { locale: Locale; dic
               </ul>
             ) : cur.imageAlt ? (
               <div className="slider-visual slider-visual-photo">
-                <Image
-                  src={SIMPLE_IMAGE[cur.key as "kaynak" | "pres" | "cnc" | "tristor"].src}
-                  alt={cur.imageAlt}
-                  fill
-                  sizes="(max-width: 760px) 100vw, 600px"
-                  style={{ objectFit: "cover", objectPosition: SIMPLE_IMAGE[cur.key as "kaynak" | "pres" | "cnc" | "tristor"].position }}
-                />
+                {simAdi ? (
+                  <SimulasyonKart ad={simAdi} alt={cur.imageAlt} baslik={cur.eyebrow} sizes="(max-width: 760px) 100vw, 600px" dil={locale} duraklat={sim !== null} onAc={() => setSim({ ad: simAdi, baslik: cur.eyebrow })} />
+                ) : (
+                  <Image
+                    src={SIMPLE_IMAGE[cur.key as "kaynak" | "pres" | "cnc" | "tristor"].src}
+                    alt={cur.imageAlt}
+                    fill
+                    sizes="(max-width: 760px) 100vw, 600px"
+                    style={{ objectFit: "cover", objectPosition: SIMPLE_IMAGE[cur.key as "kaynak" | "pres" | "cnc" | "tristor"].position }}
+                  />
+                )}
               </div>
             ) : (
               <div className="slider-visual">
@@ -242,6 +253,7 @@ export default function LocaleHeroSlider({ locale, dict }: { locale: Locale; dic
           </div>
         </div>
       </div>
+      {sim && <SimulasyonPencere ad={sim.ad} baslik={sim.baslik} dil={locale} onKapat={() => setSim(null)} />}
     </section>
   );
 }

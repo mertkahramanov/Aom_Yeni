@@ -31,7 +31,11 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // 3D sahneler yalnızca ana sayfadaki pencerede açılır, tek başına arama sonucuna çıkmasın (27-12-2026).
+      { source: "/simulasyon/:path*.html", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
+    ];
   },
   // 301 (kalıcı) yönlendirmeler — eski site adreslerinden gelen Google Search Console
   // tıklamalarının 404'e düşmesini önler. Kaynak: claude/SITE_TRAFIK_DURUM_14-10-2026.md.

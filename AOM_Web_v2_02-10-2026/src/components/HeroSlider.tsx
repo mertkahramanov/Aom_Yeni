@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { SimulasyonKart, SimulasyonPencere, type SimulasyonAdi } from "@/components/Simulasyon3D";
 
 type Slide = {
   key: "otomasyon" | "kaynak" | "pres" | "cnc" | "tristor" | "medikal";
@@ -15,7 +16,8 @@ type Slide = {
   href: string;
   visual: string;
   image?: { src: string; alt: string; caption?: string; position?: string };
-  areas?: { icon: AreaIcon; title: string; text: string; href?: string; image?: { src: string; alt: string; position?: string } }[];
+  simulasyon?: SimulasyonAdi; // varsa fotoğraf yerine 3D simülasyon kartı gösterilir
+  areas?: { icon: AreaIcon; title: string; text: string; href?: string; image?: { src: string; alt: string; position?: string }; simulasyon?: SimulasyonAdi }[];
 };
 
 type AreaIcon = "fabrika" | "kod" | "disli" | "ekran" | "deney" | "gaz" | "steril" | "kabin";
@@ -40,6 +42,7 @@ const slides: Slide[] = [
         icon: "fabrika",
         title: "Endüstriyel Otomasyon",
         text: "Üretim hatları ve proses kontrolü",
+        simulasyon: "otomasyon",
         image: {
           src: "/aom-otomasyon-montaj-istasyonu_03-10-2026.jpg",
           alt: "Otomatik montaj istasyonu: portal eksende pnömatik tutucu, döner tabla, kablo zinciri ve pano",
@@ -88,6 +91,7 @@ const slides: Slide[] = [
     cta: "Kaynak sistemlerini inceleyin",
     href: "#cozumler",
     visual: "[GÖRSEL: Robotlu kaynak hücresi + pozisyoner]",
+    simulasyon: "kaynak",
     image: {
       src: "/aom-robotik-kaynak-hucresi_03-10-2026.jpg",
       alt: "Robotik kaynak hücresi: kaynak robotu, iki eksenli pozisyonerde çelik çerçeve, güvenlik çiti ve duman emiş kolu",
@@ -105,6 +109,7 @@ const slides: Slide[] = [
     cta: "Pres çözümlerini inceleyin",
     href: "#cozumler",
     visual: "[GÖRSEL: Işık perdeli pres + servo NC besleme]",
+    simulasyon: "pres",
     image: {
       src: "/aom-eksantrik-pres-guvenlik_03-10-2026.jpg",
       alt: "Eksantrik pres: kalıp bölgesinde ışık perdesi ve koruyucular, iki el kumanda ünitesi, servo NC besleme ve rulo açıcı",
@@ -313,14 +318,15 @@ function Visual({ kind }: { kind: Slide["key"] }) {
 export default function HeroSlider() {
   const [idx, setIdx] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [sim, setSim] = useState<{ ad: SimulasyonAdi; baslik: string } | null>(null); // açık 3D pencere
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
 
   const restart = useCallback(() => {
     if (timer.current) clearInterval(timer.current);
     const reduce = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (paused || reduce) return;
+    if (paused || sim || reduce) return;
     timer.current = setInterval(() => setIdx((i) => (i + 1) % slides.length), INTERVAL_MS);
-  }, [paused]);
+  }, [paused, sim]);
 
   useEffect(() => {
     restart();
@@ -395,7 +401,11 @@ export default function HeroSlider() {
                     <>
                       {a.image ? (
                         <span className="slider-area-image">
-                          <Image src={a.image.src} alt={a.image.alt} fill sizes="300px" style={{ objectFit: "cover", objectPosition: a.image.position ?? "50% 50%" }} />
+                          {a.simulasyon ? (
+                            <SimulasyonKart ad={a.simulasyon} alt={a.image.alt} baslik={a.title} sizes="300px" duraklat={sim !== null} onAc={() => setSim({ ad: a.simulasyon!, baslik: a.title })} />
+                          ) : (
+                            <Image src={a.image.src} alt={a.image.alt} fill sizes="300px" style={{ objectFit: "cover", objectPosition: a.image.position ?? "50% 50%" }} />
+                          )}
                         </span>
                       ) : (
                         <span className="slider-area-icon">
@@ -422,7 +432,11 @@ export default function HeroSlider() {
             ) : cur.image ? (
               <>
                 <div className="slider-visual slider-visual-photo">
-                  <Image src={cur.image.src} alt={cur.image.alt} fill sizes="(max-width: 760px) 100vw, 600px" style={{ objectFit: "cover", objectPosition: cur.image.position ?? "50% 55%" }} />
+                  {cur.simulasyon ? (
+                    <SimulasyonKart ad={cur.simulasyon} alt={cur.image.alt} baslik={cur.eyebrow} sizes="(max-width: 760px) 100vw, 600px" duraklat={sim !== null} onAc={() => setSim({ ad: cur.simulasyon!, baslik: cur.eyebrow })} />
+                  ) : (
+                    <Image src={cur.image.src} alt={cur.image.alt} fill sizes="(max-width: 760px) 100vw, 600px" style={{ objectFit: "cover", objectPosition: cur.image.position ?? "50% 55%" }} />
+                  )}
                 </div>
 
               </>
@@ -467,6 +481,7 @@ export default function HeroSlider() {
           </div>
         </div>
       </div>
+      {sim && <SimulasyonPencere ad={sim.ad} baslik={sim.baslik} onKapat={() => setSim(null)} />}
     </section>
   );
 }

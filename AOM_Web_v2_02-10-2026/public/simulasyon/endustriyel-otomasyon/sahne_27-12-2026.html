@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Endüstriyel Otomasyon simülasyonu</title>
+<meta name="claude:search" content="Döner tablalı montaj hücresinin gerçek zamanlı 3D simülasyonu. Besleme, servo yerleştirme, presleme, görüntü kontrolü ve uygun/ret ayırma adımları izlenir; istasyona yakınlaşılır, sahne sürüklenerek döndürülür. Açık gri atölyede krem ve bordo makine.">
+<link rel="stylesheet" href="../yazi-tipleri/yazi-tipleri.css">
+<style>
+:root{color-scheme:light;--ink:#1E1F22;--red:#8E1B20;--kagit:#F6F5F3}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:#c4c8cb;color:var(--ink);font:16px/1.4 "IBM Plex Sans",system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+#sahne{flex:1;position:relative;overflow:hidden}
+canvas{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}canvas:active{cursor:grabbing}
+header{position:fixed;left:0;top:0;padding:14px 22px 16px;background:var(--ink);color:#fff;border-top:5px solid var(--red);pointer-events:none}
+h1{font:700 clamp(20px,2.6vw,32px)/1.1 Saira,sans-serif;margin:0}header p{margin:4px 0 0;color:#c9cbce}
+#etiket span{position:fixed;left:0;top:0;background:var(--kagit);padding:4px 9px;font-size:14px;font-weight:600;white-space:nowrap;pointer-events:none;will-change:transform}
+#etiket span::after{content:"";position:absolute;left:50%;top:100%;height:20px;border-left:2px solid var(--red)}
+footer{flex:none;background:var(--ink);color:#fff}
+nav{display:flex;overflow-x:auto;scrollbar-width:none}
+button{font:600 15px/1.2 "IBM Plex Sans",sans-serif;color:#fff;background:none;border:0;min-height:52px;padding:0 16px;cursor:pointer;white-space:nowrap;border-top:4px solid transparent}
+button:hover{background:#34363b}button:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+#ist button{flex:1 0 auto}
+#ist button.on{border-top-color:#49b36b}#ist button[aria-pressed=true]{background:var(--red)}
+.alt{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;border-top:1px solid #45474c;font-size:14px;color:#c9cbce;padding-left:16px}
+.alt div{display:flex}.alt button{min-height:44px;border-top:0}
+#hata{position:fixed;inset:40% 20px auto;text-align:center}
+.kart header,.kart footer,.kart #etiket{display:none}
+@media(max-width:760px){#etiket{display:none}#etiketBtn{display:none}button{padding:0 13px}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script></head><body>
+<div id="sahne" role="img" aria-label="Döner tablalı montaj hücresinin hareketli 3D simülasyonu"></div>
+<div id="etiket"></div>
+<header><h1>Endüstriyel Otomasyon</h1><p>Üretim hatları ve proses kontrolü</p></header>
+<footer><nav id="ist" aria-label="İstasyonlar"></nav>
+<div class="alt"><span></span><div><button id="etiketBtn">Etiketleri gizle</button><button id="hizBtn">Hız 1×</button><button id="durBtn">Duraklat</button></div></div></footer>
+<script type="module" src="./uygulama.js"></script>
+</body></html>
