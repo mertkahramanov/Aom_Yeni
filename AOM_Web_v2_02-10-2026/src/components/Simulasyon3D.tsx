@@ -9,7 +9,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import type { Locale } from "@/i18n/locales";
 
-export type SimulasyonAdi = "otomasyon" | "kaynak" | "pres" | "yazilim" | "scada";
+export type SimulasyonAdi = "otomasyon" | "kaynak" | "pres" | "yazilim" | "scada" | "tristor";
 
 const SIMULASYON: Record<SimulasyonAdi, { klasor: string; konum: string }> = {
   otomasyon: { klasor: "/simulasyon/endustriyel-otomasyon", konum: "50% 50%" },
@@ -17,6 +17,7 @@ const SIMULASYON: Record<SimulasyonAdi, { klasor: string; konum: string }> = {
   pres: { klasor: "/simulasyon/pres-hatti", konum: "50% 50%" },
   yazilim: { klasor: "/simulasyon/yazilim", konum: "50% 50%" },
   scada: { klasor: "/simulasyon/scada", konum: "50% 50%" },
+  tristor: { klasor: "/simulasyon/guc-kontrol-panosu", konum: "50% 50%" },
 };
 
 const METIN: Record<"tr" | Locale, { ac: string; kapat: string }> = {

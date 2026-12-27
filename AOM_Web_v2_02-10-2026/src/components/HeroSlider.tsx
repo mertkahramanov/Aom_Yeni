@@ -146,6 +146,7 @@ const slides: Slide[] = [
     cta: "Güç kontrolü inceleyin",
     href: "#cozumler",
     visual: "[GÖRSEL: Tristör güç kontrol modülü]",
+    simulasyon: "tristor",
     image: {
       src: "/aom-tristor-pano_03-10-2026.jpg",
       alt: "Tristörlü güç kontrol panosu: soğutuculu tristör modülleri, bakır baralar, ana kesici ve kapakta HMI dokunmatik ekran",
