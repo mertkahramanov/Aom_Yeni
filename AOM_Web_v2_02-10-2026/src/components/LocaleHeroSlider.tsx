@@ -24,7 +24,7 @@ const SIMPLE_IMAGE: Record<"kaynak" | "pres" | "cnc" | "tristor", { src: string;
 // 3D simülasyonu olan görseller (27-12-2026); burada adı geçmeyenlerde fotoğraf gösterilir.
 const SIMPLE_SIM: Partial<Record<string, SimulasyonAdi>> = { kaynak: "kaynak", pres: "pres" };
 const AREA_SIM: Partial<Record<string, (SimulasyonAdi | null)[]>> = {
-  otomasyon: ["otomasyon", "yazilim", null, null],
+  otomasyon: ["otomasyon", "yazilim", null, "scada"],
   medikal: [null, null, null, null],
 };
 

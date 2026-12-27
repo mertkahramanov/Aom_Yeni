@@ -74,6 +74,7 @@ const slides: Slide[] = [
         icon: "ekran",
         title: "SCADA",
         text: "İzleme, raporlama ve veri toplama",
+        simulasyon: "scada",
         image: {
           src: "/aom-scada-kontrol-odasi_03-10-2026.jpg",
           alt: "SCADA kontrol odası: duvar ekranında tesis akış şeması, operatör masasında izleme ekranları, camın ardında atölye",
