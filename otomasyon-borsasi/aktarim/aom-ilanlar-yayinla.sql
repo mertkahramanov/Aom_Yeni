@@ -21,7 +21,7 @@ update sellers set
   display_name = 'AOM',
   address      = '1147. Cad. No: 8, Yenimahalle',
   city         = 'Ankara',
-  phone        = '+90 544 624 75 14',
+  phone        = '+90 546 624 75 14',
   email        = 'info@aomtechnology.tr',
   status       = 'approved',
   approved_at  = coalesce(approved_at, now())
