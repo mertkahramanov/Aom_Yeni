@@ -13,7 +13,7 @@ export const ORG = {
   name: "AOM",
   legalName: "Angora Endüstriyel Makine Tekno. Otomas. San. ve Tic. Ltd. Şti.",
   email: "info@aomtechnology.tr",
-  telephone: "+90 544 624 75 14",
+  telephone: "+90 546 624 75 14",
   street: "1147. Cad. No: 8",
   district: "Yenimahalle",
   city: "Ankara",

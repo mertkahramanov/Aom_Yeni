@@ -112,8 +112,8 @@ export default async function MarkaPage({ params }: { params: Promise<{ marka: s
         <a className="big" href="mailto:info@aomtechnology.tr">
           info@aomtechnology.tr
         </a>
-        <a className="big" href="tel:+905446247514">
-          0544 624 75 14
+        <a className="big" href="tel:+905466247514">
+          +90 546 624 75 14
         </a>
         <a href={`mailto:info@aomtechnology.tr?subject=${encodeURIComponent(`${b.name} teklif talebi`)}`} className="btn btn-primary" style={{ alignSelf: "flex-start" }}>
           Teklif isteyin

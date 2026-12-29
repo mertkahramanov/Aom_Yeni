@@ -22,7 +22,7 @@ Amaç: "solid state röle Ankara", "Autonics SSR fiyat", "tristörlü güç kont
 Yerel aramada (Ankara) sıralamayı en çok bunlar etkiler:
 
 1. **Google İşletme Profili**: "AOM – Angora Endüstriyel Makine" adına Ankara adresiyle profil açın veya mevcut profili güncelleyin. Kategori: "Endüstriyel ekipman tedarikçisi" + "Otomasyon şirketi". Hizmet bölgesine "Türkiye" ekleyin. Web sitesi: `https://aomtechnology.tr/magaza`. Ürünler bölümüne SSR ve tristör kategorilerini ekleyin.
-2. **Ad / adres / telefon birliği**: Sitedeki adres ve telefon (+90 544 624 75 14) Google profili, LinkedIn, firma rehberleri ve faturalarla birebir aynı yazılmalı. Sabit hat varsa siteye ekleyelim [TEYİT].
+2. **Ad / adres / telefon birliği**: Sitedeki adres ve telefon (+90 546 624 75 14) Google profili, LinkedIn, firma rehberleri ve faturalarla birebir aynı yazılmalı. Sabit hat varsa siteye ekleyelim [TEYİT].
 3. **Google Search Console**: `aomtechnology.tr` alan adını doğrulayın, `https://aomtechnology.tr/sitemap.xml` adresini gönderin. Bing Webmaster Tools için de aynısı.
 4. **Gerçek müşteri yorumları**: Google profilinde müşterilerden yorum isteyin.
 5. **Autonics bayi listesi**: AOM yetkili bayi ise Autonics Türkiye'nin bayi / distribütör sayfasında siteye bağlantı istenebilir [TEYİT].

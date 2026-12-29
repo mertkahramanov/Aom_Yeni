@@ -281,8 +281,8 @@ export default function PresGuvenligiPage() {
         <a className="big" href="mailto:info@aomtechnology.tr">
           info@aomtechnology.tr
         </a>
-        <a className="big" href={`tel:+905446247514`}>
-          0544 624 75 14
+        <a className="big" href={`tel:+905466247514`}>
+          +90 546 624 75 14
         </a>
         <TeklifForm formName="pres_guvenligi_page_form" itemName="Pres güvenliği ve otomatik besleme" embedded />
       </div>
