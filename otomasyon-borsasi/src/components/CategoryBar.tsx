@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { GROUPS } from "@/lib/groups";
 
-const QUOTE = `https://wa.me/905446247514?text=${encodeURIComponent("Merhaba, Otomasyon Borsası üzerinden teklif almak istiyorum. Ürün / model: ")}`;
+const QUOTE = `https://wa.me/905466247514?text=${encodeURIComponent("Merhaba, Otomasyon Borsası üzerinden teklif almak istiyorum. Ürün / model: ")}`;
 
 /** Üst menünün altındaki kategori çubuğu. */
 export default function CategoryBar() {
