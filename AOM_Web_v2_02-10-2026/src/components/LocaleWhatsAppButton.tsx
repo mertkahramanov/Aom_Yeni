@@ -1,6 +1,6 @@
 import type { Dictionary } from "@/i18n/dictionary";
 
-const PHONE = "905446247514";
+const PHONE = "905466247514";
 
 // WhatsAppButton.tsx'in çok dilli karşılığı (18-10-2026): yalnızca gönderilecek mesaj ve
 // aria-label çevrilir; numara ve ikon değişmez.

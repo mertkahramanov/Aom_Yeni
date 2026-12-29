@@ -261,8 +261,8 @@ export default function OksijenJeneratoruPage() {
         <a className="big" href="mailto:info@aomtechnology.tr">
           info@aomtechnology.tr
         </a>
-        <a className="big" href={`tel:+905446247514`}>
-          0544 624 75 14
+        <a className="big" href={`tel:+905466247514`}>
+          +90 546 624 75 14
         </a>
         <TeklifForm formName="oksijen_jeneratoru_page_form" itemName="Oksijen jeneratörü sistemi" embedded />
       </div>

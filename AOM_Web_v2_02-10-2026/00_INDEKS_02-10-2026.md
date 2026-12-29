@@ -49,7 +49,7 @@ Tuvalde ("AOM Web Sitesi Ana Sayfa 02-10-2026") yapılan her değişiklik bu kla
 | `src/app/page.tsx` | Ana sayfa | Hazır |
 | `src/components/Header.tsx` | Üst menü | Hazır |
 | `src/components/Footer.tsx` | Altbilgi | Hazır |
-| `src/components/WhatsAppButton.tsx` | Sağ altta sabit WhatsApp düğmesi (0544 624 75 14, tüm sayfalarda) | Hazır |
+| `src/components/WhatsAppButton.tsx` | Sağ altta sabit WhatsApp düğmesi (+90 546 624 75 14, tüm sayfalarda) | Hazır |
 | `src/app/magaza/page.tsx` | Mağaza: ürün listesi | Taslak |
 | `src/app/magaza/[slug]/page.tsx` | Mağaza: ürün detay sayfası (SEO başlık/açıklama, kanonik adres, Open Graph, Product + Breadcrumb JSON-LD, seri tablosu) | Hazır |
 | `public/aom-medikal-laboratuvar-cihazlari_03-10-2026.jpg` | Medikal slayt kutusu: Laboratuvar Cihazları (Gemini, Mert 03-10-2026) | Hazır |
