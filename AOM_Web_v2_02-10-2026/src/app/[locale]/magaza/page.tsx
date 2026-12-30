@@ -45,7 +45,7 @@ const MAIN_GROUPS: { id: string; trTitle: string; ids: string[] | null; codes?: 
   {
     id: "kontrol-cihazlari",
     trTitle: "Kontrol cihazları",
-    ids: ["sicaklik-kontrol-cihazlari", "sayicilar", "zamanlayicilar", "dijital-panel-metreler", "kayit-cihazlari", "gostergeler", "dijital-ekran-birimleri", "sensor-kontrol-cihazlari"],
+    ids: ["sicaklik-kontrol-cihazlari", "sayicilar", "zamanlayicilar", "dijital-panel-metreler", "kayit-cihazlari", "gostergeler", "dijital-ekran-birimleri", "sensor-kontrol-cihazlari", "pirometreler-temassiz-sicaklik-sensorleri"],
     codes: (loc) => [
       { href: `/${loc}/magaza/kontrol-kodlari`, title: MAGAZA_UI[loc].orderCodeLabels.kontrol, total: KONTROL_KOD_TOTAL },
       { href: `/${loc}/magaza/kontrol-sinyal-kodlari`, title: "Autonics buton, anahtar ve sinyal lambası kodları", total: KONTROL_SINYAL_KOD_TOTAL },

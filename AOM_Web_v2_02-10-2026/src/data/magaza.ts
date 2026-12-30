@@ -25,6 +25,7 @@ export type Product = {
   bodySize?: string;
   seoText?: string[]; // ürün sayfasındaki açıklayıcı paragraflar
   keywords?: string[];
+  altCodes?: string[]; // site aramasında bu ürüne götüren diğer yazımlar / tam sipariş kodları
   seoTitle?: string; // arama sonucu başlığı (en fazla ~55 karakter, sonuna " | AOM" eklenir)
   option?: string; // seri tablosunda gösterilen seçenek (ör. "A: gösterge + RS485")
   optionLabel?: string; // seri tablosunda seçenek sütun başlığı (varsayılan "Seçenek")
@@ -65,6 +66,7 @@ import { sxMotorProducts } from "./yaskawa-servo-sigmax-motor";
 import { yaskawaKontrolDigerProducts } from "./yaskawa-kontrol-hmi-diger";
 import { lenzeProducts } from "./lenze-urunler_27-10-2026";
 import { omronServoPlcProducts } from "./omron-servo-plc-urunler_26-11-2026";
+import { PIROMETRE_CATEGORY, PIROMETRE_CATEGORY_INFO, pirometreProducts } from "./pirometre_27-12-2026";
 
 // ---- Autonics DPU3 serisi (3 faz, 440 V) ----
 // Kaynak: Autonics ürün sayfası (DPU34D-500A teknik tablosu, Mert 03-10-2026) ve DPU1/DPU3 kataloğu.
@@ -209,6 +211,8 @@ export const products: Product[] = [
   // Omron 1S servo sürücü/motor + NX102 PLC — AOM'un atıl stok ürünleri (26-11-2026, Mert talebi):
   // bkz. omron-servo-plc-urunler_26-11-2026.ts
   ...omronServoPlcProducts,
+  // Pirometreler (27-12-2026, Mert talebi): Calex PyroCouple, Teknosens TS10/TS20, fiyatsız
+  ...pirometreProducts,
   ...ikinciElProducts,
 ];
 
@@ -359,7 +363,11 @@ export function priceInfo(p: Product) {
 export const seriesSlug = (series: string) => slugify(series);
 
 // Kategori açıklamaları: kategori sayfasında ve mağaza listesinde görünür. İddia içermeyen, ürün bilgisine dayalı metin.
-export const CATEGORY_INFO: Record<string, { seoTitle: string; description: string; intro: string[]; keywords: string[] }> = {
+export const CATEGORY_INFO: Record<
+  string,
+  { seoTitle: string; description: string; intro: string[]; keywords: string[]; faq?: { q: string; a: string }[]; related?: { href: string; label: string }[] }
+> = {
+  [slugify(PIROMETRE_CATEGORY)]: PIROMETRE_CATEGORY_INFO,
   "tristorlu-guc-kontrol": {
     seoTitle: "Tristörlü Güç Kontrol Ünitesi (SCR) – Gefran, Autonics | Ankara",
     description:

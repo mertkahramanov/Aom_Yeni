@@ -5,7 +5,7 @@ import StoreCard from "@/components/StoreCard";
 import { CATEGORY_INFO, categoryBySlug, fullName, seriesSlug, storeCategories } from "@/data/magaza";
 import { ENC_TOTAL } from "@/data/enkoder";
 import { KONTROL_KOD_TOTAL } from "@/data/kontrol";
-import { breadcrumbJsonLd, hreflangAlternates, REGION_LINE, SITE } from "@/lib/seo";
+import { breadcrumbJsonLd, faqJsonLd, hreflangAlternates, REGION_LINE, SITE } from "@/lib/seo";
 // Autonics yeni kod-tablosu kategorileri (23-10-2026, Mert onayı — bkz. claude/AUTONICS_FIYAT_LISTESI_YENI_KATEGORILER_23-10-2026.md)
 import { KONTROL_SINYAL_KOD_TOTAL } from "@/data/autonics-kontrol-sinyal_23-10-2026";
 import { SINYAL_LAMBASI_KOD_TOTAL } from "@/data/autonics-kuyruk-sinyal-lambasi_23-10-2026";
@@ -97,6 +97,7 @@ export default async function KategoriPage({ params }: { params: Promise<{ kateg
       { name: "Mağaza", path: "/magaza" },
       { name: c.title, path: `/magaza/kategori/${c.id}` },
     ]),
+    ...(info?.faq ? [faqJsonLd(info.faq)] : []),
   ];
   return (
     <section className="container section" style={{ display: "flex", flexDirection: "column", gap: 28 }}>
@@ -164,6 +165,27 @@ export default async function KategoriPage({ params }: { params: Promise<{ kateg
           )}
         </div>
       ))}
+      {info?.related && (
+        <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+          <h2 className="h2" style={{ fontSize: 24 }}>Birlikte kullanılan ürünler</h2>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+            {info.related.map((r) => (
+              <Link key={r.href} href={r.href} className="btn btn-outline">{r.label}</Link>
+            ))}
+          </div>
+        </div>
+      )}
+      {info?.faq && (
+        <div style={{ display: "flex", flexDirection: "column", gap: 12, maxWidth: 820 }}>
+          <h2 className="h2" style={{ fontSize: 24 }}>Sık sorulan sorular</h2>
+          {info.faq.map((f) => (
+            <div key={f.q}>
+              <h3 style={{ fontSize: 17, fontWeight: 700, margin: "0 0 4px" }}>{f.q}</h3>
+              <p style={{ margin: 0, color: "var(--ink-muted)" }}>{f.a}</p>
+            </div>
+          ))}
+        </div>
+      )}
     </section>
   );
 }

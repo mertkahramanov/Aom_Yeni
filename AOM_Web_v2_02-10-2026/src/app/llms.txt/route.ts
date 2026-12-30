@@ -32,6 +32,7 @@ export function GET() {
     `- [Autonics fotoelektrik sensör kodları](${SITE}/magaza/fotoelektrik-sensor-kodlari)`,
     `- [Autonics basınç sensörü kodları](${SITE}/magaza/basinc-sensoru-kodlari)`,
     `- [Autonics step motor kodları](${SITE}/magaza/step-motor-kodlari)`,
+    `- [Pirometreler, temassız sıcaklık sensörleri](${SITE}/magaza/kategori/pirometreler-temassiz-sicaklik-sensorleri): Calex PyroCouple, Teknosens TS10 ve TS20; 4–20 mA, RS485 ve termokupl çıkışlı`,
     `- [Yaskawa AC sürücü kodları](${SITE}/magaza/ac-surucu-genel-kodlari)`,
     `- [Yaskawa Sigma-7 servo motor kodları](${SITE}/magaza/servo-sigma7-motor-kodlari)`,
     `- [Yaskawa marka sayfası](${SITE}/magaza/marka/yaskawa)`,
