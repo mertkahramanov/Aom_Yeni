@@ -254,8 +254,8 @@ export default function TristorluGucKontrolPage() {
         <a className="big" href="mailto:info@aomtechnology.tr">
           info@aomtechnology.tr
         </a>
-        <a className="big" href={`tel:+905446247514`}>
-          0544 624 75 14
+        <a className="big" href={`tel:+905466247514`}>
+          +90 546 624 75 14
         </a>
         <TeklifForm formName="tristorlu_guc_kontrol_page_form" itemName="Tristörlü güç kontrol panosu" embedded />
       </div>

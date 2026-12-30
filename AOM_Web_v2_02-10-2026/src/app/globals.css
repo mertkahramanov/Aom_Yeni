@@ -486,6 +486,23 @@ h1, h2, h3 { font-family: var(--font-display), "Arial Narrow", sans-serif; margi
 }
 .slider-figcaption { min-height: 18px; line-height: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
+/* 3D simülasyon kartı ve penceresi (27-12-2026, Simulasyon3D.tsx) */
+.sim-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .3s; }
+.sim-ac { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.sim-ac-etiket { position: absolute; inset-inline-end: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: var(--radius-md); background: var(--ink); color: #fff; font: 700 13px/1.2 var(--font-display), sans-serif; }
+.sim-ac:hover .sim-ac-etiket, .sim-ac:focus-visible .sim-ac-etiket { background: var(--aom-red); }
+.slider .sim-ac:focus-visible { outline-offset: -4px; }
+.slider-visual-photo .sim-ac-etiket { inset-inline-end: 16px; bottom: 16px; font-size: 15px; padding: 11px 16px; }
+.slider-visual .sim-ac-etiket svg { width: 16px; height: 16px; }
+.sim-pencere { width: min(1400px, 96vw); height: min(860px, 92vh); height: min(860px, 92dvh); max-width: none; max-height: none; padding: 0; border: 0; border-top: 4px solid var(--aom-red); background: var(--ink); color: #fff; overflow: hidden; }
+.sim-pencere::backdrop { background: rgba(0, 0, 0, .75); }
+.sim-pencere-ic { display: flex; flex-direction: column; height: 100%; }
+.sim-pencere-ust { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-inline-start: 18px; font: 700 17px/1.2 var(--font-display), sans-serif; }
+.sim-pencere-ust button { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px; border: 0; background: none; color: #fff; font: inherit; font-size: 15px; cursor: pointer; }
+.sim-pencere-ust button:hover { background: var(--aom-red); }
+.sim-pencere iframe { flex: 1; min-height: 0; width: 100%; border: 0; background: #c4c8cb; }
+@media (max-width: 640px) { .sim-pencere { width: 100vw; height: 100vh; height: 100dvh; } }
+
 /* Mağaza ilk sayfası: kare kategori kutuları (06-10-2026) */
 .cat-tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
 .cat-tile { display: flex; flex-direction: column; aspect-ratio: 1 / 1; background: var(--surface-raised); border: 1px solid var(--line); border-top: 3px solid var(--aom-red); text-decoration: none; color: var(--ink); transition: box-shadow .15s, transform .15s; }

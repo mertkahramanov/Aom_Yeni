@@ -190,8 +190,8 @@ export default async function LocaleRobotikKaynakPage({ params }: { params: Prom
         <a className="big" href="mailto:info@aomtechnology.tr">
           info@aomtechnology.tr
         </a>
-        <a className="big" href="tel:+905446247514">
-          +90 544 624 75 14
+        <a className="big" href="tel:+905466247514">
+          +90 546 624 75 14
         </a>
         <LocaleTeklifForm formName={`robotik_kaynak_page_form_${loc}`} itemName={c.contact.itemName} embedded dict={dict} />
       </div>

@@ -53,7 +53,7 @@ export default function KvkkAydinlatmaPage() {
           Adres: İvedik OSB, Serhat Mah. 1147. Cad. No: 8, 06378 Yenimahalle / Ankara
           <br />
           E-posta: <a href="mailto:info@aomtechnology.tr">info@aomtechnology.tr</a> · Telefon:{" "}
-          <a href="tel:+905446247514">+90 544 624 75 14</a>
+          <a href="tel:+905466247514">+90 546 624 75 14</a>
         </p>
       </div>
 

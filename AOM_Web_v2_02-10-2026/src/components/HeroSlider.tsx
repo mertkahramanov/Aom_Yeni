@@ -3,9 +3,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { SimulasyonKart, SimulasyonPencere, type SimulasyonAdi } from "@/components/Simulasyon3D";
 
 type Slide = {
-  key: "otomasyon" | "kaynak" | "pres" | "cnc" | "tristor" | "medikal";
+  key: "otomasyon" | "kaynak" | "pres" | "dolum" | "cnc" | "tristor" | "medikal";
   short: string;
   eyebrow: string;
   title: string;
@@ -15,7 +16,8 @@ type Slide = {
   href: string;
   visual: string;
   image?: { src: string; alt: string; caption?: string; position?: string };
-  areas?: { icon: AreaIcon; title: string; text: string; href?: string; image?: { src: string; alt: string; position?: string } }[];
+  simulasyon?: SimulasyonAdi; // varsa fotoğraf yerine 3D simülasyon kartı gösterilir
+  areas?: { icon: AreaIcon; title: string; text: string; href?: string; image?: { src: string; alt: string; position?: string }; simulasyon?: SimulasyonAdi }[];
 };
 
 type AreaIcon = "fabrika" | "kod" | "disli" | "ekran" | "deney" | "gaz" | "steril" | "kabin";
@@ -40,6 +42,7 @@ const slides: Slide[] = [
         icon: "fabrika",
         title: "Endüstriyel Otomasyon",
         text: "Üretim hatları ve proses kontrolü",
+        simulasyon: "otomasyon",
         image: {
           src: "/aom-otomasyon-montaj-istasyonu_03-10-2026.jpg",
           alt: "Otomatik montaj istasyonu: portal eksende pnömatik tutucu, döner tabla, kablo zinciri ve pano",
@@ -50,6 +53,7 @@ const slides: Slide[] = [
         icon: "kod",
         title: "Yazılım",
         text: "PLC, HMI ve robot programlama",
+        simulasyon: "yazilim",
         image: {
           src: "/aom-yazilim-muhendislik_03-10-2026.jpg",
           alt: "Mühendislik masası: PLC programlama ve HMI tasarım ekranları, dizüstü bilgisayara bağlı PLC ve dokunmatik panel",
@@ -60,6 +64,7 @@ const slides: Slide[] = [
         icon: "disli",
         title: "Makine Otomasyonu",
         text: "Özel makine ve dönüşüm projeleri",
+        simulasyon: "makine",
         image: {
           src: "/aom-ekstruder-makinesi_03-10-2026.jpg",
           alt: "Ekstrüder makinesi: kırmızı kapaklı ekstrüder, besleme hunisi, kalıp kafası, soğutma havuzu ve kumanda panosu",
@@ -70,6 +75,7 @@ const slides: Slide[] = [
         icon: "ekran",
         title: "SCADA",
         text: "İzleme, raporlama ve veri toplama",
+        simulasyon: "scada",
         image: {
           src: "/aom-scada-kontrol-odasi_03-10-2026.jpg",
           alt: "SCADA kontrol odası: duvar ekranında tesis akış şeması, operatör masasında izleme ekranları, camın ardında atölye",
@@ -88,6 +94,7 @@ const slides: Slide[] = [
     cta: "Kaynak sistemlerini inceleyin",
     href: "#cozumler",
     visual: "[GÖRSEL: Robotlu kaynak hücresi + pozisyoner]",
+    simulasyon: "kaynak",
     image: {
       src: "/aom-robotik-kaynak-hucresi_03-10-2026.jpg",
       alt: "Robotik kaynak hücresi: kaynak robotu, iki eksenli pozisyonerde çelik çerçeve, güvenlik çiti ve duman emiş kolu",
@@ -105,11 +112,31 @@ const slides: Slide[] = [
     cta: "Pres çözümlerini inceleyin",
     href: "#cozumler",
     visual: "[GÖRSEL: Işık perdeli pres + servo NC besleme]",
+    simulasyon: "pres",
     image: {
       src: "/aom-eksantrik-pres-guvenlik_03-10-2026.jpg",
       alt: "Eksantrik pres: kalıp bölgesinde ışık perdesi ve koruyucular, iki el kumanda ünitesi, servo NC besleme ve rulo açıcı",
       caption: "AOM otomatik beslemeli eksantrik pres",
       position: "40% 50%",
+    },
+  },
+  {
+    // 27-12-2026 (Mert isteği): şişe dolum ve kolileme hattı. Sayfası olmadığından CTA /otomasyon'a gider.
+    // Hız ve kapasite değeri bilerek yazılmadı (simülasyondaki değerler örnek).
+    key: "dolum",
+    short: "Dolum ve kolileme",
+    eyebrow: "Dolum ve paketleme otomasyonu",
+    title: "Boş şişeden koliye, tek hatta.",
+    lead: "Şişe besleme, dolum, kapak sıkma, etiketleme ve robotla kolilemeyi tek otomasyon altında topluyoruz. Kapağı hatalı şişe etiketlemeye gitmeden ayrılır.",
+    spec: "Besleme · Dolum · Kapak · Etiket · Koli",
+    cta: "Otomasyon çözümlerini inceleyin",
+    href: "/otomasyon",
+    visual: "",
+    simulasyon: "dolum",
+    image: {
+      src: "/simulasyon/dolum-kolileme-hatti/kapak_27-12-2026.jpg",
+      alt: "Şişe dolum ve kolileme hattı: şişe besleme, dolum, kapak sıkma ve etiketleme istasyonları, hat sonunda kolileme robotu",
+      caption: "AOM şişe dolum ve kolileme hattı",
     },
   },
   {
@@ -122,6 +149,7 @@ const slides: Slide[] = [
     cta: "CNC tezgâhları inceleyin",
     href: "#cozumler",
     visual: "[GÖRSEL: AOM kompakt CNC 3B render]",
+    simulasyon: "cnc",
     image: {
       src: "/aom-cnc-isleme-merkezi_03-10-2026.jpg",
       alt: "Dikey CNC işleme merkezi: kırmızı çerçeveli kapılar, mengeneli tabla, soğutma nozulları ve döner kollu kontrol paneli",
@@ -139,6 +167,7 @@ const slides: Slide[] = [
     cta: "Güç kontrolü inceleyin",
     href: "#cozumler",
     visual: "[GÖRSEL: Tristör güç kontrol modülü]",
+    simulasyon: "tristor",
     image: {
       src: "/aom-tristor-pano_03-10-2026.jpg",
       alt: "Tristörlü güç kontrol panosu: soğutuculu tristör modülleri, bakır baralar, ana kesici ve kapakta HMI dokunmatik ekran",
@@ -158,19 +187,20 @@ const slides: Slide[] = [
     href: "#cozumler",
     visual: "",
     areas: [
-      { icon: "deney", title: "Laboratuvar Cihazları", text: "Başlıca laboratuvar cihazları", image: { src: "/aom-medikal-laboratuvar-cihazlari_03-10-2026.jpg", alt: "Laboratuvar tezgâhında inkübatör ve etüv, santrifüj ve manyetik karıştırıcı", position: "48% 55%" } },
+      { icon: "deney", title: "Laboratuvar Cihazları", text: "Başlıca laboratuvar cihazları", simulasyon: "laboratuvar", image: { src: "/aom-medikal-laboratuvar-cihazlari_03-10-2026.jpg", alt: "Laboratuvar tezgâhında inkübatör ve etüv, santrifüj ve manyetik karıştırıcı", position: "48% 55%" } },
       {
         icon: "gaz",
         title: "Gaz Jeneratörleri",
         text: "Oksijen ve azot jeneratörleri",
+        simulasyon: "gaz",
         // 27-10-2026: Oksijen jeneratörü için ayrı hizmet sayfası açıldı (/oksijen-jeneratoru),
         // bu alan artık oraya bağlanıyor. Diğer 3 alanın (laboratuvar/sterilizasyon/biyogüvenlik)
         // kendi sayfası olmadığından href'leri eklenmedi, slider'ın genel #cozumler CTA'sı geçerli.
         href: "/oksijen-jeneratoru",
         image: { src: "/aom-medikal-gaz-jeneratoru_03-10-2026.jpg", alt: "PSA oksijen ve azot jeneratörü: dokunmatik ekranlı kabin, paslanmaz adsorpsiyon kolonları, tampon tankı ve basınç göstergeli boru hattı", position: "55% 55%" },
       },
-      { icon: "steril", title: "Sterilizasyon Kabinleri", text: "Medikal ve laboratuvar sterilizasyonu", image: { src: "/aom-medikal-sterilizasyon-kabini_03-10-2026.jpg", alt: "Duvara gömme buharlı sterilizatör (otoklav): açık paslanmaz kapak, yükleme rafı ve sepetli yükleme arabası", position: "45% 50%" } },
-      { icon: "kabin", title: "Biyogüvenlik Kabinleri", text: "Çeker ocaklar ve biyogüvenlik kabinleri", image: { src: "/aom-medikal-biyoguvenlik-kabini_03-10-2026.jpg", alt: "Sınıf II biyogüvenlik kabini, arkada egzoz kanallı çeker ocak", position: "58% 50%" } },
+      { icon: "steril", title: "Sterilizasyon Kabinleri", text: "Medikal ve laboratuvar sterilizasyonu", simulasyon: "steril", image: { src: "/aom-medikal-sterilizasyon-kabini_03-10-2026.jpg", alt: "Duvara gömme buharlı sterilizatör (otoklav): açık paslanmaz kapak, yükleme rafı ve sepetli yükleme arabası", position: "45% 50%" } },
+      { icon: "kabin", title: "Biyogüvenlik Kabinleri", text: "Çeker ocaklar ve biyogüvenlik kabinleri", simulasyon: "biyo", image: { src: "/aom-medikal-biyoguvenlik-kabini_03-10-2026.jpg", alt: "Sınıf II biyogüvenlik kabini, arkada egzoz kanallı çeker ocak", position: "58% 50%" } },
     ],
   },
 ];
@@ -313,14 +343,15 @@ function Visual({ kind }: { kind: Slide["key"] }) {
 export default function HeroSlider() {
   const [idx, setIdx] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [sim, setSim] = useState<{ ad: SimulasyonAdi; baslik: string } | null>(null); // açık 3D pencere
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
 
   const restart = useCallback(() => {
     if (timer.current) clearInterval(timer.current);
     const reduce = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (paused || reduce) return;
+    if (paused || sim || reduce) return;
     timer.current = setInterval(() => setIdx((i) => (i + 1) % slides.length), INTERVAL_MS);
-  }, [paused]);
+  }, [paused, sim]);
 
   useEffect(() => {
     restart();
@@ -391,29 +422,41 @@ export default function HeroSlider() {
             {cur.areas ? (
               <ul className="slider-areas">
                 {cur.areas.map((a) => {
-                  const inner = (
-                    <>
-                      {a.image ? (
-                        <span className="slider-area-image">
-                          <Image src={a.image.src} alt={a.image.alt} fill sizes="300px" style={{ objectFit: "cover", objectPosition: a.image.position ?? "50% 50%" }} />
-                        </span>
+                  const gorsel = a.image ? (
+                    <span className="slider-area-image">
+                      {a.simulasyon ? (
+                        <SimulasyonKart ad={a.simulasyon} alt={a.image.alt} baslik={a.title} sizes="300px" duraklat={sim !== null} onAc={() => setSim({ ad: a.simulasyon!, baslik: a.title })} />
                       ) : (
-                        <span className="slider-area-icon">
-                          <AreaIconSvg name={a.icon} />
-                        </span>
+                        <Image src={a.image.src} alt={a.image.alt} fill sizes="300px" style={{ objectFit: "cover", objectPosition: a.image.position ?? "50% 50%" }} />
                       )}
+                    </span>
+                  ) : (
+                    <span className="slider-area-icon">
+                      <AreaIconSvg name={a.icon} />
+                    </span>
+                  );
+                  const metin = (
+                    <>
                       <strong className="slider-area-title">{a.title}</strong>
                       <span className="slider-area-text">{a.text}</span>
                     </>
                   );
                   return (
                     <li key={a.title} className={a.image ? "has-image" : undefined}>
+                      {/* 3D kartta görsel bir düğmedir; bağlantının içine girmesin diye yalnızca metin bağlanır. */}
                       {a.href ? (
-                        <Link href={a.href} style={{ display: "contents" }} aria-label={a.title}>
-                          {inner}
-                        </Link>
+                        <>
+                          {a.simulasyon && gorsel}
+                          <Link href={a.href} style={{ display: "contents" }} aria-label={a.title}>
+                            {!a.simulasyon && gorsel}
+                            {metin}
+                          </Link>
+                        </>
                       ) : (
-                        inner
+                        <>
+                          {gorsel}
+                          {metin}
+                        </>
                       )}
                     </li>
                   );
@@ -422,7 +465,11 @@ export default function HeroSlider() {
             ) : cur.image ? (
               <>
                 <div className="slider-visual slider-visual-photo">
-                  <Image src={cur.image.src} alt={cur.image.alt} fill sizes="(max-width: 760px) 100vw, 600px" style={{ objectFit: "cover", objectPosition: cur.image.position ?? "50% 55%" }} />
+                  {cur.simulasyon ? (
+                    <SimulasyonKart ad={cur.simulasyon} alt={cur.image.alt} baslik={cur.eyebrow} sizes="(max-width: 760px) 100vw, 600px" duraklat={sim !== null} onAc={() => setSim({ ad: cur.simulasyon!, baslik: cur.eyebrow })} />
+                  ) : (
+                    <Image src={cur.image.src} alt={cur.image.alt} fill sizes="(max-width: 760px) 100vw, 600px" style={{ objectFit: "cover", objectPosition: cur.image.position ?? "50% 55%" }} />
+                  )}
                 </div>
 
               </>
@@ -467,6 +514,7 @@ export default function HeroSlider() {
           </div>
         </div>
       </div>
+      {sim && <SimulasyonPencere ad={sim.ad} baslik={sim.baslik} onKapat={() => setSim(null)} />}
     </section>
   );
 }
