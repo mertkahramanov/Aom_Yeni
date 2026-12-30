@@ -21,6 +21,7 @@ export function GET() {
     `- [Pres güvenliği](${SITE}/pres-guvenligi)`,
     `- [CNC tezgâh](${SITE}/cnc-tezgah)`,
     `- [Tristörlü güç kontrol](${SITE}/tristorlu-guc-kontrol)`,
+    `- [Teşvik ve hibe danışmanlığı](${SITE}/tesvik-danismanligi): özel makine projelerinin KOSGEB, TÜBİTAK, yatırım teşvik ve TKDK programlarına uygun hazırlanması ve imalatı`,
     "",
     "## Mağaza ve sipariş kodu listeleri",
     `- [Mağaza](${SITE}/magaza): kategori, marka ve seri bazında ürünler`,

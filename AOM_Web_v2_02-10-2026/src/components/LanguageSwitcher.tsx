@@ -39,6 +39,8 @@ export default function LanguageSwitcher({ current }: { current: "tr" | Locale }
 
   function hrefFor(target: "tr" | Locale): string {
     if (target === "tr") return basePath;
+    // Yalnızca Türkçe olan sayfa (30-12-2026): çevirisi yok, ilgili dilin ana sayfasına gider.
+    if (basePath === "/tesvik-danismanligi") return `/${target}`;
     return basePath === "/" ? `/${target}` : `/${target}${basePath}`;
   }
 

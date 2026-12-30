@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { SimulasyonKart, SimulasyonPencere, type SimulasyonAdi } from "@/components/Simulasyon3D";
 
 type Slide = {
-  key: "otomasyon" | "kaynak" | "pres" | "dolum" | "cnc" | "tristor" | "medikal";
+  key: "otomasyon" | "kaynak" | "pres" | "dolum" | "cnc" | "tristor" | "medikal" | "tesvik";
   short: string;
   eyebrow: string;
   title: string;
@@ -20,7 +20,7 @@ type Slide = {
   areas?: { icon: AreaIcon; title: string; text: string; href?: string; image?: { src: string; alt: string; position?: string }; simulasyon?: SimulasyonAdi }[];
 };
 
-type AreaIcon = "fabrika" | "kod" | "disli" | "ekran" | "deney" | "gaz" | "steril" | "kabin";
+type AreaIcon = "fabrika" | "kod" | "disli" | "ekran" | "deney" | "gaz" | "steril" | "kabin" | "hibe" | "belge";
 
 // Rakamlar: AOM_Web_Sitesi_Icerik_Ozeti_02-10-2026.md
 const slides: Slide[] = [
@@ -138,6 +138,24 @@ const slides: Slide[] = [
       alt: "Şişe dolum ve kolileme hattı: şişe besleme, dolum, kapak sıkma ve etiketleme istasyonları, hat sonunda kolileme robotu",
       caption: "AOM şişe dolum ve kolileme hattı",
     },
+  },
+  {
+    // 30-12-2026 (Mert isteği): teşvik ve hibe danışmanlığı. Hibe garantisi veren ifade eklenmemeli.
+    key: "tesvik",
+    short: "Teşvik ve hibe",
+    eyebrow: "Teşvik ve hibe danışmanlığı",
+    title: "Öz sermayenizi koruyun, birlikte üretelim.",
+    lead: "Özel ve niş işlerde makinenizi teşvik ve hibe programlarına uygun şekilde birlikte tasarlıyor, teknik dosyasını hazırlıyor ve üretiyoruz.",
+    spec: "KOSGEB · TÜBİTAK · Yatırım teşvik · TKDK",
+    cta: "Teşvik danışmanlığını inceleyin",
+    href: "/tesvik-danismanligi",
+    visual: "",
+    areas: [
+      { icon: "deney", title: "TÜBİTAK", text: "Siparişe dayalı Ar-Ge ile yeni makine", href: "/tesvik-danismanligi" },
+      { icon: "fabrika", title: "KOSGEB", text: "KOBİ’ler için makine ve kapasite yatırımı", href: "/tesvik-danismanligi" },
+      { icon: "belge", title: "Yatırım teşvik belgesi", text: "Makine alımında KDV istisnası", href: "/tesvik-danismanligi" },
+      { icon: "hibe", title: "TKDK IPARD", text: "Tarım ve gıda işleme yatırımları", href: "/tesvik-danismanligi" },
+    ],
   },
   {
     key: "cnc",
@@ -259,6 +277,20 @@ function AreaIconSvg({ name }: { name: AreaIcon }) {
           <rect x="3" y="3" width="18" height="18" rx="1" />
           <path d="M3 8h18" />
           <path d="M8 12c1 1 1 2 0 3s-1 2 0 3M12 12c1 1 1 2 0 3s-1 2 0 3M16 12c1 1 1 2 0 3s-1 2 0 3" />
+        </svg>
+      );
+    case "hibe":
+      return (
+        <svg {...p}>
+          <path d="M12 21V11M12 11c0-4-3-6-7-6 0 4 3 6 7 6zM12 14c0-3 2.5-5 7-5 0 3.500-2.500 5-7 5z" />
+          <path d="M6 21h12" />
+        </svg>
+      );
+    case "belge":
+      return (
+        <svg {...p}>
+          <path d="M6 2h9l4 4v16H6z" />
+          <path d="M15 2v4h4M9 13l2 2 4-4M9 18h6" />
         </svg>
       );
     case "kabin":

@@ -28,6 +28,7 @@ const solutionsMenu = [
   { href: "/plc-scada", label: "PLC, SCADA" },
   { href: "/tristorlu-guc-kontrol", label: "Tristörlü güç kontrol" },
   { href: "/oksijen-jeneratoru", label: "Oksijen jeneratörü" },
+  { href: "/tesvik-danismanligi", label: "Teşvik danışmanlığı" },
   { href: "/otomasyon", label: "Otomasyon (saha projeleri)" },
 ];
 

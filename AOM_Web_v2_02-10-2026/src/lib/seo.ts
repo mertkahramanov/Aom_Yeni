@@ -111,6 +111,8 @@ const TR_ONLY_PATHS = [
   "/magaza/servo-sigma7-motor-kodlari",
   "/magaza/servo-sigma7-surucu-kodlari",
   "/magaza/servo-sigmax-motor-kodlari",
+  // Türkiye destekleri (30-12-2026): sayfa yalnızca Türkçe
+  "/tesvik-danismanligi",
 ];
 
 export function hasLocaleVersion(path: string): boolean {

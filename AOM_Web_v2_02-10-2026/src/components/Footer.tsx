@@ -14,6 +14,7 @@ const solutions = [
   { href: "/plc-scada", label: "PLC, SCADA" },
   { href: "/tristorlu-guc-kontrol", label: "Tristörlü güç kontrol" },
   { href: "/oksijen-jeneratoru", label: "Oksijen jeneratörü" },
+  { href: "/tesvik-danismanligi", label: "Teşvik danışmanlığı" },
 ];
 
 export default function Footer() {

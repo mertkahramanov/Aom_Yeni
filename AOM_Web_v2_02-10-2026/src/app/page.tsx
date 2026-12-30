@@ -78,6 +78,14 @@ const services = [
   { title: "Mekanik dönüşümler", text: "Örn. kamalı preste pnömatik kavrama-fren" },
 ];
 
+// Teşvik bölümü (30-12-2026): ayrıntılar ve kaynaklar /tesvik-danismanligi sayfasında.
+const incentives = [
+  { title: "TÜBİTAK 1707", text: "Hazır karşılığı olmayan makineler için siparişe dayalı Ar-Ge" },
+  { title: "KOSGEB", text: "Küçük ve orta ölçekli işletmelerin makine ve kapasite yatırımı" },
+  { title: "Yatırım teşvik belgesi", text: "Belge kapsamındaki makinede KDV istisnası" },
+  { title: "TKDK IPARD", text: "Tarım ve gıda işleme tesislerinin makine yatırımı" },
+];
+
 // Süreç adımları (19-10-2026): src/components/ProcessSteps.tsx ile BİREBİR AYNI içerik.
 // O bileşen diğer 5 hizmet sayfasında (robotik-kaynak, pres-guvenligi, cnc-tezgah, plc-scada,
 // tristorlu-guc-kontrol) tam bölüm olarak kullanılmaya devam ediyor; ana sayfada artık bu adımlar
@@ -303,6 +311,29 @@ export default function HomePage() {
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      {/* Teşvik ve hibe danışmanlığı (30-12-2026, Mert isteği) */}
+      <section id="tesvik" className="container section">
+        <div className="services">
+          <div style={{ display: "flex", flexDirection: "column", gap: 16, alignItems: "flex-start" }}>
+            <div className="eyebrow">Teşvik ve hibe danışmanlığı</div>
+            <h2 className="h2">Öz sermayenizi koruyun, makinenizi birlikte üretelim</h2>
+            <p style={{ margin: 0, color: "var(--ink-muted)" }}>
+              Özel ve niş işlerde makinenizi teşvik ve hibe programlarına uygun şekilde birlikte kurgularız.
+              Teknik dosyayı hazırlar, makineyi kendi atölyemizde üretir ve devreye alırız.
+            </p>
+            <Link href="/tesvik-danismanligi" className="btn btn-primary">Size uygun desteği görün</Link>
+          </div>
+          <ul className="service-list">
+            {incentives.map((s) => (
+              <li key={s.title} className="card">
+                <strong>{s.title}</strong>
+                <span>{s.text}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

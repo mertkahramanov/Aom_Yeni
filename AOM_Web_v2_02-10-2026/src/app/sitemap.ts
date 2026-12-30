@@ -97,6 +97,7 @@ function pageEntries(): MetadataRoute.Sitemap {
     ...w("/plc-scada", 0.9),
     ...w("/tristorlu-guc-kontrol", 0.9),
     ...w("/oksijen-jeneratoru", 0.9),
+    ...w("/tesvik-danismanligi", 0.9), // yalnızca TR (30-12-2026)
     ...w("/magaza", 0.8, "weekly"),
     // Çok dilli karşılığı olmayan yasal/KVKK sayfaları — tek (TR) girdi
     { url: `${SITE}/cerez-politikasi`, changeFrequency: "yearly", priority: 0.3 },
